@@ -1,0 +1,81 @@
+{
+  "section": "reading",
+  "edition": "2026-11-30",
+  "brief": [
+    "Start with Ted Chiang on *AI* and art: a sharp essay on authorship and choice.",
+    "A candid guide to freelance design life and a *logo* process book for your shelf.",
+    "A book on *Chrono Trigger* shows how a classic game holds together.",
+    "This week's topic: *decision-making*, from Kahneman's Nobel lecture.",
+    "Pixar's 22 *story* rules, a three-minute read for any brand narrative."
+  ],
+  "groups": [
+    {
+      "name": "Books",
+      "intro": "Short, well regarded and on sale now.",
+      "items": [
+        {
+          "title": "How to Be a Graphic Designer Without Losing Your Soul, by Adrian Shaughnessy",
+          "summary": "A practical, candid guide to working life as a graphic designer: finding clients, going freelance or starting a studio, handling difficult briefs, promoting yourself and keeping creative integrity. This second edition adds chapters on professional skills and on what graphic design is today, plus interviews with working designers. About 200 pages, in English.\n\nIt speaks directly to a freelancer who does branding and editorial work: how to talk with clients, how to find new work without feeling grubby, and how to protect your standards. Keep it nearby for the moments when a project goes sideways.",
+          "source": "Laurence King / Hachette",
+          "date": "2010-08-30",
+          "url": "https://www.hachette.co.uk/titles/adrian-shaughnessy-2/how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition/9781780677651",
+          "image": "https://www.hachette.co.uk/wp-content/uploads/2021/05/hbg-title-how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition-2-14.jpg",
+          "credit": "Cover: Laurence King Publishing",
+          "art": "magazine",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#5C5D5F'/><text x='60' y='80' font-family='General Sans' font-size='40' fill='#4FC3E8'>New Edition</text><text x='60' y='290' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>How to be</text><text x='60' y='520' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>a graphic designer</text><text x='60' y='750' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>without losing your soul</text><text x='60' y='920' font-family='General Sans' font-size='46' font-weight='500' fill='#FFFFFF'>Written by Adrian Shaughnessy</text><g fill='#4FC3E8'><rect x='1250' y='60' width='290' height='10'/><rect x='1250' y='90' width='220' height='10'/></g></svg>"
+        },
+        {
+          "title": "Logo Design Love, by David Airey",
+          "summary": "A guide to creating iconic brand marks, built around the author's own process and case studies from working designers: researching a client, sketching, refining, presenting and building the identity around the logo. The third edition came out in 2026. About 224 pages, in English.\n\nIt is a clear, friendly walk through a whole logo project, from the first conversation to final files. Good for sharpening your process, and for explaining to clients why good marks take thought and not only taste.",
+          "source": "New Riders / Peachpit",
+          "date": "2026-02-09",
+          "url": "https://www.peachpit.com/store/logo-design-love-a-guide-to-creating-iconic-brand-marks-9780135476758",
+          "art": "bezier",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F4EFE6'/><circle cx='1200' cy='500' r='320' fill='#E8452C'/><circle cx='1200' cy='500' r='170' fill='#F4EFE6'/><text x='80' y='330' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>LOGO</text><text x='80' y='600' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>DESIGN</text><text x='80' y='870' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#E8452C'>LOVE</text></svg>"
+        },
+        {
+          "title": "Chrono Trigger, by Michael P. Williams",
+          "summary": "Part of the Boss Fight Books series, in which writers take one classic video game and look at it closely. Williams explores the 1995 Super Nintendo role-playing game, its time-travel story, its design choices and what it meant to players, mixing history with personal reflection. About 192 pages, in English.\n\nFor a designer who cares about games, it shows how a game's art, music, pacing and structure serve a single idea. It is also a good model of how to write about design and culture with a personal voice.",
+          "source": "Boss Fight Books",
+          "date": "2014-04-01",
+          "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
+          "art": "sword",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E9E7E2'/><ellipse cx='800' cy='260' rx='560' ry='330' fill='#8A6A2E'/><ellipse cx='800' cy='330' rx='330' ry='230' fill='#B79A5A'/><ellipse cx='800' cy='400' rx='70' ry='48' fill='#7A4A4A'/><circle cx='640' cy='320' r='26' fill='#4A2020'/><circle cx='960' cy='320' r='26' fill='#4A2020'/><rect x='0' y='820' width='1600' height='180' fill='#FFFFFF'/><rect x='170' y='820' width='6' height='180' fill='#111111'/><text x='220' y='900' font-family='General Sans' font-size='84' font-weight='700' fill='#111111'>Chrono Trigger</text><text x='220' y='970' font-family='General Sans' font-size='52' font-weight='500' fill='#111111'>by Michael P. Williams</text><rect x='40' y='870' width='100' height='60' fill='none' stroke='#111111' stroke-width='6'/></svg>"
+        }
+      ]
+    },
+    {
+      "name": "Free reads",
+      "intro": "Free to read online.",
+      "items": [
+        {
+          "title": "Why A.I. Isn't Going to Make Art, by Ted Chiang",
+          "summary": "An essay by the science-fiction writer in The New Yorker. Chiang argues that art is the result of a great many choices, and that generative AI, which turns a short prompt into thousands of choices made by default, cannot supply the intention that makes something art. He compares it with earlier tools, including photography. About 20 minutes, in English, free on newyorker.com.\n\nWhatever you think of his conclusion, it gives you a precise way to talk about authorship, effort and taste, which are the things clients and audiences will keep asking about as AI tools spread through creative work.",
+          "source": "The New Yorker",
+          "date": "2024-08-01",
+          "url": "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
+          "image": "https://media.newyorker.com/photos/66d2199a855934acb4b4bfca/16:9/w_1280,c_limit/RoombaTest_final.png",
+          "credit": "Image: The New Yorker",
+          "art": "brain",
+          "cover": true
+        },
+        {
+          "title": "Maps of Bounded Rationality, by Daniel Kahneman",
+          "summary": "Kahneman's 2002 Nobel Prize lecture, a first-person tour of the research on intuition and judgment that he did with Amos Tversky. It explains why quick, automatic impressions often feel right, how framing and anchors shift our choices, and where careful thinking has to step in. About 30 to 40 minutes, in English, free on NobelPrize.org.\n\nThis week's rotating topic is psychology and decision-making. It is a good primer for noticing your own biases when pricing, picking concepts or reacting to client feedback, written by the person who mapped them.",
+          "source": "NobelPrize.org",
+          "date": "2002-12-08",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
+          "art": "brain"
+        },
+        {
+          "title": "Pixar's 22 Rules of Storytelling, by Emma Coats",
+          "summary": "A list of 22 story guidelines that former Pixar storyboard artist Emma Coats shared on Twitter in 2011, collected here by Open Culture. They include writing what you would admire in a story, finding the simplest version of your idea, and finishing instead of polishing forever. About 3 minutes, in English, free on Open Culture.\n\nGood prompts for brand stories, campaigns and social series: each rule is a short test you can run on a draft before it reaches a client.",
+          "source": "Open Culture",
+          "date": "2013-03-01",
+          "url": "https://www.openculture.com/2013/03/pixars_22_rules_of_good_storytelling.html",
+          "art": "bulb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "section": "reading",
-  "edition": "2026-11-26",
+  "edition": "2026-11-30",
   "brief": [
-    "Start with *Ways of Seeing*: a 176-page book that changes how you read every image.",
-    "Two quick branding reads: *The Brand Gap* and a short essay on what makes a symbol work.",
-    "A free study tests whether *AI* really makes designers more creative.",
-    "This week's money topic: how to *price* freelance projects.",
-    "A game-UI history and an EarthBound book for the gaming side of design."
+    "Start with Ted Chiang on *AI* and art: a sharp essay on authorship and choice.",
+    "A candid guide to freelance design life and a *logo* process book for your shelf.",
+    "A book on *Chrono Trigger* shows how a classic game holds together.",
+    "This week's topic: *decision-making*, from Kahneman's Nobel lecture.",
+    "Pixar's 22 *story* rules, a three-minute read for any brand narrative."
   ],
   "groups": [
     {
@@ -14,43 +14,33 @@
       "intro": "Short, well regarded and on sale now.",
       "items": [
         {
-          "title": "Ways of Seeing, by John Berger",
-          "summary": "Based on the 1972 BBC series, this short book argues that how we look at images is shaped by history, money and habit. Seven essays, three made only of pictures, take apart ideas such as the nude, oil painting as property and the language of advertising. About 176 pages, in English.\n\nFor someone who makes images for a living, it is a toolkit for seeing what an image is really saying and who it is aimed at. You will look at ads, feeds and logos with sharper eyes, and explain your choices to clients with more confidence.",
-          "source": "Penguin Modern Classics",
-          "date": "1972-01-01",
-          "url": "https://www.penguin.co.uk/books/56465/ways-of-seeing/9780141035796",
-          "image": "https://cdn.penguin.co.uk/dam-assets/books/9780141035796/9780141035796-jacket-large.jpg",
-          "credit": "Cover: Penguin Books",
-          "art": "openbook",
-          "cover": true,
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFFFF'/><text x='80' y='170' font-family='General Sans' font-size='120' font-weight='600' fill='#111111' letter-spacing='-2'>Ways of Seeing</text><text x='80' y='300' font-family='General Sans' font-size='120' font-weight='600' fill='#111111' letter-spacing='-2'>John Berger</text><ellipse cx='1500' cy='110' rx='38' ry='48' fill='#F07D00'/><g fill='#111111'><rect x='80' y='420' width='640' height='14'/><rect x='80' y='460' width='700' height='14'/><rect x='80' y='500' width='660' height='14'/><rect x='80' y='540' width='690' height='14'/><rect x='80' y='580' width='420' height='14'/><rect x='80' y='700' width='600' height='14'/><rect x='80' y='740' width='680' height='14'/><rect x='80' y='780' width='520' height='14'/></g><rect x='930' y='380' width='520' height='560' rx='6' fill='#7B4B28'/><g fill='#141414'><rect x='960' y='410' width='220' height='235'/><rect x='1200' y='410' width='220' height='235'/><rect x='960' y='675' width='220' height='235'/><rect x='1200' y='675' width='220' height='235'/></g><g font-family='Gambetta' font-style='italic' font-size='34' fill='#FFFFFF' text-anchor='middle'><text x='1070' y='620'>the door</text><text x='1310' y='620'>the wind</text><text x='1070' y='885'>the bird</text><text x='1310' y='885'>the valise</text></g><g stroke='#FFFFFF' stroke-width='5' fill='none' stroke-linecap='round'><circle cx='1310' cy='510' r='48'/><path d='M1310 510 V478 M1310 510 L1334 524'/><path d='M1048 470 C1070 452 1100 456 1104 484 L1100 560 M1048 470 L1036 520'/><path d='M1050 770 C1040 820 1080 840 1096 812 C1108 790 1100 760 1080 750 Z'/><rect x='1250' y='760' width='120' height='76' rx='6'/><path d='M1290 760 v-14 h40 v14'/></g></svg>"
+          "title": "How to Be a Graphic Designer Without Losing Your Soul, by Adrian Shaughnessy",
+          "summary": "A practical, candid guide to working life as a graphic designer: finding clients, going freelance or starting a studio, handling difficult briefs, promoting yourself and keeping creative integrity. This second edition adds chapters on professional skills and on what graphic design is today, plus interviews with working designers. About 200 pages, in English.\n\nIt speaks directly to a freelancer who does branding and editorial work: how to talk with clients, how to find new work without feeling grubby, and how to protect your standards. Keep it nearby for the moments when a project goes sideways.",
+          "source": "Laurence King / Hachette",
+          "date": "2010-08-30",
+          "url": "https://www.hachette.co.uk/titles/adrian-shaughnessy-2/how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition/9781780677651",
+          "image": "https://www.hachette.co.uk/wp-content/uploads/2021/05/hbg-title-how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition-2-14.jpg",
+          "credit": "Cover: Laurence King Publishing",
+          "art": "magazine",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#5C5D5F'/><text x='60' y='80' font-family='General Sans' font-size='40' fill='#4FC3E8'>New Edition</text><text x='60' y='290' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>How to be</text><text x='60' y='520' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>a graphic designer</text><text x='60' y='750' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>without losing your soul</text><text x='60' y='920' font-family='General Sans' font-size='46' font-weight='500' fill='#FFFFFF'>Written by Adrian Shaughnessy</text><g fill='#4FC3E8'><rect x='1250' y='60' width='290' height='10'/><rect x='1250' y='90' width='220' height='10'/></g></svg>"
         },
         {
-          "title": "The Brand Gap, by Marty Neumeier",
-          "summary": "A compact, illustrated guide to the gap between business strategy and the design that expresses it. Neumeier lays out five disciplines (differentiate, collaborate, innovate, validate, cultivate) and defines a brand as a person's gut feeling about a company, not the logo. Around 200 pages, in English.\n\nIt is a quick read you can finish in an evening, and a clear way to talk with clients about why branding is more than a visual identity. Useful for framing proposals and workshops.",
-          "source": "Peachpit / New Riders",
-          "date": "2005-07-01",
-          "url": "https://www.peachpit.com/store/brand-gap-revised-edition-9780321348104",
-          "art": "bulb",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFFFF'/><text x='70' y='92' font-family='General Sans' font-size='34' font-weight='500' letter-spacing='3' fill='#111111'>A WHITEBOARD OVERVIEW BY <tspan font-weight='700'>MARTY NEUMEIER</tspan></text><text x='1120' y='170' font-family='General Sans' font-size='24' font-weight='600' letter-spacing='3' fill='#111111'>HOW TO BRIDGE</text><text x='1120' y='204' font-family='General Sans' font-size='24' font-weight='600' letter-spacing='3' fill='#111111'>THE DISTANCE BETWEEN</text><text x='1120' y='238' font-family='General Sans' font-size='24' font-weight='600' letter-spacing='3' fill='#111111'>BUSINESS STRATEGY</text><text x='1120' y='272' font-family='General Sans' font-size='24' font-weight='600' letter-spacing='3' fill='#111111'>AND DESIGN</text><text x='62' y='270' font-family='Big Shoulders Display' font-size='190' font-weight='900' fill='#111111'>THE</text><text x='56' y='735' font-family='Big Shoulders Display' font-size='560' font-weight='900' fill='#111111'>BRA</text><text x='1560' y='735' font-family='Big Shoulders Display' font-size='560' font-weight='900' fill='#111111' text-anchor='end'>ND</text><text x='1560' y='975' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111' text-anchor='end'>GAP</text><rect x='70' y='840' width='430' height='84' rx='10' fill='#F2A43A' transform='rotate(-4 285 882)'/><text x='96' y='875' font-family='General Sans' font-size='24' font-weight='700' letter-spacing='2' fill='#111111' transform='rotate(-4 285 882)'>EXPANDED EDITION WITH</text><text x='96' y='907' font-family='General Sans' font-size='24' font-weight='700' letter-spacing='2' fill='#111111' transform='rotate(-4 285 882)'>220-WORD BRAND GLOSSARY</text></svg>"
+          "title": "Logo Design Love, by David Airey",
+          "summary": "A guide to creating iconic brand marks, built around the author's own process and case studies from working designers: researching a client, sketching, refining, presenting and building the identity around the logo. The third edition came out in 2026. About 224 pages, in English.\n\nIt is a clear, friendly walk through a whole logo project, from the first conversation to final files. Good for sharpening your process, and for explaining to clients why good marks take thought and not only taste.",
+          "source": "New Riders / Peachpit",
+          "date": "2026-02-09",
+          "url": "https://www.peachpit.com/store/logo-design-love-a-guide-to-creating-iconic-brand-marks-9780135476758",
+          "art": "bezier",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F4EFE6'/><circle cx='1200' cy='500' r='320' fill='#E8452C'/><circle cx='1200' cy='500' r='170' fill='#F4EFE6'/><text x='80' y='330' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>LOGO</text><text x='80' y='600' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>DESIGN</text><text x='80' y='870' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#E8452C'>LOVE</text></svg>"
         },
         {
-          "title": "Show Your Work!, by Austin Kleon",
-          "summary": "Ten short chapters on sharing your process, not just finished pieces: be generous, tell small stories about your work, and let people find you. Illustrated and quick to read, about 224 pages, in English.\n\nA friendly manual for freelancers who dislike self-promotion. It turns social media from a sales chore into a habit of documenting your work, which is also good content for a portfolio.",
-          "source": "Workman Publishing",
-          "date": "2014-03-06",
-          "url": "https://www.hachettebookgroup.com/titles/austin-kleon/show-your-work/9780761178972/",
-          "art": "book",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFD31A'/><text x='80' y='370' font-family='Big Shoulders Display' font-size='330' font-weight='900' fill='#111111' transform='rotate(-2 800 300)'>SHOW YOUR</text><text x='80' y='690' font-family='Big Shoulders Display' font-size='330' font-weight='900' fill='#111111' transform='rotate(-2 800 600)'>WORK!</text><path d='M90 728 C 360 708, 640 716, 900 700' stroke='#111111' stroke-width='12' stroke-linecap='round' fill='none'/><circle cx='1300' cy='560' r='170' fill='#111111'/><text x='1300' y='510' font-family='General Sans' font-size='30' font-weight='500' fill='#FFD31A' text-anchor='middle'>From the author of</text><text x='1300' y='572' font-family='Big Shoulders Display' font-size='64' font-weight='900' fill='#FFFFFF' text-anchor='middle'>STEAL LIKE</text><text x='1300' y='636' font-family='Big Shoulders Display' font-size='64' font-weight='900' fill='#FFFFFF' text-anchor='middle'>AN ARTIST</text><text x='84' y='820' font-family='General Sans' font-size='34' font-weight='600' letter-spacing='4' fill='#111111'>10 WAYS TO SHARE YOUR CREATIVITY AND GET DISCOVERED</text><text x='80' y='950' font-family='Big Shoulders Display' font-size='120' font-weight='900' fill='#111111'>AUSTIN KLEON</text></svg>"
-        },
-        {
-          "title": "EarthBound, by Ken Baumann",
-          "summary": "The first Boss Fight Books title mixes memoir, game history and close reading of Nintendo's offbeat 1994 role-playing game, from its pop-art look to its strange humour. Roughly 190 pages, in English.\n\nIt shows how a game's visual style and tone can carry real feeling, and how to write seriously about games as culture. A good model for thinking about art direction in any medium.",
+          "title": "Chrono Trigger, by Michael P. Williams",
+          "summary": "Part of the Boss Fight Books series, in which writers take one classic video game and look at it closely. Williams explores the 1995 Super Nintendo role-playing game, its time-travel story, its design choices and what it meant to players, mixing history with personal reflection. About 192 pages, in English.\n\nFor a designer who cares about games, it shows how a game's art, music, pacing and structure serve a single idea. It is also a good model of how to write about design and culture with a personal voice.",
           "source": "Boss Fight Books",
-          "date": "2014-01-01",
-          "url": "https://bossfightbooks.com/products/earthbound-by-ken-baumann",
-          "art": "controller",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E9E7E2'/><g transform='translate(300 690) rotate(-20)'><path d='M0 -11 L640 -24 C 820 -44 960 -46 1060 -42 C 1112 -40 1126 -20 1126 0 C 1126 20 1112 40 1060 42 C 960 46 820 44 640 24 L0 11 Z' fill='#9A5F32'/><path d='M180 -4 L900 -10 M300 6 L1000 8' stroke='#7A4824' stroke-width='3' fill='none' opacity='.6'/><ellipse cx='-14' cy='0' rx='16' ry='26' fill='#7A4824'/></g><path d='M0 800 H1600 M260 800 V1000' stroke='#1A1A1A' stroke-width='5' fill='none'/><g stroke='#1A1A1A' stroke-width='5' fill='none' stroke-linejoin='round'><rect x='60' y='860' width='140' height='96' rx='10'/><path d='M60 900 H200 M90 880 h30 M150 880 h22'/></g><text x='310' y='895' font-family='General Sans' font-size='76' font-weight='600' fill='#1A1A1A'>EarthBound</text><text x='310' y='968' font-family='General Sans' font-size='56' font-weight='400' fill='#1A1A1A'>by Ken Baumann</text></svg>"
+          "date": "2014-04-01",
+          "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
+          "art": "sword",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E9E7E2'/><ellipse cx='800' cy='260' rx='560' ry='330' fill='#8A6A2E'/><ellipse cx='800' cy='330' rx='330' ry='230' fill='#B79A5A'/><ellipse cx='800' cy='400' rx='70' ry='48' fill='#7A4A4A'/><circle cx='640' cy='320' r='26' fill='#4A2020'/><circle cx='960' cy='320' r='26' fill='#4A2020'/><rect x='0' y='820' width='1600' height='180' fill='#FFFFFF'/><rect x='170' y='820' width='6' height='180' fill='#111111'/><text x='220' y='900' font-family='General Sans' font-size='84' font-weight='700' fill='#111111'>Chrono Trigger</text><text x='220' y='970' font-family='General Sans' font-size='52' font-weight='500' fill='#111111'>by Michael P. Williams</text><rect x='40' y='870' width='100' height='60' fill='none' stroke='#111111' stroke-width='6'/></svg>"
         }
       ]
     },
@@ -59,40 +49,31 @@
       "intro": "Free to read online.",
       "items": [
         {
-          "title": "Thoughts on Design: Paul Rand on Beauty, Simplicity and Symbols, by Maria Popova",
-          "summary": "A short essay drawing on Paul Rand's classic book. Rand's view is that a symbol is judged by what it does in communicating, not by how it looks, and that simplicity helps but does not define a good mark. About 5 minutes, in English, free on The Marginalian.\n\nA compact reminder of what makes a logo work, handy before your next identity project or client conversation.",
-          "source": "The Marginalian",
-          "date": "2014-08-19",
-          "url": "https://www.themarginalian.org/2014/08/19/paul-rand-thoughts-on-design/",
-          "art": "bezier"
+          "title": "Why A.I. Isn't Going to Make Art, by Ted Chiang",
+          "summary": "An essay by the science-fiction writer in The New Yorker. Chiang argues that art is the result of a great many choices, and that generative AI, which turns a short prompt into thousands of choices made by default, cannot supply the intention that makes something art. He compares it with earlier tools, including photography. About 20 minutes, in English, free on newyorker.com.\n\nWhatever you think of his conclusion, it gives you a precise way to talk about authorship, effort and taste, which are the things clients and audiences will keep asking about as AI tools spread through creative work.",
+          "source": "The New Yorker",
+          "date": "2024-08-01",
+          "url": "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
+          "image": "https://media.newyorker.com/photos/66d2199a855934acb4b4bfca/16:9/w_1280,c_limit/RoombaTest_final.png",
+          "credit": "Image: The New Yorker",
+          "art": "brain",
+          "cover": true
         },
         {
-          "title": "A Look Into Game UI: From 1960s to the Present, by Anna Shcherbinina",
-          "summary": "A tour of game interfaces from Spacewar! in 1962 through arcade, console and mobile eras, including the split between diegetic UI (inside the game world) and overlays. About 8 minutes, in English, free on 80 Level.\n\nA fast visual history of interface design under tight constraints, with ideas you can borrow for apps, social templates and any layout that must inform without getting in the way.",
-          "source": "80 Level",
-          "date": "2020-07-28",
-          "url": "https://80.lv/articles/a-look-into-games-ui-from-1960s-to-the-present/",
-          "image": "https://cdn.80.lv/api/upload/meta/13065/images/5f202599a4434/contain_1200x630.jpg",
-          "credit": "Image: 80 Level",
-          "art": "joystick"
+          "title": "Maps of Bounded Rationality, by Daniel Kahneman",
+          "summary": "Kahneman's 2002 Nobel Prize lecture, a first-person tour of the research on intuition and judgment that he did with Amos Tversky. It explains why quick, automatic impressions often feel right, how framing and anchors shift our choices, and where careful thinking has to step in. About 30 to 40 minutes, in English, free on NobelPrize.org.\n\nThis week's rotating topic is psychology and decision-making. It is a good primer for noticing your own biases when pricing, picking concepts or reacting to client feedback, written by the person who mapped them.",
+          "source": "NobelPrize.org",
+          "date": "2002-12-08",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
+          "art": "brain"
         },
         {
-          "title": "The art of pricing freelance projects, by Tom Hirst",
-          "summary": "A practical guide to hourly, day, fixed, value-based and retainer pricing, arguing that no method fits every job and that perceived value and specialisation drive what you can charge. About 11 minutes, in English, free on DESK Magazine.\n\nThis week's rotating topic is money for freelancers. You will leave with a way to choose a pricing model per client and a better answer to the question of what you are worth to a project.",
-          "source": "DESK Magazine",
-          "date": "2020-07-21",
-          "url": "https://vanschneider.com/the-art-of-pricing-freelance-projects",
-          "image": "https://storage.ghost.io/c/be/f2/bef2fe50-a0a2-464d-b3e5-1c155fe25c68/content/images/size/w1200/wp-content/uploads/2020/07/art-of-freelancing-cover-image.png",
-          "credit": "Image: DESK Magazine",
-          "art": "coin"
-        },
-        {
-          "title": "Creativity in the Age of AI: Evaluating the Impact of Generative AI on Design Outputs and Designers' Creative Thinking, by Yue Fu and colleagues",
-          "summary": "An open-access study from University of Washington researchers in which designers made social media ads with and without generative AI. Experts rated AI-assisted work more creative and more unusual, but not better in visual appeal, brand fit or usefulness, and the tools did not clearly improve creative thinking overall. A research paper on arXiv, in English; the abstract reads in a few minutes.\n\nEvidence instead of hype on AI in design work. It helps you decide where AI actually earns a place in your process and what to say when clients ask.",
-          "source": "arXiv",
-          "date": "2024-10-31",
-          "url": "https://arxiv.org/abs/2411.00168",
-          "art": "doc"
+          "title": "Pixar's 22 Rules of Storytelling, by Emma Coats",
+          "summary": "A list of 22 story guidelines that former Pixar storyboard artist Emma Coats shared on Twitter in 2011, collected here by Open Culture. They include writing what you would admire in a story, finding the simplest version of your idea, and finishing instead of polishing forever. About 3 minutes, in English, free on Open Culture.\n\nGood prompts for brand stories, campaigns and social series: each rule is a short test you can run on a draft before it reaches a client.",
+          "source": "Open Culture",
+          "date": "2013-03-01",
+          "url": "https://www.openculture.com/2013/03/pixars_22_rules_of_good_storytelling.html",
+          "art": "bulb"
         }
       ]
     }
