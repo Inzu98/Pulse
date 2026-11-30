@@ -1,36 +1,47 @@
 {
   "section": "daily",
-  "edition": "2026-11-27",
+  "edition": "2026-11-30",
   "brief": [
-    "Iran's drones hit Kuwait while Washington tells citizens to *leave Iran*.",
-    "The ELN killed a woman it kidnapped in August; Colombia's president promises a *response*.",
-    "EU leaders fight over a *record budget* and a loan for Ukraine.",
-    "Ebola in Congo passes *12,000* confirmed cases.",
-    "Argentina is officially in a *technical recession*."
+    "The ELN says its Army captive in Arauca is a *prisoner of war*; Bogota demands her release.",
+    "Spain's right wins big, and Vox may become *kingmaker*.",
+    "Iran says its *two-day plan* to reopen Hormuz is still on the table.",
+    "Israel approves a first *pilot* of a foreign force in Gaza to disarm Hamas.",
+    "Ebola in Congo passes *6,000* deaths, its worst outbreak on record."
   ],
   "groups": [
     {
       "name": "Colombia",
       "items": [
         {
-          "title": "ELN kidnap victim Anyi Jácome found dead in Norte de Santander",
-          "summary": "Campesinos found a body on a roadside in rural Ábrego, Norte de Santander, on Thursday, 26 November. Relatives identified it as Anyi Jácome, who was kidnapped by the ELN on 16 August (the Defensoría places it a day later) along with three police officers on the road between Cúcuta and Ocaña. Medicina Legal still has to confirm identity and cause of death. President Abelardo de la Espriella called the killing a crime that \"will not go unpunished\", ordered troops and police to Catatumbo and demanded the release of the three officers still held.\n\nThe ELN claimed the abduction and said the officers had links to a FARC dissident front, and it made accusations against Jácome. Her family, a mother of a four-year-old girl, rejects them and says she belonged to no armed group. The Defensoría del Pueblo condemned the killing and asked for the officers' immediate, unconditional release. Watch for the forensic result and whether the officers are freed.",
+          "title": "ELN leader says kidnapped Army officer is a 'prisoner of war'",
+          "summary": "Antonio García, the top leader of the ELN guerrilla, set out the group's conditions for freeing Second Lieutenant María Camila Pantoja, an Army intelligence officer kidnapped on 4 November in Saravena, Arauca. Two armed men on a motorcycle intercepted her while she was in civilian clothes. The ELN's Eastern War Front claimed the abduction and says she was caught doing intelligence work, a claim that has not been independently verified. García calls her a prisoner of war, says her case should be settled through dialogue and rejects a military rescue. On 12 November the group gave a humanitarian commission a letter and video in which she says she is in good health.\n\nPresident Abelardo de la Espriella has ordered the armed forces to find her and demands her immediate, unconditional release. The Arauca governor's office offers up to 100 million pesos for information. Defense Minister Jorge Eduardo Mora asked the US for intelligence support and for help mediating with Venezuela, amid unconfirmed fears she could be moved across the border. Her father, a retired colonel, has offered to take her place. Watch whether talks open or a rescue is attempted.",
           "source": "Infobae",
-          "date": "2026-11-27",
-          "url": "https://www.infobae.com/colombia/2026/11/27/abelardo-de-la-espriella-lamento-la-muerte-de-anyi-jacome-que-fue-secuestrada-por-el-eln-el-16-de-agosto-no-quedara-impune/",
-          "image": "https://www.infobae.com/resizer/v2/S4ITR2C7EJE5NBBHONDNJS5KVE.jpg?auth=becf13041ccae1990bdc47454043fa43372704571839c442f07bb4b61e41173e&smart=true&width=1200&height=630&quality=85",
-          "credit": "Photo: EFE / Policía Nacional via Infobae",
+          "date": "2026-11-29",
+          "url": "https://www.infobae.com/colombia/2026/11/29/antonio-garcia-maximo-lider-del-eln-revelo-condiciones-del-grupo-terrorista-para-liberar-a-la-subteniente-maria-camila-pantoja-secuestrada-en-arauca-ella-no-se-manda-sola/",
+          "image": "https://www.infobae.com/resizer/v2/XZ3AHFWXRVHQFDVVPUXGJVEQ3Q.jpg?auth=d2e97c6b058e2097e55642425d0fb89679b0e798febc6831f5f719bc08d0e15d&smart=true&width=1200&height=630&quality=85",
+          "credit": "Photo: Infobae",
+          "art": "shield",
+          "cover": true
+        },
+        {
+          "title": "Police arrest alleged ELN support-network coordinator in a Cúcuta mall",
+          "summary": "Gaula police officers arrested a man known as alias \"Alexis\" or \"H\" on 29 November in a shopping centre in Cúcuta, Norte de Santander, after an investigation and surveillance. Police say he coordinated an ELN support network and belonged to the group's Juan Fernando Porras Martínez front, where he had spent about three years. The Fiscalía took the case on an extortion charge.\n\nAccording to police, he collected extortion money from shopkeepers, miners and community leaders, and also gathered intelligence on the security forces to help plan attacks. These are the authorities' accusations and a judge must still weigh them. Police did not say whether he carried weapons or cash. The arrest comes as the ELN holds Army officers and civilians in the region.",
+          "source": "Infobae",
+          "date": "2026-11-29",
+          "url": "https://www.infobae.com/colombia/2026/11/29/capturaron-a-alias-alexis-presunto-cabecilla-del-eln-en-un-centro-comercial-de-cucuta-norte-de-santander/",
+          "image": "https://www.infobae.com/resizer/v2/I74UXUK64NGBTK2UUIKMS2GIW4.jpg?auth=e5ea217b3461cb946c5fd6f2e3869cd6f4de0e9103a7d1c00a8ad411cf28dd16&smart=true&width=1200&height=630&quality=85",
+          "credit": "Photo: Infobae",
           "art": "shield"
         },
         {
-          "title": "Minimum wage talks move forward after productivity data",
-          "summary": "On Thursday, 26 November, the government, business groups and unions met for the first session on productivity, the figure that feeds into the 2027 minimum wage. DANE's preliminary third-quarter data show labour productivity per hour worked up 2.24%, while productivity per employed person fell 0.98%. Labour Minister Natalia López Fuentes said the meeting was not about percentages, only about agreeing the productivity base.\n\nThe unions' central, the CUT, says it will present a wage proposal on 10 December. The raise usually decides how much a worker's pay and many prices (rent, fees, some services) will change next year, so it matters to freelancers too. Earlier reports mention 15 December as the first deadline for a deal.",
+          "title": "Former Magdalena governor Carlos Caicedo detained in Spain",
+          "summary": "Spain's Guardia Civil detained Carlos Caicedo, a former governor of Magdalena, on 27 November on the island of Lanzarote. Colombia had requested an Interpol red notice in an investigation into alleged sexual crimes against minors. A prosecutor at the Colombian Supreme Court issued the arrest warrant on 9 September. The offences under investigation are demanding commercial sexual exploitation of a person under 18, violent carnal access and violent sexual acts.\n\nIván Cepeda, of the Pacto Histórico, said political leaders accused of serious crimes must face Colombian justice with due process. Caicedo's lawyer, Diana Muñoz, said neither he nor his team yet know the specific facts, which limits his defense. The Defensoría del Pueblo called the progress encouraging. Next: a Spanish hearing on extradition to Colombia.",
           "source": "Infobae",
-          "date": "2026-11-26",
-          "url": "https://www.infobae.com/colombia/2026/11/26/aumento-del-salario-minimo-esta-cerca-de-definirse-tras-el-dato-de-productividad-del-dane-hubo-reunion-clave-entre-gobierno-empresas-y-trabajadores/",
-          "image": "https://www.infobae.com/resizer/v2/5D6PTUMXVZHL7OY6I37I5AO2DU.jpeg?auth=1e8f513c61e0372ea386936fd3c4305280656589ebbf68e6a6ac30b5d7bfc7ba&smart=true&width=1200&height=630&quality=85",
+          "date": "2026-11-30",
+          "url": "https://www.infobae.com/colombia/2026/11/30/ivan-cepeda-se-pronuncio-por-captura-de-carlos-caicedo-en-espana-debe-presentarse-y-responder-el-llamado-de-la-justicia/",
+          "image": "https://www.infobae.com/resizer/v2/O7BVLVTH2RC6BO6L2BGBJMIODY.jpg?auth=e1a589c63b004882e710073db1702d279c26fe8367d0b8d84b4b70b828059dd2&smart=true&width=1200&height=630&quality=85",
           "credit": "Photo: Infobae",
-          "art": "coin"
+          "art": "court"
         }
       ]
     },
@@ -38,29 +49,14 @@
       "name": "United States",
       "items": [
         {
-          "title": "Thanksgiving storms flood both US coasts and knock out power",
-          "summary": "Storms hit the East and West coasts on Thanksgiving, Thursday 26 November. More than 600,000 homes and businesses lost power by the afternoon, mostly on the East Coast. All of New Jersey was under a state of emergency, with some of the worst flooding in memory in towns like Avalon. Macy's postponed its Manhattan parade until Saturday because of wind. On the West Coast, king tides and waves tore down part of a pier in Pacifica, California.\n\nThe National Weather Service warned of airport disruption in the east through Friday morning, and coastal flood warnings remain on the West Coast. Heavy snow was also forecast around St. Louis, with up to 33 cm.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/thanksgiving-storms-flood-us-coasts-and-disrupt-holiday-travel",
-          "image": "https://images.euronews.com/articles/stories/10/01/01/67/1200x675_cmsv2_6bc04b8e-7230-52a7-abea-9f24b3e0de26-10010167.jpg",
-          "credit": "Photo: Euronews",
-          "art": "drop"
-        }
-      ]
-    },
-    {
-      "name": "Latin America",
-      "items": [
-        {
-          "title": "Argentina enters a technical recession",
-          "summary": "Argentina's economy shrank 1.8% between July and September, after a 1% fall in the second quarter, according to the Indec activity indicator. Two straight quarterly drops are the usual definition of a technical recession. Consumption is weak, personal loans cost about 64% a year, unemployment hit 7.9% in the second quarter, and inflation is forecast near 31% for 2026. The government has asked for caution before using the word recession; economists say the data are clear.\n\nPresident Javier Milei's earlier gains, such as lower inflation than in 2023 and a fiscal surplus, still stand, but the recovery he promised is not showing up in daily life. Final GDP figures are due on 16 December.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/argentina-enters-technical-recession-as-weak-consumption-undermines-mileis-economic-gains",
-          "image": "https://images.euronews.com/articles/stories/10/00/99/94/1200x675_cmsv2_c0cd8f44-3ea7-5646-8bfb-4012bd3d4dee-10009994.jpg",
-          "credit": "Photo: Euronews",
-          "art": "chartDown"
+          "title": "Did Iran use Starlink against US forces? A disputed report",
+          "summary": "The Washington Post reported that Iran used SpaceX's Starlink internet service in the early days of the US-Israel war on Iran, which began in February 2026, to carry out attacks on US forces. The report rests on four anonymous sources and on a classified CENTCOM report for Defense Secretary Pete Hegseth. Al Jazeera could not verify it independently. SpaceX called the report \"patently false\" and demanded a retraction. A Pentagon spokesperson said the office was \"not aware\" of that report. President Trump said on Sunday it was possible Iran used Starlink against US bases.\n\nIn Tehran, Foreign Ministry spokesperson Esmaeil Baghaei appeared to confirm the use, calling captured terminals \"lawful spoils\" of war. The Post linked possible misuse to a 1 March Iranian drone strike in Kuwait that killed six US soldiers; CENTCOM did not comment. Watch for a Pentagon statement and whether SpaceX tightens controls further.",
+          "source": "Al Jazeera",
+          "date": "2026-11-29",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25255329319393-1795954839.jpg?resize=1920%2C1440",
+          "credit": "Photo: AP via Al Jazeera",
+          "art": "eye"
         }
       ]
     },
@@ -68,34 +64,14 @@
       "name": "Europe",
       "items": [
         {
-          "title": "EU leaders clash over a record budget and a loan for Ukraine",
-          "summary": "EU leaders met in Brussels on 26 November to argue over the 2028-2034 budget. Council President António Costa has proposed cutting the original plan by €204 billion, and nobody is happy. Austria, Belgium, Denmark, Finland, the Netherlands, Sweden and Germany want deeper cuts to farm and cohesion funds. A group of 17 mostly southern and eastern states wants to protect them. Separately, the Commission proposes a €45 billion loan to cover about two-thirds of a €70 billion gap in Ukraine's 2027 budget. Slovakia, Czechia, Hungary and Bulgaria do not want to take part, though Bulgaria now says it is ready to join.\n\nGerman Chancellor Friedrich Merz has threatened to veto the budget unless all 27 states agree on Ukraine support. Slovak PM Robert Fico calls that blackmail. A final deal is aimed for December, and delays could collide with France's 2027 presidential election.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/eu-budget-and-ukraine-aid-headed-for-collision-at-turbulent-summit",
-          "image": "https://images.euronews.com/articles/stories/10/00/61/91/1200x675_cmsv2_2b27bc73-8805-55c6-b303-17d9d1c4cc5e-10006191.jpg",
-          "credit": "Photo: Euronews",
-          "art": "coin"
-        },
-        {
-          "title": "Russia fires missiles and drones at Ukraine; Kyiv hits Russian energy sites",
-          "summary": "Russia hit Ukraine with ballistic missiles and 113 drones overnight into Thursday, 26 November. Ukraine's air defence shot down or neutralised 87 targets. At least three people were killed in Kharkiv, and seven were wounded in Kyiv. Ukrainian drones hit a power plant and a chemical plant in Stavropol, the Kuibyshev refinery in Samara and a pipeline station in Bashkortostan. Russia's Defence Ministry says it destroyed 343 Ukrainian drones; Euronews could not verify that figure.\n\nBoth sides now strike each other's energy and industry as winter begins. Separately, the two countries swapped war dead: 250 bodies to Ukraine and 22 to Russia, according to RBC citing a Russian lawmaker. The Kremlin has not committed to broad peace talks.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/russia-launches-ballistic-missile-and-drone-barrage-on-ukraine-killing-at-least-three",
-          "image": "https://images.euronews.com/articles/stories/10/00/93/73/1200x675_cmsv2_6fc35b74-9921-5372-89ce-8026b6d8f770-10009373.jpg",
-          "credit": "Photo: Euronews",
-          "art": "plane"
-        },
-        {
-          "title": "Eurozone leaders back Spain's Hernández de Cos to lead the ECB",
-          "summary": "Eurozone leaders gave majority support on 26 November to Pablo Hernández de Cos, 55, head of the Bank for International Settlements, to succeed Christine Lagarde as president of the European Central Bank. He would be the first Spaniard in the job. Lagarde said on 29 October she will leave on 7 February 2027.\n\nThe formal appointment is expected in December. Economists quoted by Euronews see him as a pragmatic centrist who will broadly keep Lagarde's course. The ECB sets interest rates for the euro, which affects loans and prices across Europe.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/eurozone-leaders-back-hernandez-de-cos-to-succeed-lagarde-at-ecb",
-          "image": "https://images.euronews.com/articles/stories/10/00/94/13/1200x675_cmsv2_ed7bd85b-5bb7-5641-8a1c-d7105a86adf9-10009413.jpg",
-          "credit": "Photo: Euronews",
-          "art": "coin"
+          "title": "Spain swings right: PP wins, Vox becomes kingmaker",
+          "summary": "Spain's conservative Popular Party (PP), led by Alberto Núñez Feijóo, won the 29 November election with about 134 of 350 seats, according to Al Jazeera's count of nearly all votes. Prime Minister Pedro Sánchez's Socialists (PSOE) took about 116 and the far-right Vox about 52, the only major party to gain seats since 2023. PP and Vox together are projected at about 186, above the 176 needed for a first-round majority. Turnout was 79.5%, the highest since 1982. Sánchez conceded defeat.\n\nKing Felipe VI will now consult the parties and nominate a candidate. If no one gets 176 votes at first, a second vote follows 48 hours later, where more yes than no votes is enough. Feijóo has said he prefers a minority PP government backed by Vox in parliament but has not ruled out a formal coalition. Watch whether Vox takes ministries.",
+          "source": "Al Jazeera",
+          "date": "2026-11-30",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0cd850-1796003920.jpg?resize=1200%2C675",
+          "credit": "Photo: Reuters via Al Jazeera",
+          "art": "ballot"
         }
       ]
     },
@@ -103,15 +79,34 @@
       "name": "Asia and the Middle East",
       "items": [
         {
-          "title": "Iranian drones hit Kuwait as the US tells citizens to leave Iran",
-          "summary": "Kuwait's military said \"a number of hostile\" Iranian drones were intercepted on Thursday, 26 November, and that falling debris injured four people. Italy's foreign ministry said two Italians working for German defence firm Rheinmetall died. Kuwait's defence ministry blamed Iran. Iran's embassy in Rome \"categorically\" rejected responsibility and blamed US and Israeli aggression. Flights between Europe, the Gulf and Asia were rerouted around Kuwaiti airspace.\n\nOn 25 November the US Virtual Embassy in Iran told American citizens to leave Iran immediately, warning that hostilities could escalate fast. It said Iran attacked US assets in Bahrain and Kuwait, and that a Houthi strike on a Riyadh tower wounded 11 people, per Saudi Civil Defence. The war began in late February 2026. The US and Iran are also in a standoff over the Strait of Hormuz, a key oil route. Watch for more Gulf attacks and for Qatar's effort to revive talks.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack",
-          "image": "https://images.euronews.com/articles/stories/10/00/96/94/1200x675_cmsv2_fa3c62fc-42f2-57a0-9dbc-8a89c9865556-10009694.jpg",
-          "credit": "Photo: Euronews",
-          "art": "plane",
-          "cover": true
+          "title": "Iran says its two-day plan to reopen Hormuz is still on the table",
+          "summary": "Iranian Foreign Minister Abbas Araghchi said on 30 November that Iran's \"two-day proposal\" to reopen the Strait of Hormuz remains available if the US meets Tehran's demands, calling it \"reasonable and balanced\", according to IRNA. He said there are no new developments in talks with Washington, and President Masoud Pezeshkian said Iran will negotiate but not accept \"humiliation\". Iran's Revolutionary Guard said three oil tankers hit naval mines in the strait on Sunday. Iran's navy blamed \"misleading assurances\" from US Central Command and said the ships used unauthorised routes. Al Jazeera did not report a US response.\n\nThe strait is a main route for the world's oil, so mines and a blockade push up fuel costs far beyond the region. Watch whether the US answers the offer and whether more ships are hit.",
+          "source": "Al Jazeera",
+          "date": "2026-11-30",
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440",
+          "credit": "Photo: EPA via Al Jazeera",
+          "art": "ship"
+        },
+        {
+          "title": "Israel approves a pilot deployment of a foreign force in Gaza",
+          "summary": "Israel's caretaker government on Sunday, 29 November, approved an \"initial pilot\" deployment of the International Stabilization Force in Gaza. The government says its single mission is \"disarming Hamas\". The force is part of the US-brokered ceasefire of October 2025, backed by the UN Security Council, and is also meant to help with aid, police training and demilitarising the territory. France 24 did not name which countries would send troops.\n\nThe war began with Hamas's attack of 7 October 2023. The Israeli military now controls more than 60% of Gaza, and over two million people, mostly displaced, live in the rest. No reconstruction has begun and Israel tightly controls goods entering. Israel says rebuilding waits until Hamas is disarmed. Hamas said this summer it agreed to hand over weapons, but there has been little progress since. Watch for the first troops on the ground.",
+          "source": "France 24",
+          "date": "2026-11-29",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+          "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
+          "credit": "Photo: AP via France 24",
+          "art": "flag"
+        },
+        {
+          "title": "Yemen's government vows to fight on as Saudi-led coalition and Houthis trade strikes",
+          "summary": "Rashad al-Alimi, head of Yemen's Presidential Leadership Council, said in a speech on 29 November that Operation Dawn of Yemen will continue \"until Houthi rebels have been defeated\". Government forces say 723 operations killed or disabled 123 Houthi fighters and destroyed 72 pieces of equipment. The Saudi-led coalition says it hit 16 military targets in Sanaa, Saada and Amran after a Houthi attempt to strike western Saudi Arabia. The Houthis claim the coalition made 100 air attacks on civilian sites in 24 hours. Houthi media report a Saudi strike killed 11 civilians in Taiz; this has not been verified.\n\nAl Jazeera also reports the Houthis say they sent a peace proposal to Oman for mediation with the Saudis. The Houthis are pushing toward the western coast and the Bab al-Mandeb strait, a key shipping route. Watch whether the Omani channel produces talks.",
+          "source": "Al Jazeera",
+          "date": "2026-11-30",
+          "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cf9c231-1796012482.jpg?resize=1920%2C1440",
+          "credit": "Photo: Getty Images via Al Jazeera",
+          "art": "plane"
         }
       ]
     },
@@ -119,13 +114,13 @@
       "name": "Africa",
       "items": [
         {
-          "title": "Ebola in Congo passes 12,000 confirmed cases",
-          "summary": "Congo's health ministry reports 12,021 confirmed Ebola cases in the east of the country, nearly half of them fatal. Euronews, citing AP, calls it the fastest-growing Ebola outbreak in history and the deadliest of Congo's 17. It is caused by the Bundibugyo virus, which has no approved vaccine or treatment, and was declared in May. The 2014-2016 West Africa outbreak killed about 11,000 people.\n\nFighting between the army and rebels near Bunia, in Ituri province, has blocked teams from some communities, according to the WHO. The WHO backed trials of two new vaccines in November. Watch for whether the fighting eases and whether the trials show results.",
-          "source": "Euronews",
-          "date": "2026-11-26",
-          "url": "https://www.euronews.com/2026/11/26/ebola-cases-in-congo-surpass-12000-in-fastest-growing-outbreak",
-          "image": "https://images.euronews.com/articles/stories/10/00/92/56/1200x675_cmsv2_1d1a9775-bb65-5081-ab51-16608f8c49a5-10009256.jpg",
-          "credit": "Photo: Euronews",
+          "title": "Ebola deaths in Congo pass 6,000, its worst outbreak on record",
+          "summary": "Government data published on 29 November show 6,025 deaths and 12,254 confirmed infections across eight provinces of the Democratic Republic of Congo. Nearly half of confirmed cases have ended in death, as many patients seek care late. Reuters, citing satellite imagery, reported the real toll could be substantially higher. Most cases are in Ituri and North Kivu, where armed groups operate. Infections have also been reported in Uganda, Kenya and Nigeria.\n\nThe outbreak, declared on 15 May, is the country's deadliest and the second-deadliest ever after West Africa's 2014-2016 epidemic. There is no approved vaccine or treatment for the Bundibugyo strain. Uganda began trials of an experimental Moderna mRNA vaccine last Friday, and an Oxford and Serum Institute vaccine is due to start trials in Congo on Monday. Watch the trial results and whether insecurity keeps blocking aid.",
+          "source": "Al Jazeera",
+          "date": "2026-11-29",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T123229Z_2091107028_RC2CQOA13QL6_RTRMADP_3_HEALTH-EBOLA-CONGO-1795960382_dac1a3-1795965109.jpg?resize=1200%2C630&quality=80",
+          "credit": "Photo: Reuters via Al Jazeera",
           "art": "pulse"
         }
       ]
@@ -133,47 +128,42 @@
   ],
   "feature": {
     "kicker": "Explain it from the start",
-    "title": "Russia and Ukraine: the war in five steps",
+    "title": "Israel and the Palestinians: the conflict in five steps",
     "steps": [
-      "How it began: Ukraine became independent in 1991. In 2014, after protests ousted a pro-Russian president, Russia took Crimea and backed separatists in the east, in Donetsk and Luhansk.",
-      "Turning points: On 24 February 2022 Russia launched a full-scale invasion. Ukraine pushed Russian forces back from Kyiv and later retook territory around Kharkiv and Kherson. After that the front line slowed into a long war of attrition.",
-      "Where it stands: The war continues. Russia fires missiles and drones at Ukrainian cities, and Ukraine strikes Russian refineries and power plants. The two sides still swap war dead, but the Kremlin has not committed to broad peace talks. Ukraine faces a €70 billion gap in its 2027 budget.",
-      "What each side wants: Moscow says it wants security guarantees and control of the territory it claims. Kyiv wants Russian forces out, its borders restored and firm guarantees against a new attack. European governments are split on how much to pay.",
-      "What to watch: The EU's €45 billion Ukraine loan and the budget fight, whether the Kremlin accepts real talks, and attacks on energy infrastructure this winter."
+      "How it began: Jews and Arabs both claimed the land under British rule. In 1947 the UN proposed splitting it in two. Israel declared independence in 1948 and neighbouring Arab states attacked. Hundreds of thousands of Palestinians fled or were expelled, which Palestinians call the Nakba.",
+      "Key turning points: In 1967 Israel captured the West Bank, East Jerusalem and Gaza. The 1993 Oslo Accords promised Palestinian self-government and a path to peace, but talks stalled. Hamas took control of Gaza in 2007. Then came Hamas's attack on Israel of 7 October 2023 and the war that followed.",
+      "Where it stands: A US-brokered ceasefire has held since October 2025, backed by the UN Security Council. Israel's military controls more than 60% of Gaza. Over two million people live in the rest, mostly displaced, and no reconstruction has begun. On 29 November Israel approved a pilot deployment of an international force.",
+      "What each side wants: Israel says Hamas must be disarmed and Gaza demilitarised before rebuilding starts. Hamas says it agreed this summer to hand over weapons, but there has been little progress. Palestinians broadly seek an independent state in the West Bank, Gaza and East Jerusalem.",
+      "What to watch: Whether the stabilization force actually arrives and which countries send troops. Whether Hamas gives up its weapons. Whether aid and reconstruction can start. And whether the ceasefire survives."
     ],
-    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
-    "source": "CFR",
+    "url": "https://www.cfr.org/education/learn/timelines/israeli-palestinian-conflict-timeline",
+    "source": "Council on Foreign Relations",
     "art": "globe"
   },
   "recap": [
     {
       "label": "Colombia",
-      "line": "ELN kidnap victim found dead; wage talks begin.",
+      "line": "ELN holds an Army officer; two arrests; ex-governor detained in Spain.",
       "art": "shield"
     },
     {
       "label": "United States",
-      "line": "Thanksgiving storms flood both coasts, 600,000 lose power.",
-      "art": "drop"
-    },
-    {
-      "label": "Latin America",
-      "line": "Argentina enters technical recession.",
-      "art": "chartDown"
+      "line": "Disputed report says Iran used Starlink against US forces.",
+      "art": "eye"
     },
     {
       "label": "Europe",
-      "line": "EU leaders split over budget and Ukraine loan.",
-      "art": "coin"
+      "line": "Spain's right wins; Vox could decide the next government.",
+      "art": "ballot"
     },
     {
       "label": "Asia and the Middle East",
-      "line": "Iranian drones hit Kuwait; US urges citizens to leave Iran.",
-      "art": "plane"
+      "line": "Hormuz offer stays open; Gaza force pilot approved; Yemen fighting grows.",
+      "art": "globe"
     },
     {
       "label": "Africa",
-      "line": "Congo Ebola outbreak passes 12,000 confirmed cases.",
+      "line": "Congo's Ebola outbreak passes 6,000 deaths.",
       "art": "pulse"
     }
   ]
