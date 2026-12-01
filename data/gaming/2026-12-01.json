@@ -1,0 +1,66 @@
+{
+  "section": "gaming",
+  "edition": "2026-12-01",
+  "brief": [
+    "*Path of Exile 2* leaves early access and goes free to play on December 11.",
+    "Thief: The Dark Project Remastered lands *December 3* from $29.99.",
+    "EVE Online's studio Fenris Creations confirms *layoffs*, with London cuts still in consultation.",
+    "The CS2 Singapore Major hits its *playoffs* December 10 to 13."
+  ],
+  "groups": [
+    {
+      "name": "Coming soon",
+      "items": [
+        {
+          "title": "Path of Exile 2 leaves early access and goes free to play on December 11",
+          "summary": "Grinding Gear Games says Path of Exile 2 reaches version 1.0 on December 11, 2026, on PC, PlayStation 5 and Xbox Series X|S. The game drops its paid early-access price and becomes free to play at launch. Players can sign up on the official site for in-game rewards. The studio is also the publisher.\n\nThe announcement came in late August, after a long early-access run. Specifics of the 1.0 content were thin at announcement, and later coverage mentions the final campaign acts and a sword-focused Duelist class, so check the official patch notes closer to launch. Watch how the free-to-play switch changes player counts and how console versions handle the jump.",
+          "source": "Push Square",
+          "date": "2026-08-25",
+          "url": "https://www.pushsquare.com/news/2026/08/path-of-exile-2-reaches-1-0-on-11th-december-goes-free-to-play-on-ps5",
+          "image": "https://images.pushsquare.com/e58c1f57075f7/1280x720.jpg",
+          "credit": "Photo: Grinding Gear Games via Push Square",
+          "art": "sword",
+          "cover": true
+        },
+        {
+          "title": "Thief: The Dark Project Remastered arrives December 3 with a new campaign",
+          "summary": "Nightdive Studios and Atari release Thief: The Dark Project Remastered on December 3, 2026 for PC, PS5, Xbox and Switch 2. The standard edition costs $29.99 and the Deluxe edition $34.99, adding an art book, the soundtrack and a novelization excerpt. It runs on Nightdive's KEX Engine at up to 4K and 120 FPS, includes the Thief Gold content, and adds a new campaign, The Tarnished Mirror, made by the creators of the fan expansion The Black Parade.\n\nThe 1998 stealth classic also gets gamepad support with a weapon wheel and gyro, achievements, a mission selector and built-in support for custom campaigns and mods. Watch for how the remaster treats the original look, and for the physical edition, which one outlet lists at $40.",
+          "source": "Shacknews",
+          "date": "2026-11-02",
+          "url": "https://www.shacknews.com/article/151238/thief-the-dark-project-remastered-gets-december-release-date",
+          "image": "https://d1lss44hh2trtw.cloudfront.net/assets/articles/2026/11/02/thief-the-dark-project-release-date_feature.jpg",
+          "credit": "Image: Nightdive Studios / Atari via Shacknews",
+          "art": "pixel"
+        }
+      ]
+    },
+    {
+      "name": "Big news",
+      "items": [
+        {
+          "title": "EVE Online studio Fenris Creations confirms layoffs",
+          "summary": "Fenris Creations, the studio behind EVE Online, is cutting staff in Reykjavik and proposing reductions at its London office, which are still under consultation. It has not said how many people are affected. The company says the aim is a sustainable footing, that all three games continue and that 2027 plans remain on track. A later update says the Frontier and Vanguard teams took most of the cuts, and EVE Online was also touched.\n\nThe plans it still lists are an EVE: Frontier open beta then full launch, EVE: Vanguard in Steam Early Access, and the EVE Online Conquests update in February. Other outlets reported earlier EVE Frontier cuts in early November, so watch for a headcount and any schedule changes.",
+          "source": "MMORPG.com",
+          "date": "2026-11-30",
+          "url": "https://mmorpg.com/news/layoffs-have-hit-eve-online-developer-fenris-creations-though-2027-plans-remain-on-track-2000139389",
+          "art": "people"
+        }
+      ]
+    },
+    {
+      "name": "Esports and community",
+      "items": [
+        {
+          "title": "CS2 Singapore Major heads into its final stages",
+          "summary": "The PGL Singapore Major, the first Counter-Strike Major in Southeast Asia, runs from November 24 to December 13, 2026 with 32 teams. Stage 3 plays December 2 to 6, and the eight surviving teams enter a single-elimination playoff at the Singapore Indoor Stadium from December 10 to 13. Quarterfinals and semifinals are best of three and the grand final is best of five.\n\nThe most recent Major winner was Falcons, who took the Cologne Major earlier this year. Watch which teams survive Stage 3 and whether any Latin American sides reach the playoffs.",
+          "source": "Strafe",
+          "date": "2026-11-12",
+          "url": "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/",
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Singapore_major_2_2434d90d96.jpg",
+          "credit": "Image: PGL via Strafe",
+          "art": "trophy"
+        }
+      ]
+    }
+  ]
+}
