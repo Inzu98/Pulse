@@ -1,0 +1,150 @@
+{
+  "section": "daily",
+  "edition": "2026-12-02",
+  "brief": [
+    "Nvidia's Jensen Huang faces a *12-hour* closed hearing in Congress over China links.",
+    "Ukraine launches one of its *biggest* drone attacks; Russia hits Kharkiv bus station.",
+    "NATO ministers split on *shooting down* Russian missiles over Ukraine.",
+    "The UAE quits the Sudan peace *Quad*, and Israel clears six West Bank outposts.",
+    "In Colombia, a grenade hits Caracol Radio's building in Cali and the *fiscal law* stalls."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "Explosive thrown at building that houses Caracol Radio in Cali",
+          "summary": "An explosive device, apparently a grenade, was thrown at the building that houses Caracol Radio's Cali office at about 2:18 a.m. on 2 December, according to the station's local news chief Darío Gómez. It was thrown from a moving vehicle. The blast damaged the glass and roof of the ground floor. The radio studios on the upper floors were not hit, and two security guards were shaken but not seriously hurt. Preliminary information suggests the target may have been the Librería Nacional bookshop on the ground floor. No one has been identified as responsible.\n\nThe attack comes after an earlier grenade attack on RCN's office in Cali, which the city's mayor Alejandro Eder condemned and for which he announced a reward. Police are trying to trace the vehicle. Watch whether authorities link the two attacks and name a suspect.",
+          "source": "El Tiempo",
+          "date": "2026-12-02",
+          "url": "https://www.eltiempo.com/colombia/cali/caracol-radio-denuncia-que-lanzaron-un-aparente-artefacto-explosivo-contra-su-sede-en-cali-el-objetivo-habria-sido-la-libreria-nacional-3606163",
+          "art": "shield"
+        },
+        {
+          "title": "Colombia's fiscal rescue bill stalls over the size of the tax take",
+          "summary": "President Abelardo de la Espriella's government failed to close final deals with the lawmakers drafting its fiscal adjustment bill, so the report for the first debate was pushed from Tuesday to Wednesday 2 December. A coal tax approved at a Monday meeting in Barranquilla was disowned by some regions, including Boyacá. The government is seeking about 95 trillion pesos, according to Representative Santiago Castro of the Centro Democrático, who argues it should fall to around 75 trillion.\n\nThe bill is meant to cover a deep budget deficit. Senator David Barguil, who leads the drafting, says extra congressional sessions after 16 December are \"inevitable\". The first debate is aimed for Thursday or Friday. The delay also holds up the two-year royalties budget, which should pass by 5 December.",
+          "source": "El Tiempo",
+          "date": "2026-12-01",
+          "url": "https://www.eltiempo.com/politica/congreso/comisiones-economicas-no-lograron-acuerdos-finales-con-gobierno-y-radicacion-de-ponencia-de-ley-de-ajuste-fiscal-se-aplazo-para-este-miercoles-3606088",
+          "art": "coin"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "Nvidia's Jensen Huang questioned for 12 hours over China ties",
+          "summary": "Nvidia chief executive Jensen Huang spent about 12 hours on Tuesday 1 December in a closed-door session of the House Foreign Affairs Committee. He denied passing secrets during an affair with a woman US intelligence suspects of working for Beijing; China denies the allegation. He said Nvidia had complied with export rules, and apologised for being unfaithful to his wife. Committee chair Brian Mast accused him of \"willful blindness\" to security risks, and John Moolenaar, who chairs the House China committee, called him \"very naive\" about the Chinese Communist Party. Top Democrat Gregory Meeks said Nvidia was asked for a $25 million donation to the White House ballroom, and that sales of its H200 chips to China were allowed soon after. President Trump called Huang's statement \"very truthful\".\n\nThe case matters because Nvidia's chips power most AI, and both parties want tighter export controls. Huang testifies in public before the Senate Banking Committee on Thursday, and Democrats, who take both chambers in January, are expected to dig further.",
+          "source": "France 24",
+          "date": "2026-12-02",
+          "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
+          "image": "https://s.france24.com/media/display/b01e1aa2-ee01-11f1-abf6-1991d4929b54/w:1280/p:16x9/AP26335490668594.jpg",
+          "credit": "Photo: AP via France 24",
+          "art": "chip",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Latin America",
+      "items": [
+        {
+          "title": "US senator proposes 24 July 2027 as Venezuela's election date",
+          "summary": "Republican Senator Bernie Moreno of Ohio said Venezuela should set its next presidential election for 24 July 2027, after filling the vacant Supreme Tribunal seats and naming a new electoral council. He also wants all political prisoners freed and all qualified parties allowed to run. Opposition leader María Corina Machado backed the date. The article reports no official reply from Caracas.\n\nBackground: US forces captured Nicolás Maduro on 3 January and Delcy Rodríguez became interim president. Washington is working with her government while backing talks with the opposition. Secretary of State Marco Rubio has said that once the tribunal and electoral council are renewed, the presidency would be declared vacant and the new council would pick a date. A US congressional report mentions late 2027 or early 2028 as options. Moreno's date is earlier.",
+          "source": "El Tiempo",
+          "date": "2026-12-01",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/bernie-moreno-eleva-la-presion-sobre-caracas-y-propone-elecciones-en-venezuela-para-julio-de-2027-es-hora-de-fijar-una-fecha-3606062",
+          "art": "ballot"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Ukraine launches one of its largest drone attacks; Russia hits Kharkiv bus station",
+          "summary": "Russia's defence ministry said it shot down more than 850 Ukrainian drones overnight. Ukraine's defence ministry described it as one of its largest attacks of the nearly five-year war, hitting many Russian regions and Crimea. In Russia's Bryansk region, Governor Igor Kovalchuk said three people died after a Ukrainian drone hit a civilian vehicle. Meanwhile, Kharkiv's mayor Igor Terekhov said a Russian strike on a bus station killed at least six people. Ukraine says Russian attacks cut power in eight regions, and the day before, attacks on Kyiv killed at least five and wounded 58, according to Ukrainian authorities.\n\nThe war has increasingly become a fight over energy: the International Energy Agency says Ukraine's long-range strikes have pushed Russian refinery output to a 20-year low, while Russia keeps hitting Ukraine's power grid as winter begins. Casualty figures come from each side's officials and are not independently confirmed.",
+          "source": "France 24",
+          "date": "2026-12-02",
+          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+          "image": "https://s.france24.com/media/display/a26b107a-ee35-11f1-92d5-7f8fe5b7a3f8/w:1280/p:16x9/2026-12-02T074732Z-1453559949-RC2JZOAXCAYF-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KHARKIV.jpg",
+          "credit": "Photo: Reuters via France 24",
+          "art": "plane"
+        },
+        {
+          "title": "NATO ministers split over shooting down Russian missiles over Ukraine",
+          "summary": "US Secretary of State Marco Rubio met NATO foreign ministers in Brussels on 2 December. Allies are divided over a Polish proposal to shoot down Russian missiles and jet-powered drones over Ukraine before they reach NATO airspace. Secretary General Mark Rutte said: \"The fact is there is no consensus on this.\" Tension is high: Polish jets intercepted a Russian aircraft over the Baltic on Tuesday, and weeks ago three Russian cruise missiles entered Polish territory. Poland's defence minister says Poland would help eastern allies under attack even before NATO's Article 5 mutual-defence clause is triggered.\n\nThe US also differs with most allies on Ukraine's strikes on Russian refineries. Rutte defended them, while a US defence official said Ukraine's strategy had \"not been effective\"; a German defence ministry source said Washington had \"chosen the side of Russia\". Watch for any NATO decision on extra forces on the eastern flank.",
+          "source": "Euronews",
+          "date": "2026-12-02",
+          "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia",
+          "image": "https://images.euronews.com/articles/stories/10/01/63/23/1200x675_cmsv2_c435fa26-76a2-50df-84a0-04d409c2db68-10016323.jpg",
+          "credit": "Photo: AP via Euronews",
+          "art": "rings"
+        }
+      ]
+    },
+    {
+      "name": "Asia and the Middle East",
+      "items": [
+        {
+          "title": "Kim Jong Un visits Beijing as Xi pledges 'firm support'",
+          "summary": "Chinese President Xi Jinping said he and North Korea's Kim Jong Un reached \"important\" agreements during Kim's state visit, arranged around more high-level exchanges, practical cooperation and cultural ties. State media KCNA quoted Kim as saying ties with China are North Korea's \"first strategic task\". Kim arrived by train on Tuesday to a red-carpet welcome, with his wife and his sister Kim Yo Jong. It was his seventh visit to China. The agreements have not been published in detail.\n\nChina is North Korea's main economic backer, though Pyongyang has also grown close to Russia, including by sending troops to fight in Ukraine. Analysts say Xi may carry messages between Kim and US President Donald Trump, who has said a meeting with Kim is \"up to\" Xi. Experts say Pyongyang wants recognition as a nuclear state before any talks.",
+          "source": "France 24",
+          "date": "2026-12-02",
+          "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit",
+          "image": "https://s.france24.com/media/display/fdb15932-ee06-11f1-80ae-2196f73d5710/w:1280/p:16x9/b1c80ae6abd0701617b6fad79ac94de069de83e1.jpg",
+          "credit": "Photo: France 24",
+          "art": "flag"
+        },
+        {
+          "title": "Israel dismantles six West Bank outposts after attacks on churches",
+          "summary": "Overnight on 1 December, two churches and a monastery were attacked in the occupied West Bank, and Euronews attributes damage at a Catholic church in Taybeh to Israeli settlers. On 2 December the Israeli military said it dismantled six settler outposts it called focal points of violence, as part of an operation against \"nationalist crime and extremist violence\". Most Israeli politicians condemned the attacks, including Finance Minister Bezalel Smotrich, a strong supporter of settlers, and US Ambassador Mike Huckabee called for arrests.\n\nSettler violence against Palestinians has been rising, and perpetrators are rarely held to account. Israel has occupied the West Bank since 1967; about 3 million Palestinians and more than 500,000 Israelis in settlements live there, and the settlements are illegal under international law. Watch whether arrests and prosecutions follow.",
+          "source": "Euronews",
+          "date": "2026-12-02",
+          "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
+          "image": "https://images.euronews.com/articles/stories/10/01/66/90/1200x675_cmsv2_47524788-7357-5522-b1ac-eeac6042d000-10016690.jpg",
+          "credit": "Photo: Euronews",
+          "art": "pin"
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "items": [
+        {
+          "title": "UAE quits the Quad group working to end Sudan's war",
+          "summary": "The United Arab Emirates said on 2 December it is leaving, with immediate effect, the Quad, the group of the US, Saudi Arabia, Egypt and the UAE that sought to end the war in Sudan. Abu Dhabi said its peace vision did not win consensus and called it \"a difference in the approach, not in the objective\". It says its role in Sudan is now \"solely humanitarian\".\n\nSudan's army chief rejected the Quad's truce plan in November, alleging the UAE was biased. The UAE denies backing the paramilitary Rapid Support Forces (RSF), though a 2024 UN report alleged arms shipments. The war between the army and the RSF has run for more than three and a half years, with around 14 million people displaced and as many as 400,000 possibly killed, per Al Jazeera. Watch whether the Quad can keep functioning without the UAE.",
+          "source": "Al Jazeera",
+          "date": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1920%2C1440",
+          "credit": "Photo: Getty Images via Al Jazeera",
+          "art": "globe"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "Sudan: the war between two generals",
+    "steps": [
+      "How it began: Sudan's army chief and the commander of the Rapid Support Forces (RSF) shared power after a 2021 coup. In April 2023 they fell out over a plan to hand power to civilians and fold the RSF, a roughly 100,000-strong force that grew out of the Janjaweed militias used in Darfur, into the army.",
+      "Key turning points: Fighting began in Khartoum and spread. The RSF took most of Darfur, and overran the city of El Fasher in late October 2025. The country now has two rival governments, one backed by the army in Port Sudan and one backed by the RSF in Nyala. A UN team found both sides committed war crimes.",
+      "Where it stands: the army holds the capital, the east, north and centre; the RSF holds Darfur and parts of Kordofan. Around 14 million people are displaced and as many as 400,000 may have died, according to Al Jazeera. The UAE has just left the Quad mediation group.",
+      "What each side wants: the army wants the RSF dissolved or absorbed under its command and rejects the Quad truce plan. The RSF wants a share of power and its own forces kept. The UAE denies arming the RSF. Quad mediators ask for a truce, a ceasefire and a civilian-led transition.",
+      "What to watch: whether the Quad keeps working without the UAE, whether any truce for aid deliveries holds, shifting front lines in Kordofan, and whether outside backers face pressure to stop supplying arms."
+    ],
+    "url": "https://www.thestar.com.my/news/world/2026/04/15/explainer-why-is-sudan-at-war-and-what-is-the-impact",
+    "source": "Reuters via The Star",
+    "art": "globe"
+  },
+  "recap": [
+    { "label": "Colombia", "line": "Grenade hits Caracol Radio building in Cali; fiscal bill stalls.", "art": "shield" },
+    { "label": "United States", "line": "Nvidia chief grilled for 12 hours over China ties.", "art": "chip" },
+    { "label": "Latin America", "line": "US senator proposes July 2027 election date for Venezuela.", "art": "ballot" },
+    { "label": "Europe", "line": "Huge Ukrainian drone raid; NATO split on shooting down missiles.", "art": "plane" },
+    { "label": "Asia and the Middle East", "line": "Kim visits Xi; Israel clears settler outposts after church attacks.", "art": "flag" },
+    { "label": "Africa", "line": "UAE leaves the Sudan peace Quad.", "art": "globe" }
+  ]
+}
