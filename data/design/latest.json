@@ -1,47 +1,36 @@
 {
   "section": "design",
-  "edition": "2026-11-26",
+  "edition": "2026-12-03",
   "brief": [
-    "Visa gets a standalone *V*, its own typeface and a sound.",
-    "Brazil's Caixa redraws its logo for the first time in almost 30 years, and keeps the *X*.",
-    "Figma adds native *3D* transforms, multi-image generation and an agent in FigJam and Slides.",
-    "A London artist turns 20 billboards into *maximalist* local collages.",
-    "Bogotá Design Festival is set for *April 27 to 30, 2027*."
+    "Fluoro dresses the Barbican's youth scheme in *neo-kitsch* sale-sign starbursts.",
+    "Saint-Urbain turns a Queens pizzeria into *Masani Pizza* with a family-drawn identity.",
+    "Pantone picks *Aqua Splash* (14-4812) as its 2027 Color of the Year.",
+    "Figma's agent is now live in *FigJam and Slides* on all paid plans."
   ],
   "groups": [
     {
       "name": "Brands and campaigns",
       "items": [
         {
-          "title": "Base Design gives Visa a standalone V, a custom typeface and a sound",
-          "summary": "Base Design has refreshed Visa's global identity after nearly two years of work, reported by It's Nice That on 24 November 2026. The wordmark and the core blue and yellow stay. New pieces: a standalone V symbol that carries the wordmark's wingtip, built for app icons, motion and some cards; Visa Sans, made with Displaay Type Foundry (six weights with italics, 115 languages, a 12-degree angle taken from the wordmark); a \"progress bar\" graphic device drawn from the bands of the original logo; extra colours; and a short sound, \"the ding\", for successful payments.\n\nThe lesson is restraint. Base Design's Min Lew says the goal was relevance, not recognition, so the team kept the equity and added tools for digital use. A designer can borrow two moves: keep one distinctive detail (the wingtip) exclusive to the logo and symbol, and give a system one simple device that behaves the same in print and in motion.",
+          "title": "Fluoro gives the Barbican's Young Barbican scheme a \"neo-kitsch\" refresh",
+          "summary": "London agency Fluoro© has refreshed the identity of Young Barbican, the Barbican's membership scheme for people aged 16 to 29, reported by It's Nice That on 30 November 2026. The concept is \"cultural fingerprints\": real members and their tastes drive the look. The palette is saturated pink, orange, yellow and blue, with bold black or white block type set in spiky starbursts borrowed from old-school sale signage. A hero film, A Day at the Barbican, treats the brutalist building as an instrument, layering ambient sounds recorded around the centre. Members get mock cards with personas such as \"film buff\" and \"music head\", and £6 tickets across cinema, galleries, concerts, theatre and dance.\n\nIt works because the loud, urgent \"everything must go\" language makes a serious institution feel like a place to belong, not a place to be impressed. A designer can borrow the move: take a familiar commercial format (here, the sale sign) and use it to say the opposite, an open invitation. Persona-based collateral is also a cheap way to make a system feel personal.",
           "source": "It's Nice That",
-          "date": "2026-11-24",
-          "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-          "image": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1440",
-          "credit": "Image: Base Design / Visa, via It's Nice That",
-          "art": "swatches",
+          "date": "2026-11-30",
+          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+          "image": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1440",
+          "credit": "Image: Fluoro© / Barbican, via It's Nice That",
+          "art": "megaphone",
           "cover": true
         },
         {
-          "title": "Caixa redraws its logo for the first time in almost 30 years",
-          "summary": "Brazil's state bank Caixa unveiled a new identity by Tátil Design on 9 November 2026, reviewed by Brand New on 18 November. The bank keeps its name and its famous X, but redraws the logotype in a unicase style that mixes capitals and lowercase. Tátil says the blue stands for lasting solidity and the orange for Brazil's diversity. The launch line is \"Vem realizar\", with a campaign by agency Alia, and the system covers more than 50 projects under one parent brand.\n\nThis is a good Latin American case of a rebrand that protects a 165-year-old equity while speaking to younger people. For designers: when one shape is the brand's strongest memory, redraw everything around it and leave it alone. Note that Brand New's full review is behind a paywall; the details above come from Brazilian trade coverage of the launch.",
-          "source": "Brand New",
-          "date": "2026-11-18",
-          "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_caixa_by_tatil_design.php",
-          "image": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/caixa_logo_before_after.png",
-          "credit": "Image: Brand New / Tátil Design",
-          "art": "grid"
-        },
-        {
-          "title": "Fiona Quadri turns 20 London billboards into maximalist local collages",
-          "summary": "London artist Fiona Quadri's series \"Abundance of Being\" fills 20 billboard sites across the city, commissioned by media company Buildhollywood for its \"Your Space Or Mine\" programme. Each collage responds to its site: Brixton Market and Vortex Jazz Club, for example. She made site visits and observational drawings, then combined them in a dense, colourful \"mosaic\" style. It's Nice That reported it on 26 November 2026; no run dates were given.\n\nShe wants billboards to offer joy instead of a sales pitch. The takeaway is that local specifics beat generic polish: drawing from real places, shops and people gives a layout richness that stock imagery cannot, and works well for carousels and campaigns too.",
+          "title": "Saint-Urbain renames a Queens pizzeria Masani Pizza and builds a family brand around it",
+          "summary": "Agency Saint-Urbain, led by Alex Ostroff, created the identity for Masani Pizza in Forest Hills, Queens, reported by It's Nice That on 1 December 2026. Food creators Mike and Alexandra Chau, behind the @foodbabyny account, bought the old Lillian Pizzeria and renamed it after their three children. The system has a hand-drawn wordmark with flared serifs, a red and gold MP monogram, red line drawings of the kids as chefs with the line \"A Family Business\", and a deep red, cream and pale yellow palette. Type pairs PP Neue York, Firelli Bold and HW Animo. The original sign was kept and re-spaced to read Masani. Applications include pizza boxes, slice packaging, caps, hoodies and matchbooks.\n\nThe lesson is how to remix nostalgia without copying it: the team drew on vintage fast-food pizza branding, New York signage and Forest Hills Stadium posters, and kept the sweetness in check. Keeping and adapting an existing sign is a smart, low-cost way to bridge past and present. The merch list is a reminder that a small-business identity should be planned as products, not just a logo.",
           "source": "It's Nice That",
-          "date": "2026-11-26",
-          "url": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
-          "image": "https://m.itsnicethat.com/original_images/jam_afternoon.png?class=w1440",
-          "credit": "Image: Fiona Quadri, via It's Nice That",
-          "art": "frame"
+          "date": "2026-12-01",
+          "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+          "image": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+          "credit": "Image: Saint-Urbain, via It's Nice That",
+          "art": "tag"
         }
       ]
     },
@@ -49,14 +38,12 @@
       "name": "Trends",
       "items": [
         {
-          "title": "Backslanted: a type series that leans the wrong way",
-          "summary": "Type designer Yury Ostromentsky (co-founder of CSTM Fonts) has made Backslanted, a series of typefaces that slant backward, covered by It's Nice That on 25 November 2026. It includes two sans styles, Regular and Super (the latter looks wind-blown), a spiky Script, and a Blackletter with a futuristic backward lean, plus alternates and ligatures. He made it as a response to a feeling of being overturned. The article gives no price or shop link.\n\nBackward slants feel unsettling, which is the point, and they are a useful tool for posters and social headlines that need tension. Use sparingly: one backslanted line against a calm layout does the work.",
-          "source": "It's Nice That",
-          "date": "2026-11-25",
-          "url": "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126",
-          "image": "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1440",
-          "credit": "Image: Yury Ostromentsky, via It's Nice That",
-          "art": "bezier"
+          "title": "Pantone names Aqua Splash its Color of the Year for 2027",
+          "summary": "Pantone announced PANTONE 14-4812 Aqua Splash as its Color of the Year 2027 on 1 December 2026. The company describes a refreshing blue-green that sits at the intersection of technology, nature and emotional well-being, and a \"soothing contrast\" to a distracting, deeply digital world. It also published six palettes, including Surf & Turf, A Place in Space and Destinations, which can be used in Pantone Connect. It follows Cloud Dancer, the white pick for 2026.\n\nFor a designer, the signal is a move from neutrals back to a clear, cool colour with a calm, restorative mood. Expect it in wellness, travel and tech branding and in social templates through 2027. Treat it as a client talking point, not a rule: test it against your own palettes, and note how well it pairs with warm accents like coral or sand.",
+          "source": "Pantone",
+          "date": "2026-12-01",
+          "url": "https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes",
+          "art": "swatches"
         }
       ]
     },
@@ -64,25 +51,14 @@
       "name": "Tools",
       "items": [
         {
-          "title": "Figma adds native 3D, multi-image generation and an agent for FigJam and Slides",
-          "summary": "Figma's release notes show a busy fortnight. On 12 November a 3D transform effect lets you rotate objects on three axes inside Figma and send designs to code via Dev Mode or the Figma MCP. On 18 November Make image and Edit image can produce two, four or six images from one prompt, or run one prompt across up to three models. On 23 November the Figma agent became generally available in FigJam and Slides for paid plans. Motion also gained physics-based springs and Lottie export previews on 10 November.\n\nFor a designer who builds carousels and decks, 3D transforms and multi-image generation save trips to other apps, and the agent in Slides could speed up presentation drafts. Check your plan first: the agent is paid-plan only, and the AI image tools may use credits.",
-          "source": "Figma Release Notes",
+          "title": "Figma's agent is now available in FigJam and Slides",
+          "summary": "Figma announced on 23 November 2026 that its agent is generally available in FigJam and Figma Slides on all paid plans. In FigJam it can set up brainstorm boards, build journey maps from research, group sticky notes into themes, organise action items with owners and due dates, and turn board feedback into a draft spec. In Slides it can turn a spec, script or attachment into an outline and a draft deck, adapt a deck for another audience, shorten copy, estimate runtime from speaker notes and fill charts from spreadsheet data. It also pulls context from connected tools. Figma did not state pricing or credit limits in the post.\n\nWhy it matters: presentations and workshop boards are a big part of freelance work, and a first draft from a brief or brand template can save hours. Treat the output as a rough outline and keep your own hand on the story and layout. It sits alongside the Figma agent in Dev Mode (19 November) and mobile FigJam updates (20 November).",
+          "source": "Figma",
           "date": "2026-11-23",
-          "url": "https://www.figma.com/release-notes/",
-          "art": "cursor"
-        }
-      ]
-    },
-    {
-      "name": "Events",
-      "items": [
-        {
-          "title": "Bogotá Design Festival returns April 27 to 30, 2027",
-          "summary": "The 13th Bogotá Design Festival is announced for 27 to 30 April 2027 in Bogotá, according to the festival's own site. The page names no venue and lists no ticket price. Past editions have been mostly free with prior registration, but nothing is confirmed for 2027. Registration is through the \"Inscribirse aquí\" section of bogotadesignfestival.co.\n\nBook the dates now and watch the site for the programme. Venue and price: no confirmed details found yet.",
-          "source": "Bogotá Design Festival",
-          "date": "2026-11-26",
-          "url": "https://www.bogotadesignfestival.co/",
-          "art": "calendar"
+          "url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+          "image": "https://cdn.sanity.io/images/599r6htc/regionalized/788c8b94cba16df5c795728f974aca117a196962-1694x948.png?w=1200&q=70&fit=max&auto=format",
+          "credit": "Image: Figma",
+          "art": "wand"
         }
       ]
     }

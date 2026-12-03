@@ -1,0 +1,66 @@
+{
+  "section": "design",
+  "edition": "2026-12-03",
+  "brief": [
+    "Fluoro dresses the Barbican's youth scheme in *neo-kitsch* sale-sign starbursts.",
+    "Saint-Urbain turns a Queens pizzeria into *Masani Pizza* with a family-drawn identity.",
+    "Pantone picks *Aqua Splash* (14-4812) as its 2027 Color of the Year.",
+    "Figma's agent is now live in *FigJam and Slides* on all paid plans."
+  ],
+  "groups": [
+    {
+      "name": "Brands and campaigns",
+      "items": [
+        {
+          "title": "Fluoro gives the Barbican's Young Barbican scheme a \"neo-kitsch\" refresh",
+          "summary": "London agency Fluoro© has refreshed the identity of Young Barbican, the Barbican's membership scheme for people aged 16 to 29, reported by It's Nice That on 30 November 2026. The concept is \"cultural fingerprints\": real members and their tastes drive the look. The palette is saturated pink, orange, yellow and blue, with bold black or white block type set in spiky starbursts borrowed from old-school sale signage. A hero film, A Day at the Barbican, treats the brutalist building as an instrument, layering ambient sounds recorded around the centre. Members get mock cards with personas such as \"film buff\" and \"music head\", and £6 tickets across cinema, galleries, concerts, theatre and dance.\n\nIt works because the loud, urgent \"everything must go\" language makes a serious institution feel like a place to belong, not a place to be impressed. A designer can borrow the move: take a familiar commercial format (here, the sale sign) and use it to say the opposite, an open invitation. Persona-based collateral is also a cheap way to make a system feel personal.",
+          "source": "It's Nice That",
+          "date": "2026-11-30",
+          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+          "image": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1440",
+          "credit": "Image: Fluoro© / Barbican, via It's Nice That",
+          "art": "megaphone",
+          "cover": true
+        },
+        {
+          "title": "Saint-Urbain renames a Queens pizzeria Masani Pizza and builds a family brand around it",
+          "summary": "Agency Saint-Urbain, led by Alex Ostroff, created the identity for Masani Pizza in Forest Hills, Queens, reported by It's Nice That on 1 December 2026. Food creators Mike and Alexandra Chau, behind the @foodbabyny account, bought the old Lillian Pizzeria and renamed it after their three children. The system has a hand-drawn wordmark with flared serifs, a red and gold MP monogram, red line drawings of the kids as chefs with the line \"A Family Business\", and a deep red, cream and pale yellow palette. Type pairs PP Neue York, Firelli Bold and HW Animo. The original sign was kept and re-spaced to read Masani. Applications include pizza boxes, slice packaging, caps, hoodies and matchbooks.\n\nThe lesson is how to remix nostalgia without copying it: the team drew on vintage fast-food pizza branding, New York signage and Forest Hills Stadium posters, and kept the sweetness in check. Keeping and adapting an existing sign is a smart, low-cost way to bridge past and present. The merch list is a reminder that a small-business identity should be planned as products, not just a logo.",
+          "source": "It's Nice That",
+          "date": "2026-12-01",
+          "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+          "image": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+          "credit": "Image: Saint-Urbain, via It's Nice That",
+          "art": "tag"
+        }
+      ]
+    },
+    {
+      "name": "Trends",
+      "items": [
+        {
+          "title": "Pantone names Aqua Splash its Color of the Year for 2027",
+          "summary": "Pantone announced PANTONE 14-4812 Aqua Splash as its Color of the Year 2027 on 1 December 2026. The company describes a refreshing blue-green that sits at the intersection of technology, nature and emotional well-being, and a \"soothing contrast\" to a distracting, deeply digital world. It also published six palettes, including Surf & Turf, A Place in Space and Destinations, which can be used in Pantone Connect. It follows Cloud Dancer, the white pick for 2026.\n\nFor a designer, the signal is a move from neutrals back to a clear, cool colour with a calm, restorative mood. Expect it in wellness, travel and tech branding and in social templates through 2027. Treat it as a client talking point, not a rule: test it against your own palettes, and note how well it pairs with warm accents like coral or sand.",
+          "source": "Pantone",
+          "date": "2026-12-01",
+          "url": "https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes",
+          "art": "swatches"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "items": [
+        {
+          "title": "Figma's agent is now available in FigJam and Slides",
+          "summary": "Figma announced on 23 November 2026 that its agent is generally available in FigJam and Figma Slides on all paid plans. In FigJam it can set up brainstorm boards, build journey maps from research, group sticky notes into themes, organise action items with owners and due dates, and turn board feedback into a draft spec. In Slides it can turn a spec, script or attachment into an outline and a draft deck, adapt a deck for another audience, shorten copy, estimate runtime from speaker notes and fill charts from spreadsheet data. It also pulls context from connected tools. Figma did not state pricing or credit limits in the post.\n\nWhy it matters: presentations and workshop boards are a big part of freelance work, and a first draft from a brief or brand template can save hours. Treat the output as a rough outline and keep your own hand on the story and layout. It sits alongside the Figma agent in Dev Mode (19 November) and mobile FigJam updates (20 November).",
+          "source": "Figma",
+          "date": "2026-11-23",
+          "url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+          "image": "https://cdn.sanity.io/images/599r6htc/regionalized/788c8b94cba16df5c795728f974aca117a196962-1694x948.png?w=1200&q=70&fit=max&auto=format",
+          "credit": "Image: Figma",
+          "art": "wand"
+        }
+      ]
+    }
+  ]
+}
