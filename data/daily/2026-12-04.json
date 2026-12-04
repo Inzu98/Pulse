@@ -1,0 +1,174 @@
+{
+  "section": "daily",
+  "edition": "2026-12-04",
+  "brief": [
+    "Venezuela's opposition figure *Gonzalez* returns home after two years in exile.",
+    "Nvidia's chief admits his chips are being *smuggled* to China, in his first public testimony.",
+    "Russia hits Kyiv hard and claims a *forged* Macron call is real.",
+    "Denmark joins France's *nuclear* umbrella as trust in the US wavers.",
+    "In Colombia, a wave of *explosive attacks* hits Valle, Cauca and Nariño."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "Explosive attacks hit roads, power and police across Valle, Cauca and Nariño",
+          "summary": "Celsia, a Colombian energy company, reported an explosive attack on Thursday 3 December at the water intake of its Alto Tuluá hydroelectric plant (19.9 MW), between Tuluá and Buga in Valle del Cauca. Nobody was hurt, but the company suspended operations while damage is assessed. Celsia called it a terrorist attack; the article names no perpetrator. The same week, two men on a motorbike threw an explosive at the Estambul toll on the Cali-Palmira road, damaging two booths, and a vehicle loaded with explosives hit the Cano Bajo toll in Nariño on 2 December. In Cali, an explosive was thrown at the building that houses Caracol Radio on 2 December, with no injuries.\n\nEl Tiempo describes a series of attacks on road, energy, media and police targets in Valle del Cauca, Cauca and Nariño, and says the army destroyed 13 explosive devices in Cauca. Celsia warns that attacks on energy infrastructure put national supply at risk during the current El Niño dry spell. Watch for who claims or is blamed for the attacks, and for the investigation announced by police and prosecutors.",
+          "source": "El Tiempo",
+          "date": "2026-12-03",
+          "url": "https://www.eltiempo.com/colombia/cali/ataque-con-explosivos-paraliza-operaciones-de-una-central-hidroelectrica-de-celsia-entre-los-municipios-de-tulua-y-buga-en-el-centro-del-valle-3606838",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "Nvidia's Jensen Huang admits chips are likely being smuggled, in his first public testimony",
+          "summary": "Nvidia CEO Jensen Huang told the US Senate Banking Committee on Thursday 3 December that he \"regretfully\" believes computers containing Nvidia chips are being smuggled overseas, blaming a \"very complicated\" supply chain. He said Nvidia never intentionally diverted its technology. Committee chair Tim Scott said national security \"was jeopardised\"; Senator Elizabeth Warren accused Huang of repeatedly lying to the public and investors. Separately, Representative Gregory Meeks said Nvidia's general counsel testified that Huang floated hiring Alice Huang, a suspected Chinese spy he had an affair with, for a China government-relations role. Huang said he did not believe she was a Chinese asset.\n\nThis follows a roughly 12-hour closed-door session earlier in the week. Huang resigned as CEO on 12 November after the affairs came to light and was reinstated on 23 November after Trump intervened. Trump posted that if investigations find nothing important, Huang should be left to focus on the company. Nothing further has been scheduled yet.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
+          "image": "https://s.france24.com/media/display/7a27a98c-ef31-11f1-a3b3-7347ce762d59/w:1280/p:16x9/2026-12-03T155004Z-634725129-HP1EMC317ZD00-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg",
+          "credit": "Photo: Reuters via France 24",
+          "art": "chip"
+        },
+        {
+          "title": "Trump issues 63 pardons and commutations, the most in one day since Clinton",
+          "summary": "The White House said Donald Trump granted 63 acts of clemency on Thursday 3 December, including people convicted of drug offenses and nine convicted of criminal Clean Air Act violations. Two recipients named so far are Chris Young, who was serving two life sentences for drug trafficking, and Ferome Jason Brown. The full list had not yet been posted by the Office of the Pardon Attorney.\n\nAl Jazeera says it is the largest batch since Bill Clinton's second term. Trump had reportedly granted about 220 pardons in his second term before this, already more than the 144 of his first. Critics question whether clemency rewards political supporters; Trump's actions have mostly targeted people he believes were unfairly prosecuted.",
+          "source": "Al Jazeera",
+          "date": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations",
+          "art": "scale"
+        }
+      ]
+    },
+    {
+      "name": "Latin America",
+      "items": [
+        {
+          "title": "Venezuela's Edmundo Gonzalez returns home after two years in exile",
+          "summary": "Edmundo Gonzalez Urrutia, 77, the opposition candidate who claimed victory in Venezuela's July 2024 election, landed in Venezuela late on Thursday 3 December, ending two years in exile in Spain. Supporters mobbed him at the airport, and opposition leader Maria Corina Machado, who returned in October, greeted him. He called himself \"the custodian of a mandate that belongs to the Venezuelan people\" and said US intervention brought \"changes\" but much remains to be done.\n\nIn 2024 the electoral council, dominated by Maduro's Socialists, declared Maduro the winner, while opposition tallies showed Gonzalez ahead. The US captured Maduro in a January 2026 raid in Caracas. Washington then backed his former deputy Delcy Rodriguez as interim leader, and parts of the old government remain in power. The opposition wants elections in July 2027; Rodriguez says she is committed to a vote but has set no date.",
+          "source": "France 24",
+          "date": "2026-12-04",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+          "cover": true,
+          "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1280/p:16x9/AP25029696674356.jpg",
+          "credit": "Photo: AP via France 24",
+          "art": "ballot"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Russia kills at least 10 in Kyiv; Ukraine and Russia trade huge drone and ship attacks",
+          "summary": "Kyiv Mayor Vitali Klitschko said at least 10 people died in Russian strikes on the city on Thursday 3 December, four of them at a shopping centre in the Obolon district; police said six more died in strikes on homes. A UN spokesperson called it some of the most intense attacks on Kyiv since 2022. Russia's defence ministry said it shot down 918 Ukrainian drones overnight over more than 20 regions and Crimea, and claimed it hit two cargo ships near Odesa that it said carried weapons. There was no independent confirmation of that claim.\n\nGermany says an earlier strike damaged its embassy in Kyiv; Russia says no proof has been given. Berlin summoned Russia's ambassador and announced more IRIS-T air-defence missiles for Ukraine. Poland's possible help in shooting down missiles over Ukraine is also under discussion. Watch for whether Europe's air-defence commitments grow.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+          "image": "https://s.france24.com/media/display/e4d5046c-eee3-11f1-997b-7347ce762d59/w:1280/p:16x9/2026-12-02T192212Z-1533694947-RC2QZOADLAGP-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg",
+          "credit": "Photo: Reuters via France 24",
+          "art": "plane"
+        },
+        {
+          "title": "Russia summons French and British ambassadors over a transcript both say is fake",
+          "summary": "Russia summoned the French and British ambassadors on 3 December over a purported transcript of a call between French President Emmanuel Macron and UK Prime Minister Andy Burnham about Ukraine. Foreign Minister Sergei Lavrov said he had \"all grounds to believe the transcript is authentic\" but showed no evidence; the Kremlin said it shows both countries want to prolong the war. The French presidency called it a \"crude forgery\" and Downing Street called it \"fake\".\n\nThe document first appeared in Japanese, according to the outlet Meduza, which also noted grammatical errors in the versions it saw. Its origin is unclear. It comes as Britain and France warn of Russian disinformation and covert operations as the war enters its fifth year.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+          "image": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1280/p:16x9/AP26246381389752.jpg",
+          "credit": "Photo: AP via France 24",
+          "art": "newspaper"
+        },
+        {
+          "title": "Denmark joins France's nuclear umbrella",
+          "summary": "Danish Prime Minister Mette Frederiksen and French President Emmanuel Macron signed a declaration of intent on nuclear deterrence cooperation in Paris on Thursday 3 December. Copenhagen has said it does not involve nuclear weapons on Danish soil. About a dozen European countries have now signed up, including Germany, Poland, the Netherlands, Belgium, Sweden and Greece. Frederiksen cited Russia's war and a rise in Russian sabotage and cyberattacks; the Kremlin denies such actions.\n\nFor decades Europe relied mainly on the US nuclear deterrent. With ties to Washington strained under Trump, Macron said in March that France would expand its arsenal and work with partners. France has about 290 warheads, against 225 for Britain and over 5,000 each for Russia and the US.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
+          "image": "https://s.france24.com/media/display/ff719454-ef13-11f1-8b2c-bb901a9e300d/w:1280/p:16x9/AFP-20261203-D9DB3Q6-v1-HighRes-FranceDenmarkPoliticsDiplomacy.jpg",
+          "credit": "Photo: AFP via France 24",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "Asia and the Middle East",
+      "items": [
+        {
+          "title": "Houthi missile debris hits a tower in central Riyadh for the first time",
+          "summary": "Saudi Arabia said Yemen's Houthis fired a cruise missile at Riyadh early on Thursday 3 December. Air defences intercepted it, but debris tore a hole across the upper floors of Taawanyah Tower in the Al-Olaya district, which holds hotels, offices and banks. Saudi civil defence reported four people injured, two Saudis and two Egyptians, with minor to moderate injuries. The Houthis had not commented on the strike in the report. It is unclear whether the tower was the target.\n\nThe Iran-backed Houthis are fighting the Saudi-backed Yemeni government, in a war that reignited in July after a 2022 truce. Strikes are near-daily, and Riyadh's tallest skyscraper was hit on 24 November. Hits on city centres undercut Saudi Arabia's ambition to be a business and travel hub.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+          "image": "https://s.france24.com/media/display/1f200992-ef01-11f1-add5-39135063a4e7/w:1280/p:16x9/d6f6a59a159977fdd0699333b5f6d83d6006e4ad.jpg",
+          "credit": "Photo: France 24",
+          "art": "bolt"
+        },
+        {
+          "title": "Israel: Eisenkot closes in on a government to replace Netanyahu",
+          "summary": "Former army chief Gadi Eisenkot moved closer to forming Israel's next government on Thursday 3 December after all six lawmakers elected with Naftali Bennett defied him and backed Eisenkot. Israel voted on 27 October, and President Isaac Herzog gave Eisenkot until Sunday to form a government, with a possible 14-day extension. Tel Aviv's main stock index rose more than 3% on the news.\n\nEisenkot must still win over ultra-Orthodox parties, whose main demand is keeping the military-service exemption for seminary students. Shas has so far stayed loyal to Netanyahu, whom Trump endorsed. Netanyahu is pushing Trump to back another attack on Iran, while Eisenkot sees no urgency, according to France 24. Watch Sunday's deadline.",
+          "source": "France 24",
+          "date": "2026-12-03",
+          "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot",
+          "image": "https://s.france24.com/media/display/16651c46-eeef-11f1-8db0-abf6b28f8633/w:1024/p:16x9/2026-12-01T133535Z-1651682334-RC2L5OAR7KKZ-RTRMADP-3-ISRAEL-POLITICS.jpg",
+          "credit": "Photo: Reuters via France 24",
+          "art": "ballot"
+        },
+        {
+          "title": "Iran says tankers hit mines in Hormuz and the strait stays closed",
+          "summary": "Iran's Revolutionary Guard navy said three tankers were hit by explosions and fires after striking naval mines in the Strait of Hormuz since Thursday night, and two others turned back, according to Al Jazeera's live coverage on 4 December. Iran's security council chief Mohsen Rezaei said the strait will stay closed until Iran's conditions are met in full, and that Trump \"lacks the courage to admit defeat\". These are Iranian claims; the report does not independently confirm them.\n\nHormuz is the narrow sea route for much of the world's oil, so its closure matters for fuel prices everywhere. Mediators have been focused on reopening it as part of talks to end the war between Iran and the US. Watch for independent confirmation and any new talks.",
+          "source": "Al Jazeera",
+          "date": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+          "art": "ship"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "US and China: a rivalry over trade and chips",
+    "steps": [
+      "How it began: after decades of trade growth, Washington launched a tariff war on China in 2018, in Trump's first term, accusing it of unfair trade practices.",
+      "Key turning points: a 2020 Phase One deal tried to calm the war. In 2025 tariffs spiked, China curbed rare-earth exports, and a truce cut US tariffs on China from 145% to 30%, Reuters reported.",
+      "Where it stands: chips are now the battleground. The US approved some Nvidia chip sales to China in January 2026, and this week Congress grilled Nvidia's CEO over smuggling.",
+      "What each side wants: Washington wants to keep China from advanced AI chips and cut its trade deficit. Beijing wants tariffs and export limits eased and says it should not be held back.",
+      "What to watch: the follow-up to the Nvidia hearings, any new chip export rules, and whether the tariff truce holds."
+    ],
+    "url": "https://www.cfr.org/timeline/us-china-relations",
+    "source": "Council on Foreign Relations",
+    "art": "globe"
+  },
+  "recap": [
+    {
+      "label": "Colombia",
+      "line": "Explosive attacks hit roads, a power plant and police.",
+      "art": "shield"
+    },
+    {
+      "label": "United States",
+      "line": "Nvidia chief admits chip smuggling; Trump issues 63 pardons.",
+      "art": "chip"
+    },
+    {
+      "label": "Latin America",
+      "line": "Gonzalez returns to Venezuela after two years in exile.",
+      "art": "ballot"
+    },
+    {
+      "label": "Europe",
+      "line": "Deadly Kyiv strikes; Denmark joins French nuclear umbrella.",
+      "art": "plane"
+    },
+    {
+      "label": "Asia and the Middle East",
+      "line": "Houthi missile debris hits Riyadh; Eisenkot nears Israeli government.",
+      "art": "flag"
+    }
+  ]
+}
