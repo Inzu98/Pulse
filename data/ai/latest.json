@@ -1,45 +1,47 @@
 {
   "section": "ai",
-  "edition": "2026-11-27",
+  "edition": "2026-12-04",
   "brief": [
-    "The New York Times now bars photographers from *Photoshop 2027*, reported PetaPixel, over its new AI tools.",
-    "Photographers signed a statement against Australia's plans to loosen *copyright* for AI training.",
-    "Viewers accuse Fincher's new Netflix film of *AI visuals*; the claim is unproven.",
-    "Creators say AI *reskins* of their viral videos are circulating with synthetic characters.",
-    "Try this week: *Magic Layers* to rescue flat files, and Photoshop's Remove tool for shadows and reflections."
+    "Instagram will cut the reach of *unlabeled* realistic AI images, so photoreal work needs a label.",
+    "Oxford named *slopaganda* its word of the year; brands are now showing the hands behind their work.",
+    "Automattic bought *Miles*, an AI agent that turns a brief into a WordPress theme.",
+    "A free font, *Sans AI*, scrambles text when AI bots scrape it.",
+    "Try this week: *Generative Expand* for new formats, and step-by-step Gemini edits for carousels."
   ],
   "groups": [
     {
-      "name": "What’s new",
+      "name": "What's new",
       "items": [
         {
-          "title": "New York Times bars photographers from using Photoshop 2027",
+          "title": "Instagram will limit the reach of realistic AI images that aren't labeled",
+          "summary": "On December 2, Instagram said realistic AI-generated content that could pass for an authentic photo must carry an AI disclosure. Unlabeled posts become ineligible for recommendations to new audiences, and profiles that repeatedly skip the label lose recommendation eligibility. Clearly stylized work, such as cartoons and digital art, and content with only minor AI edits does not need a label. Creators get a warning before publishing if the file carries industry-standard AI signals, and can request a review if they think a post was flagged by mistake. Meta also says it recently added a \"Captured with a camera\" label for media it can confirm came from a camera.\n\nFor a designer posting client work or your own, the line to watch is realism. A photoreal AI product shot or portrait in a carousel can lose reach if it goes out unlabeled; an illustration or stylized graphic should not. Check what your export tools write into file metadata, and label anything photoreal before it goes live. Treat the exact enforcement as unproven until you see it in your own analytics.",
+          "source": "TechCrunch",
+          "date": "2026-12-02",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
           "cover": true,
-          "summary": "PetaPixel reported on November 24 that The New York Times prohibits its photographers from using Photoshop 2027 (version 28.0.0). PetaPixel notes the release added many AI-powered editing features, including generative tools, and that photojournalists are taking note of the heavier focus on generative AI. I could not open the full article, so the exact wording of the Times' rule and its scope are not confirmed here. Creative Bloq also published a column on November 26 on how Adobe might win back trust after the ban.\n\nFor a designer this is a reminder that editorial clients are drawing hard lines about which tools touch their images. If you deliver to news or magazine clients, ask early what their AI policy covers: generative fill, expand, relight, or any edit. Keep a plain list of which tools you used on each file; it is cheap to do and saves a dispute later.",
-          "source": "PetaPixel",
-          "date": "2026-11-24",
-          "url": "https://petapixel.com/2026/11/24/new-york-times-prohibits-photographers-from-using-photoshop-2027/",
-          "image": "https://petapixel.com/assets/uploads/2026/11/nyt-photoshop-featured.jpg",
-          "credit": "Photo: PetaPixel",
-          "art": "doc"
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+          "credit": "Photo: Jonathan Raa/NurPhoto / Getty Images, via TechCrunch",
+          "art": "camera"
         },
         {
-          "title": "Photographers sign statement against Australia's AI copyright plans",
-          "summary": "PetaPixel reported on November 25 that photographers have signed a statement protesting the Australian government's plans to weaken copyright law to benefit AI companies. The report's details were not readable to me beyond that summary, so the number of signers and the specific proposal are not confirmed here. For background, Australia's attorney-general ruled out a text-and-data-mining exception in October 2025, so this appears to be a fresh round of the debate.\n\nWhy it matters: the rules on training data decide whether the people who made the images behind AI tools get asked or paid. If you sell illustration, photography or type, watch how this settles, because the same arguments are running in the US, UK and EU. It is also a prompt to check the licence terms on any stock or AI-made asset you put in client work.",
-          "source": "PetaPixel",
-          "date": "2026-11-25",
-          "url": "https://petapixel.com/2026/11/25/photographers-protest-australias-plans-to-weaken-copyright-laws-for-ai/",
-          "image": "https://petapixel.com/assets/uploads/2026/11/australia-camera.jpg",
-          "credit": "Photo: PetaPixel",
-          "art": "scale"
+          "title": "Automattic buys Miles, an AI agent that turns a brief into a WordPress theme",
+          "summary": "Automattic, the company behind WordPress.com, said on December 3 that it has acquired Miles, an AI design agent built by long-time Automattic developer Andy Peatling. You can start from a text prompt, an existing website or a document, and Miles produces a design brief and direction, suggesting themes, tone, imagery and layout. You keep iterating, then export the result as a block WordPress theme you can keep editing. Peatling will keep building it. Automattic is also in the middle of a reorganization with executive departures and layoffs, according to TechCrunch.\n\nIf you hand off websites as part of a brand identity project, this is the direction tools are moving: brief in, theme out. Treat the output as a starting point for layout and tone, not a finished identity. No pricing was reported, so check before promising it to a client.",
+          "source": "TechCrunch",
+          "date": "2026-12-03",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "credit": "Image: Bryce Durbin / TechCrunch",
+          "art": "wand"
         },
         {
-          "title": "Google patent describes feeds of personalized AI-made video and ads",
-          "summary": "The Verge reported on November 25 that Google filed a patent last May, published last week, for a system called My Channel. It would use a person's demographic data and viewing history to write prompts for an AI model that generates personalized videos and advertisements. The patent has been rejected, but Google could appeal or resubmit an amended version. A patent is not a product, and Google has announced no launch.\n\nThe idea matters to anyone making ads and social content: if feeds can be generated per viewer, the single hero campaign gives way to endless variants. Treat it as a signal to keep your brand system strict, since templates, type and color rules are what hold up when content is produced at scale.",
+          "title": "Google tests Pillowfort, a Gemini 4 tool for making 2D and 3D games with AI",
+          "summary": "Google announced Pillowfort on December 3, an experimental tool built on its Gemini 4 models for building, iterating on and publishing 2D and 3D games. You can start from guided questions about concept and visual style, or upload your own sketches and assets, which Google says are not used to train its models. You can pause a running game and circle, sketch or pin comments on the screen to request changes. Projects can be shared as a hosted link or exported as a ZIP. Google says the studios Ustwo and Plai have already built games with it.\n\nThe interesting part for a designer is the interface: drawing on the canvas to direct the AI, instead of typing long prompts. Expect that pattern to reach graphic tools. It is an experiment, so the details of access were not confirmed here.",
           "source": "The Verge",
-          "date": "2026-11-25",
-          "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-          "art": "play"
+          "date": "2026-12-03",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "credit": "Image: Google, via The Verge",
+          "art": "controller"
         }
       ]
     },
@@ -47,24 +49,34 @@
       "name": "How people use it",
       "items": [
         {
-          "title": "Fincher's new Netflix film is accused of AI visuals; no confirmation yet",
-          "summary": "The Verge reported on November 24 that early screenings of David Fincher's The Further Mis-Adventures of Cliff Booth, a sequel to Once Upon a Time in Hollywood starring Brad Pitt, led viewers to claim on social media that the film has uncanny, inconsistent visuals and looks like AI slop. The film premiered November 25. Netflix has reportedly bought InterPositive, an AI post-production company, and one report links Fincher to its tools, but that connection is an inference and I found no confirmation from Netflix or Fincher.\n\nThe lesson for creatives is about perception: audiences now hunt for AI tells, and suspicion alone can damage a project. If you use AI in client work, decide in advance what you will disclose, and check generated elements closely for inconsistent hands, text and repeated details before delivery.",
-          "source": "The Verge",
-          "date": "2026-11-24",
-          "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.001873779297,0,79.998126220703,100",
-          "credit": "Image: Netflix, via The Verge",
-          "art": "play"
+          "title": "Oxford picks 'slopaganda' as its word of the year",
+          "summary": "Oxford University Press chose \"slopaganda\" as its 2026 word of the year, ahead of \"doomerism\", \"microdrama\" and \"post-literate\". It defines it as \"low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media\". Oxford says use of the word has risen 1300% since an academic paper on generative AI and political messaging last year. Creative Bloq ties the word to the wave of cheap AI advertising brands have run this year.\n\nFor a designer this is a client conversation tool: audiences now have a name for work that looks machine-made and thoughtless. Craft, specific ideas and visible authorship are becoming selling points, and a deck that explains where AI was used and where it wasn't will help.",
+          "source": "Creative Bloq",
+          "date": "2026-12-02",
+          "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+          "image": "https://cdn.mos.cms.futurecdn.net/JTaQUjdTmyd248qzNVnHEB-1920-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "newspaper"
         },
         {
-          "title": "Creators say AI characters are replacing them in copies of their viral videos",
-          "summary": "PetaPixel reported on November 25 that content creators are finding AI-generated versions of their videos in which almost everything is identical except that they have been swapped for AI-generated characters. The full article was not readable to me, so platforms, examples and numbers are not confirmed here.\n\nIf your social content is distinctive, expect it to be copied this way. Keep dated source files and drafts as proof of authorship, put recognizable branding in the frame and not only in an overlay, and check the platform's reporting tools for impersonation before you need them.",
-          "source": "PetaPixel",
-          "date": "2026-11-25",
-          "url": "https://petapixel.com/2026/11/25/ai-generated-characters-are-stealing-content-creators-viral-videos/",
-          "image": "https://petapixel.com/assets/uploads/2026/11/AI-Character-Stealing-Content-Creators-Work-Reskinning.jpg",
-          "credit": "Photo: PetaPixel",
-          "art": "people"
+          "title": "Spotify shows the hands behind Wrapped as AI-slop accusations spread",
+          "summary": "On December 2, Spotify posted a behind-the-scenes look at its 2026 Wrapped teaser, showing in-person photography and hand-cut melons in a \"how it started, how it's going\" format. Creative Bloq reads it as brands feeling the need to prove no AI was involved, and points to Laika's film Wildwood, marketed with \"from the hands that made Coraline\". That is the outlet's interpretation, not a statement from Spotify. The context: fans disliked Spotify's AI podcast version of Wrapped in 2024, and AI features and fake AI artists have cost the platform some trust.\n\nHandmade process is turning into a marketing asset. Photograph or screen-record your own process on a client project, such as sketches, type tests and print proofs, and use it in case studies and social posts.",
+          "source": "Creative Bloq",
+          "date": "2026-12-02",
+          "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+          "image": "https://cdn.mos.cms.futurecdn.net/QBJJgxayiGjMzPtSWSEvNB-1920-80.jpg",
+          "credit": "Image: Spotify, via Creative Bloq",
+          "art": "camera"
+        },
+        {
+          "title": "A free font called Sans AI scrambles text for AI scrapers",
+          "summary": "Sans AI, reported on December 3, looks like Courier but turns into nonsense when the text is copied or scraped. It was developed with the Australian Writers' Guild and the agency TBWA\\Australia, with the letterforms designed by Eino Korkala and Daniel Coull of Public Letters in Helsinki. Each character is swapped for a random hidden code that only a document's unique copy of the font can turn back into the right shape. The 395-character font keeps Courier spacing, so screenplay line lengths and page counts stay intact. For PDFs there is a converter that returns a protected file. Creative Bloq calls it free; the makers say it cannot fully stop scraping, only make it harder.\n\nIt is a useful example of designers answering AI training with typography. Be careful before using it for anything that must stay accessible: scrambled text underneath may also trouble screen readers and search.",
+          "source": "Creative Bloq",
+          "date": "2026-12-03",
+          "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+          "image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "bezier"
         }
       ]
     },
@@ -72,28 +84,32 @@
       "name": "Use it in your work",
       "items": [
         {
-          "title": "Turn a flat PNG or JPG into editable layers with Canva Magic Layers",
-          "summary": "Canva's help center says Magic Layers splits a flat image into separate editable elements, keeping the layout and hierarchy. In a design, upload the image, select it, choose Edit in the toolbar, then Magic Layers; from the homepage you can start from the Magic Layers tile. It takes single-page PNG or JPG files up to 5000px on the longest edge, and works best on graphics, illustrations and stylized visuals; photos may not separate cleanly. Canva's page did not state plan requirements in what I read, so check whether your plan includes it.\n\nTry it on an old client carousel slide or a flattened social post when the source file is lost: split it, swap the text, move the elements, and re-export in a new size. Always review the layer edges before sending.",
-          "source": "Canva Help Center",
-          "date": "2026-11-27",
-          "url": "https://www.canva.com/help/editable-magic-layers/",
-          "art": "wand"
-        },
-        {
-          "title": "Remove an object and its shadow and reflection in Photoshop 28",
-          "summary": "CG Channel reports that Photoshop 28.0 adds \"Remove related elements\" to the Remove tool. It deletes the object and the traces it left, such as shadows, reflections, smoke, steam, water ripples and footprints. It runs online and uses generative credits; CG Channel notes single-app Photoshop plans include 25 free credits a month, with more through a separate Firefly subscription, so it is a paid tool. The article was updated on October 12, 2026.\n\nUse it to clean product photos and mockup backgrounds before they go into a brand deck or social post. Work on a duplicate layer, check the fill edges at 100% zoom, and tell clients with strict AI rules (see the New York Times story above) that the tool is generative.",
-          "source": "CG Channel",
-          "date": "2026-10-12",
-          "url": "https://www.cgchannel.com/2026/11/adobe-releases-photoshop-28-0/",
-          "art": "wand"
-        },
-        {
-          "title": "Keep a carousel's look consistent with style references in Firefly Boards",
-          "summary": "Adobe's help pages say Firefly Boards lets you use an image on the canvas as a guide for new images: \"Use as style references\" matches the style and \"Use as composition reference\" matches layout and structure. You can also remix two or more selected images, arrange them in rows or a mosaic, and group them into artboards. Boards is part of Adobe Firefly; Adobe's pages I read did not list a plan, and generation likely uses credits, so check your plan.\n\nA practical test: pick one approved slide or brand image, set it as the style reference, and generate the remaining visuals for a five-slide carousel. Then move the results into Photoshop or Canva and set the type yourself, since you control the type and the brand system best.",
+          "title": "Resize a finished design with Generative Expand in Photoshop",
+          "summary": "Take a finished social post or carousel slide and extend its canvas for a new format, such as turning a square into a story or a banner. In Photoshop, use the Crop tool to drag the canvas wider or taller, choose Generative Expand in the Contextual Task Bar and generate. Adobe's guide says to leave the prompt blank so Photoshop extends the image from what's there, and that each generation uses one generative credit. It is a paid tool with a monthly credit allowance; check your plan's number.\n\nThis works for photo and texture backgrounds, not for type or logos, so extend the background layer only and keep text live. Pick one of the variations and check edges for seams before delivering.",
           "source": "Adobe Help Center",
-          "date": "2026-11-27",
-          "url": "https://helpx.adobe.com/firefly/web/create-mood-boards/firefly-boards/create-mood-boards.html",
-          "art": "swatches"
+          "date": "2026-12-04",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/explore-beyond-the-canvas-with-generative-expand.html",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"196\" cy=\"40\"/><rect x=\"70\" y=\"50\" width=\"60\" height=\"60\"/><rect x=\"40\" y=\"30\" width=\"160\" height=\"100\" stroke-dasharray=\"4 4\"/><line x1=\"130\" y1=\"80\" x2=\"170\" y2=\"80\"/><polyline points=\"162,72 170,80 162,88\"/></svg>",
+          "art": "wand"
+        },
+        {
+          "title": "Keep a consistent look across carousel slides with Gemini's conversational edits",
+          "summary": "Google's own prompting guide for the Gemini app recommends building an image step by step in one conversation: generate a base image, then ask for single changes, such as a different color or an added object, with direct and specific requests. Google says the model is designed to keep a character's or object's look consistent across edits. The Gemini app has a free tier; higher limits need a paid plan.\n\nTry it for a carousel: generate slide one, then ask for the same scene with a new element for each following slide. Google's own model page warns the model can still struggle with small faces, accurate spelling and fine details, so add all real text and logos in your layout app.",
+          "source": "Google Blog",
+          "date": "2026-12-04",
+          "url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gempix_prompt_ss.width-1300.png",
+          "credit": "Image: Google",
+          "art": "chat"
+        },
+        {
+          "title": "Add an AI-label check to your posting routine before Instagram does it for you",
+          "summary": "With Instagram limiting the reach of unlabeled realistic AI images, add a short step before each post. List which assets are photoreal and AI-made or AI-edited, label those at upload, and leave stylized illustration alone. Meta's help page explains how AI content is identified and labelled across its products. It costs nothing, and it takes a minute.\n\nFor client accounts, put the rule in your handoff notes so whoever posts knows to apply it. Keep the original file with its metadata for any review request.",
+          "source": "Meta Help Center",
+          "date": "2026-12-04",
+          "url": "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"170\" cy=\"46\"/><rect x=\"82\" y=\"20\" width=\"76\" height=\"110\" rx=\"10\"/><rect x=\"92\" y=\"34\" width=\"56\" height=\"56\"/><line x1=\"92\" y1=\"104\" x2=\"148\" y2=\"104\"/><line x1=\"92\" y1=\"114\" x2=\"130\" y2=\"114\"/></svg>",
+          "art": "shield"
         }
       ]
     }

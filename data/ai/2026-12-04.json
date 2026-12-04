@@ -1,0 +1,117 @@
+{
+  "section": "ai",
+  "edition": "2026-12-04",
+  "brief": [
+    "Instagram will cut the reach of *unlabeled* realistic AI images, so photoreal work needs a label.",
+    "Oxford named *slopaganda* its word of the year; brands are now showing the hands behind their work.",
+    "Automattic bought *Miles*, an AI agent that turns a brief into a WordPress theme.",
+    "A free font, *Sans AI*, scrambles text when AI bots scrape it.",
+    "Try this week: *Generative Expand* for new formats, and step-by-step Gemini edits for carousels."
+  ],
+  "groups": [
+    {
+      "name": "What's new",
+      "items": [
+        {
+          "title": "Instagram will limit the reach of realistic AI images that aren't labeled",
+          "summary": "On December 2, Instagram said realistic AI-generated content that could pass for an authentic photo must carry an AI disclosure. Unlabeled posts become ineligible for recommendations to new audiences, and profiles that repeatedly skip the label lose recommendation eligibility. Clearly stylized work, such as cartoons and digital art, and content with only minor AI edits does not need a label. Creators get a warning before publishing if the file carries industry-standard AI signals, and can request a review if they think a post was flagged by mistake. Meta also says it recently added a \"Captured with a camera\" label for media it can confirm came from a camera.\n\nFor a designer posting client work or your own, the line to watch is realism. A photoreal AI product shot or portrait in a carousel can lose reach if it goes out unlabeled; an illustration or stylized graphic should not. Check what your export tools write into file metadata, and label anything photoreal before it goes live. Treat the exact enforcement as unproven until you see it in your own analytics.",
+          "source": "TechCrunch",
+          "date": "2026-12-02",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "cover": true,
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+          "credit": "Photo: Jonathan Raa/NurPhoto / Getty Images, via TechCrunch",
+          "art": "camera"
+        },
+        {
+          "title": "Automattic buys Miles, an AI agent that turns a brief into a WordPress theme",
+          "summary": "Automattic, the company behind WordPress.com, said on December 3 that it has acquired Miles, an AI design agent built by long-time Automattic developer Andy Peatling. You can start from a text prompt, an existing website or a document, and Miles produces a design brief and direction, suggesting themes, tone, imagery and layout. You keep iterating, then export the result as a block WordPress theme you can keep editing. Peatling will keep building it. Automattic is also in the middle of a reorganization with executive departures and layoffs, according to TechCrunch.\n\nIf you hand off websites as part of a brand identity project, this is the direction tools are moving: brief in, theme out. Treat the output as a starting point for layout and tone, not a finished identity. No pricing was reported, so check before promising it to a client.",
+          "source": "TechCrunch",
+          "date": "2026-12-03",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "credit": "Image: Bryce Durbin / TechCrunch",
+          "art": "wand"
+        },
+        {
+          "title": "Google tests Pillowfort, a Gemini 4 tool for making 2D and 3D games with AI",
+          "summary": "Google announced Pillowfort on December 3, an experimental tool built on its Gemini 4 models for building, iterating on and publishing 2D and 3D games. You can start from guided questions about concept and visual style, or upload your own sketches and assets, which Google says are not used to train its models. You can pause a running game and circle, sketch or pin comments on the screen to request changes. Projects can be shared as a hosted link or exported as a ZIP. Google says the studios Ustwo and Plai have already built games with it.\n\nThe interesting part for a designer is the interface: drawing on the canvas to direct the AI, instead of typing long prompts. Expect that pattern to reach graphic tools. It is an experiment, so the details of access were not confirmed here.",
+          "source": "The Verge",
+          "date": "2026-12-03",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "credit": "Image: Google, via The Verge",
+          "art": "controller"
+        }
+      ]
+    },
+    {
+      "name": "How people use it",
+      "items": [
+        {
+          "title": "Oxford picks 'slopaganda' as its word of the year",
+          "summary": "Oxford University Press chose \"slopaganda\" as its 2026 word of the year, ahead of \"doomerism\", \"microdrama\" and \"post-literate\". It defines it as \"low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media\". Oxford says use of the word has risen 1300% since an academic paper on generative AI and political messaging last year. Creative Bloq ties the word to the wave of cheap AI advertising brands have run this year.\n\nFor a designer this is a client conversation tool: audiences now have a name for work that looks machine-made and thoughtless. Craft, specific ideas and visible authorship are becoming selling points, and a deck that explains where AI was used and where it wasn't will help.",
+          "source": "Creative Bloq",
+          "date": "2026-12-02",
+          "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+          "image": "https://cdn.mos.cms.futurecdn.net/JTaQUjdTmyd248qzNVnHEB-1920-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "newspaper"
+        },
+        {
+          "title": "Spotify shows the hands behind Wrapped as AI-slop accusations spread",
+          "summary": "On December 2, Spotify posted a behind-the-scenes look at its 2026 Wrapped teaser, showing in-person photography and hand-cut melons in a \"how it started, how it's going\" format. Creative Bloq reads it as brands feeling the need to prove no AI was involved, and points to Laika's film Wildwood, marketed with \"from the hands that made Coraline\". That is the outlet's interpretation, not a statement from Spotify. The context: fans disliked Spotify's AI podcast version of Wrapped in 2024, and AI features and fake AI artists have cost the platform some trust.\n\nHandmade process is turning into a marketing asset. Photograph or screen-record your own process on a client project, such as sketches, type tests and print proofs, and use it in case studies and social posts.",
+          "source": "Creative Bloq",
+          "date": "2026-12-02",
+          "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+          "image": "https://cdn.mos.cms.futurecdn.net/QBJJgxayiGjMzPtSWSEvNB-1920-80.jpg",
+          "credit": "Image: Spotify, via Creative Bloq",
+          "art": "camera"
+        },
+        {
+          "title": "A free font called Sans AI scrambles text for AI scrapers",
+          "summary": "Sans AI, reported on December 3, looks like Courier but turns into nonsense when the text is copied or scraped. It was developed with the Australian Writers' Guild and the agency TBWA\\Australia, with the letterforms designed by Eino Korkala and Daniel Coull of Public Letters in Helsinki. Each character is swapped for a random hidden code that only a document's unique copy of the font can turn back into the right shape. The 395-character font keeps Courier spacing, so screenplay line lengths and page counts stay intact. For PDFs there is a converter that returns a protected file. Creative Bloq calls it free; the makers say it cannot fully stop scraping, only make it harder.\n\nIt is a useful example of designers answering AI training with typography. Be careful before using it for anything that must stay accessible: scrambled text underneath may also trouble screen readers and search.",
+          "source": "Creative Bloq",
+          "date": "2026-12-03",
+          "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+          "image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "bezier"
+        }
+      ]
+    },
+    {
+      "name": "Use it in your work",
+      "items": [
+        {
+          "title": "Resize a finished design with Generative Expand in Photoshop",
+          "summary": "Take a finished social post or carousel slide and extend its canvas for a new format, such as turning a square into a story or a banner. In Photoshop, use the Crop tool to drag the canvas wider or taller, choose Generative Expand in the Contextual Task Bar and generate. Adobe's guide says to leave the prompt blank so Photoshop extends the image from what's there, and that each generation uses one generative credit. It is a paid tool with a monthly credit allowance; check your plan's number.\n\nThis works for photo and texture backgrounds, not for type or logos, so extend the background layer only and keep text live. Pick one of the variations and check edges for seams before delivering.",
+          "source": "Adobe Help Center",
+          "date": "2026-12-04",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/explore-beyond-the-canvas-with-generative-expand.html",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"196\" cy=\"40\"/><rect x=\"70\" y=\"50\" width=\"60\" height=\"60\"/><rect x=\"40\" y=\"30\" width=\"160\" height=\"100\" stroke-dasharray=\"4 4\"/><line x1=\"130\" y1=\"80\" x2=\"170\" y2=\"80\"/><polyline points=\"162,72 170,80 162,88\"/></svg>",
+          "art": "wand"
+        },
+        {
+          "title": "Keep a consistent look across carousel slides with Gemini's conversational edits",
+          "summary": "Google's own prompting guide for the Gemini app recommends building an image step by step in one conversation: generate a base image, then ask for single changes, such as a different color or an added object, with direct and specific requests. Google says the model is designed to keep a character's or object's look consistent across edits. The Gemini app has a free tier; higher limits need a paid plan.\n\nTry it for a carousel: generate slide one, then ask for the same scene with a new element for each following slide. Google's own model page warns the model can still struggle with small faces, accurate spelling and fine details, so add all real text and logos in your layout app.",
+          "source": "Google Blog",
+          "date": "2026-12-04",
+          "url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gempix_prompt_ss.width-1300.png",
+          "credit": "Image: Google",
+          "art": "chat"
+        },
+        {
+          "title": "Add an AI-label check to your posting routine before Instagram does it for you",
+          "summary": "With Instagram limiting the reach of unlabeled realistic AI images, add a short step before each post. List which assets are photoreal and AI-made or AI-edited, label those at upload, and leave stylized illustration alone. Meta's help page explains how AI content is identified and labelled across its products. It costs nothing, and it takes a minute.\n\nFor client accounts, put the rule in your handoff notes so whoever posts knows to apply it. Keep the original file with its metadata for any review request.",
+          "source": "Meta Help Center",
+          "date": "2026-12-04",
+          "url": "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"170\" cy=\"46\"/><rect x=\"82\" y=\"20\" width=\"76\" height=\"110\" rx=\"10\"/><rect x=\"92\" y=\"34\" width=\"56\" height=\"56\"/><line x1=\"92\" y1=\"104\" x2=\"148\" y2=\"104\"/><line x1=\"92\" y1=\"114\" x2=\"130\" y2=\"114\"/></svg>",
+          "art": "shield"
+        }
+      ]
+    }
+  ]
+}
