@@ -1,174 +1,188 @@
 {
-  "section": "daily",
-  "edition": "2026-12-04",
-  "brief": [
-    "Venezuela's opposition figure *Gonzalez* returns home after two years in exile.",
-    "Nvidia's chief admits his chips are being *smuggled* to China, in his first public testimony.",
-    "Russia hits Kyiv hard and claims a *forged* Macron call is real.",
-    "Denmark joins France's *nuclear* umbrella as trust in the US wavers.",
-    "In Colombia, a wave of *explosive attacks* hits Valle, Cauca and Nariño."
-  ],
-  "groups": [
+ "section": "daily",
+ "edition": "2026-12-07",
+ "brief": [
+  "Israel's *Eisenkot* says he has formed a government to replace Netanyahu, but still lacks a majority.",
+  "In Lebanon, six days of *Hezbollah* protests block the road to Beirut airport.",
+  "A US F-16 near Iran was lost to *friendly fire*, Iran says; the US is investigating.",
+  "Thousands march in Mexico for an *independent* electoral authority.",
+  "At least 98 killed in *Plateau State*, Nigeria, in attacks on villages."
+ ],
+ "groups": [
+  {
+   "name": "Colombia",
+   "items": [
     {
-      "name": "Colombia",
-      "items": [
-        {
-          "title": "Explosive attacks hit roads, power and police across Valle, Cauca and Nariño",
-          "summary": "Celsia, a Colombian energy company, reported an explosive attack on Thursday 3 December at the water intake of its Alto Tuluá hydroelectric plant (19.9 MW), between Tuluá and Buga in Valle del Cauca. Nobody was hurt, but the company suspended operations while damage is assessed. Celsia called it a terrorist attack; the article names no perpetrator. The same week, two men on a motorbike threw an explosive at the Estambul toll on the Cali-Palmira road, damaging two booths, and a vehicle loaded with explosives hit the Cano Bajo toll in Nariño on 2 December. In Cali, an explosive was thrown at the building that houses Caracol Radio on 2 December, with no injuries.\n\nEl Tiempo describes a series of attacks on road, energy, media and police targets in Valle del Cauca, Cauca and Nariño, and says the army destroyed 13 explosive devices in Cauca. Celsia warns that attacks on energy infrastructure put national supply at risk during the current El Niño dry spell. Watch for who claims or is blamed for the attacks, and for the investigation announced by police and prosecutors.",
-          "source": "El Tiempo",
-          "date": "2026-12-03",
-          "url": "https://www.eltiempo.com/colombia/cali/ataque-con-explosivos-paraliza-operaciones-de-una-central-hidroelectrica-de-celsia-entre-los-municipios-de-tulua-y-buga-en-el-centro-del-valle-3606838",
-          "art": "shield"
-        }
-      ]
-    },
-    {
-      "name": "United States",
-      "items": [
-        {
-          "title": "Nvidia's Jensen Huang admits chips are likely being smuggled, in his first public testimony",
-          "summary": "Nvidia CEO Jensen Huang told the US Senate Banking Committee on Thursday 3 December that he \"regretfully\" believes computers containing Nvidia chips are being smuggled overseas, blaming a \"very complicated\" supply chain. He said Nvidia never intentionally diverted its technology. Committee chair Tim Scott said national security \"was jeopardised\"; Senator Elizabeth Warren accused Huang of repeatedly lying to the public and investors. Separately, Representative Gregory Meeks said Nvidia's general counsel testified that Huang floated hiring Alice Huang, a suspected Chinese spy he had an affair with, for a China government-relations role. Huang said he did not believe she was a Chinese asset.\n\nThis follows a roughly 12-hour closed-door session earlier in the week. Huang resigned as CEO on 12 November after the affairs came to light and was reinstated on 23 November after Trump intervened. Trump posted that if investigations find nothing important, Huang should be left to focus on the company. Nothing further has been scheduled yet.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
-          "image": "https://s.france24.com/media/display/7a27a98c-ef31-11f1-a3b3-7347ce762d59/w:1280/p:16x9/2026-12-03T155004Z-634725129-HP1EMC317ZD00-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg",
-          "credit": "Photo: Reuters via France 24",
-          "art": "chip"
-        },
-        {
-          "title": "Trump issues 63 pardons and commutations, the most in one day since Clinton",
-          "summary": "The White House said Donald Trump granted 63 acts of clemency on Thursday 3 December, including people convicted of drug offenses and nine convicted of criminal Clean Air Act violations. Two recipients named so far are Chris Young, who was serving two life sentences for drug trafficking, and Ferome Jason Brown. The full list had not yet been posted by the Office of the Pardon Attorney.\n\nAl Jazeera says it is the largest batch since Bill Clinton's second term. Trump had reportedly granted about 220 pardons in his second term before this, already more than the 144 of his first. Critics question whether clemency rewards political supporters; Trump's actions have mostly targeted people he believes were unfairly prosecuted.",
-          "source": "Al Jazeera",
-          "date": "2026-12-04",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations",
-          "art": "scale"
-        }
-      ]
-    },
-    {
-      "name": "Latin America",
-      "items": [
-        {
-          "title": "Venezuela's Edmundo Gonzalez returns home after two years in exile",
-          "summary": "Edmundo Gonzalez Urrutia, 77, the opposition candidate who claimed victory in Venezuela's July 2024 election, landed in Venezuela late on Thursday 3 December, ending two years in exile in Spain. Supporters mobbed him at the airport, and opposition leader Maria Corina Machado, who returned in October, greeted him. He called himself \"the custodian of a mandate that belongs to the Venezuelan people\" and said US intervention brought \"changes\" but much remains to be done.\n\nIn 2024 the electoral council, dominated by Maduro's Socialists, declared Maduro the winner, while opposition tallies showed Gonzalez ahead. The US captured Maduro in a January 2026 raid in Caracas. Washington then backed his former deputy Delcy Rodriguez as interim leader, and parts of the old government remain in power. The opposition wants elections in July 2027; Rodriguez says she is committed to a vote but has set no date.",
-          "source": "France 24",
-          "date": "2026-12-04",
-          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-          "cover": true,
-          "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1280/p:16x9/AP25029696674356.jpg",
-          "credit": "Photo: AP via France 24",
-          "art": "ballot"
-        }
-      ]
-    },
-    {
-      "name": "Europe",
-      "items": [
-        {
-          "title": "Russia kills at least 10 in Kyiv; Ukraine and Russia trade huge drone and ship attacks",
-          "summary": "Kyiv Mayor Vitali Klitschko said at least 10 people died in Russian strikes on the city on Thursday 3 December, four of them at a shopping centre in the Obolon district; police said six more died in strikes on homes. A UN spokesperson called it some of the most intense attacks on Kyiv since 2022. Russia's defence ministry said it shot down 918 Ukrainian drones overnight over more than 20 regions and Crimea, and claimed it hit two cargo ships near Odesa that it said carried weapons. There was no independent confirmation of that claim.\n\nGermany says an earlier strike damaged its embassy in Kyiv; Russia says no proof has been given. Berlin summoned Russia's ambassador and announced more IRIS-T air-defence missiles for Ukraine. Poland's possible help in shooting down missiles over Ukraine is also under discussion. Watch for whether Europe's air-defence commitments grow.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-          "image": "https://s.france24.com/media/display/e4d5046c-eee3-11f1-997b-7347ce762d59/w:1280/p:16x9/2026-12-02T192212Z-1533694947-RC2QZOADLAGP-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg",
-          "credit": "Photo: Reuters via France 24",
-          "art": "plane"
-        },
-        {
-          "title": "Russia summons French and British ambassadors over a transcript both say is fake",
-          "summary": "Russia summoned the French and British ambassadors on 3 December over a purported transcript of a call between French President Emmanuel Macron and UK Prime Minister Andy Burnham about Ukraine. Foreign Minister Sergei Lavrov said he had \"all grounds to believe the transcript is authentic\" but showed no evidence; the Kremlin said it shows both countries want to prolong the war. The French presidency called it a \"crude forgery\" and Downing Street called it \"fake\".\n\nThe document first appeared in Japanese, according to the outlet Meduza, which also noted grammatical errors in the versions it saw. Its origin is unclear. It comes as Britain and France warn of Russian disinformation and covert operations as the war enters its fifth year.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-          "image": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1280/p:16x9/AP26246381389752.jpg",
-          "credit": "Photo: AP via France 24",
-          "art": "newspaper"
-        },
-        {
-          "title": "Denmark joins France's nuclear umbrella",
-          "summary": "Danish Prime Minister Mette Frederiksen and French President Emmanuel Macron signed a declaration of intent on nuclear deterrence cooperation in Paris on Thursday 3 December. Copenhagen has said it does not involve nuclear weapons on Danish soil. About a dozen European countries have now signed up, including Germany, Poland, the Netherlands, Belgium, Sweden and Greece. Frederiksen cited Russia's war and a rise in Russian sabotage and cyberattacks; the Kremlin denies such actions.\n\nFor decades Europe relied mainly on the US nuclear deterrent. With ties to Washington strained under Trump, Macron said in March that France would expand its arsenal and work with partners. France has about 290 warheads, against 225 for Britain and over 5,000 each for Russia and the US.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
-          "image": "https://s.france24.com/media/display/ff719454-ef13-11f1-8b2c-bb901a9e300d/w:1280/p:16x9/AFP-20261203-D9DB3Q6-v1-HighRes-FranceDenmarkPoliticsDiplomacy.jpg",
-          "credit": "Photo: AFP via France 24",
-          "art": "shield"
-        }
-      ]
-    },
-    {
-      "name": "Asia and the Middle East",
-      "items": [
-        {
-          "title": "Houthi missile debris hits a tower in central Riyadh for the first time",
-          "summary": "Saudi Arabia said Yemen's Houthis fired a cruise missile at Riyadh early on Thursday 3 December. Air defences intercepted it, but debris tore a hole across the upper floors of Taawanyah Tower in the Al-Olaya district, which holds hotels, offices and banks. Saudi civil defence reported four people injured, two Saudis and two Egyptians, with minor to moderate injuries. The Houthis had not commented on the strike in the report. It is unclear whether the tower was the target.\n\nThe Iran-backed Houthis are fighting the Saudi-backed Yemeni government, in a war that reignited in July after a 2022 truce. Strikes are near-daily, and Riyadh's tallest skyscraper was hit on 24 November. Hits on city centres undercut Saudi Arabia's ambition to be a business and travel hub.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-          "image": "https://s.france24.com/media/display/1f200992-ef01-11f1-add5-39135063a4e7/w:1280/p:16x9/d6f6a59a159977fdd0699333b5f6d83d6006e4ad.jpg",
-          "credit": "Photo: France 24",
-          "art": "bolt"
-        },
-        {
-          "title": "Israel: Eisenkot closes in on a government to replace Netanyahu",
-          "summary": "Former army chief Gadi Eisenkot moved closer to forming Israel's next government on Thursday 3 December after all six lawmakers elected with Naftali Bennett defied him and backed Eisenkot. Israel voted on 27 October, and President Isaac Herzog gave Eisenkot until Sunday to form a government, with a possible 14-day extension. Tel Aviv's main stock index rose more than 3% on the news.\n\nEisenkot must still win over ultra-Orthodox parties, whose main demand is keeping the military-service exemption for seminary students. Shas has so far stayed loyal to Netanyahu, whom Trump endorsed. Netanyahu is pushing Trump to back another attack on Iran, while Eisenkot sees no urgency, according to France 24. Watch Sunday's deadline.",
-          "source": "France 24",
-          "date": "2026-12-03",
-          "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot",
-          "image": "https://s.france24.com/media/display/16651c46-eeef-11f1-8db0-abf6b28f8633/w:1024/p:16x9/2026-12-01T133535Z-1651682334-RC2L5OAR7KKZ-RTRMADP-3-ISRAEL-POLITICS.jpg",
-          "credit": "Photo: Reuters via France 24",
-          "art": "ballot"
-        },
-        {
-          "title": "Iran says tankers hit mines in Hormuz and the strait stays closed",
-          "summary": "Iran's Revolutionary Guard navy said three tankers were hit by explosions and fires after striking naval mines in the Strait of Hormuz since Thursday night, and two others turned back, according to Al Jazeera's live coverage on 4 December. Iran's security council chief Mohsen Rezaei said the strait will stay closed until Iran's conditions are met in full, and that Trump \"lacks the courage to admit defeat\". These are Iranian claims; the report does not independently confirm them.\n\nHormuz is the narrow sea route for much of the world's oil, so its closure matters for fuel prices everywhere. Mediators have been focused on reopening it as part of talks to end the war between Iran and the US. Watch for independent confirmation and any new talks.",
-          "source": "Al Jazeera",
-          "date": "2026-12-04",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
-          "art": "ship"
-        }
-      ]
+     "title": "Explosive attack in San José del Guaviare aimed at a security-camera contractor",
+     "summary": "An explosive device went off on Sunday night, 6 December, around 9:30 p.m. on Avenida Parque de la Vida in San José del Guaviare, near the offices of the Red Cross. Nobody was hurt, but the blast damaged nearby buildings. Governor Yeison Rojas said the attack was apparently aimed at a company installing security cameras in the city under a project with the police. No suspects have been named, and the type of explosive has not been identified.\n\nRojas offered a reward of up to 50 million pesos for information that identifies those responsible, and authorities are reviewing camera footage. El Tiempo describes it as the latest violent incident in the region. It comes in the same week as explosive attacks in Valle, Cauca and Nariño and new explosions reported in Arenal, southern Bolívar. Watch for who is blamed and whether more attacks hit infrastructure linked to security projects.",
+     "source": "El Tiempo",
+     "date": "2026-12-07",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-fuerte-explosion-en-san-jose-del-guaviare-esto-se-sabe-sobre-el-atentado-3607512",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b1629c35084e.jpeg",
+     "credit": "Photo: El Tiempo",
+     "art": "shield"
     }
-  ],
-  "feature": {
-    "kicker": "Explain it from the start",
-    "title": "US and China: a rivalry over trade and chips",
-    "steps": [
-      "How it began: after decades of trade growth, Washington launched a tariff war on China in 2018, in Trump's first term, accusing it of unfair trade practices.",
-      "Key turning points: a 2020 Phase One deal tried to calm the war. In 2025 tariffs spiked, China curbed rare-earth exports, and a truce cut US tariffs on China from 145% to 30%, Reuters reported.",
-      "Where it stands: chips are now the battleground. The US approved some Nvidia chip sales to China in January 2026, and this week Congress grilled Nvidia's CEO over smuggling.",
-      "What each side wants: Washington wants to keep China from advanced AI chips and cut its trade deficit. Beijing wants tariffs and export limits eased and says it should not be held back.",
-      "What to watch: the follow-up to the Nvidia hearings, any new chip export rules, and whether the tariff truce holds."
-    ],
-    "url": "https://www.cfr.org/timeline/us-china-relations",
-    "source": "Council on Foreign Relations",
-    "art": "globe"
+   ]
   },
-  "recap": [
+  {
+   "name": "United States",
+   "items": [
     {
-      "label": "Colombia",
-      "line": "Explosive attacks hit roads, a power plant and police.",
-      "art": "shield"
+     "title": "US F-16 lost near Iran: Iran says it was friendly fire, the US says the cause is under investigation",
+     "summary": "A US F-16 went down near the coast of Oman on Friday 4 December and its pilot was rescued. US Central Command says the pilot is in good condition and the cause is under investigation; President Trump said it was unclear whether the jet was hit or had a mechanical problem. Iran's military says another US F-16 shot it down by mistake, citing its air-defence data. Iran's Revolutionary Guards also say they captured an unmanned US boat sent to help with the rescue, and state TV showed what appeared to be that boat. The Pentagon had not commented. On Sunday the US military said the jet went down after \"incorrect targeting\" by another American aircraft, according to France 24's live blog.\n\nThe US and Israel began a war on Iran on 28 February. A June accord brokered by Pakistan briefly halted fighting and set a path to reopen the Strait of Hormuz, but it collapsed, and the US has blockaded Iranian ports since July. Tehran says it will reopen Hormuz only if frozen assets are released, sanctions eased and the blockade ends. Qatar and Pakistan are trying to revive the ceasefire; Pakistan's prime minister met Iran's president in Tehran on Friday.",
+     "source": "France 24",
+     "date": "2026-12-05",
+     "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+     "image": "https://s.france24.com/media/display/e55fc942-f0bb-11f1-8c1a-bb901a9e300d/w:1280/p:16x9/6b177b7126951e6c0a6d5fc5b32c98ae0ad2df60.jpg",
+     "credit": "Photo: AFP / France 24",
+     "art": "plane"
     },
     {
-      "label": "United States",
-      "line": "Nvidia chief admits chip smuggling; Trump issues 63 pardons.",
-      "art": "chip"
-    },
-    {
-      "label": "Latin America",
-      "line": "Gonzalez returns to Venezuela after two years in exile.",
-      "art": "ballot"
-    },
-    {
-      "label": "Europe",
-      "line": "Deadly Kyiv strikes; Denmark joins French nuclear umbrella.",
-      "art": "plane"
-    },
-    {
-      "label": "Asia and the Middle East",
-      "line": "Houthi missile debris hits Riyadh; Eisenkot nears Israeli government.",
-      "art": "flag"
+     "title": "Another US strike on a boat in the Caribbean kills two, as legal challenges grow",
+     "summary": "The US military's Southern Command said it struck a boat in the Caribbean Sea on Saturday 5 December, killing two people it called \"narco-terrorists\". It said \"confirmed intelligence\" tied the vessel to drug routes. The military has acknowledged at least 74 deadly boat strikes in the Caribbean and eastern Pacific since September 2025, with more than 250 people killed, according to Al Jazeera's count. The victims have not been publicly identified and no evidence has been shown in court.\n\nDefense Secretary Pete Hegseth says the strikes are needed to fight drug trafficking, and Trump says each boat destroyed saves 25,000 US lives, a figure experts dispute. Human rights experts and UN experts call the strikes extrajudicial killings that break international law. The ACLU is suing for the administration's legal reasoning, and families and fishermen have filed a petition with the Inter-American Commission on Human Rights. Several of the dead were from Latin American countries, so Colombia and its neighbours are watching closely.",
+     "source": "Al Jazeera",
+     "date": "2026-12-07",
+     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440",
+     "credit": "Photo: AP / Al Jazeera",
+     "art": "ship"
     }
-  ]
+   ]
+  },
+  {
+   "name": "Latin America",
+   "items": [
+    {
+     "title": "Thousands march in Mexico demanding an independent electoral authority",
+     "summary": "Thousands of people marched on Sunday 6 December in Mexico City and dozens of other cities, demanding an independent election authority before the 2027 legislative elections. The protest targets criteria approved by the National Electoral Institute (INE) for allocating 200 lower-house seats by proportional representation. Critics say the rules favour the ruling Morena party. The same rules were used in 2024, when Morena and its allies won about 54% of the vote but 73% of lower-house seats. France 24 gave no official crowd count.\n\nINE's chief, Guadalupe Taddei, resigned in October after corruption allegations, and days before the march opposition lawmakers occupied the INE council chamber. President Claudia Sheinbaum rejects the claim that electoral bodies favour Morena and says the rules follow existing law and were applied in earlier elections. Watch whether the INE changes the criteria before the 2027 vote.",
+     "source": "France 24",
+     "date": "2026-12-06",
+     "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+     "image": "https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1280/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg",
+     "credit": "Photo: AFP / France 24",
+     "art": "ballot"
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "items": [
+    {
+     "title": "Le Pen meets Meloni in Rome and calls for reform of the EU",
+     "summary": "French far-right leader Marine Le Pen met Italian Prime Minister Giorgia Meloni in Rome on Sunday 6 December. Le Pen called for reform of what she described as a \"technocratic\" European Union, and France 24 says both are looking at new alliances in Europe.\n\nThe meeting follows a week of European political shifts, including a swing to the right in Spain's election covered in our last edition, and France 24 ran analysis asking who gains from the two leaders getting closer. Meloni leads Italy's government; Le Pen is a leading figure of France's far right. The article reports no joint agreement. Watch whether the two announce any shared platform ahead of future European votes.",
+     "source": "France 24",
+     "date": "2026-12-06",
+     "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+     "image": "https://s.france24.com/media/display/8969b718-f18f-11f1-89cd-39135063a4e7/w:1280/p:16x9/2026-12-06T160043Z-1934692859-RC2G2PA2NNB3-RTRMADP-3-ITALY-FRANCE-FAR-RIGHT.jpg",
+     "credit": "Photo: Reuters / France 24",
+     "art": "rings"
+    },
+    {
+     "title": "France says Europe has no plan to blockade Kaliningrad, after a disputed call transcript",
+     "summary": "French Foreign Minister Jean-Noël Barrot said on Sunday 6 December, on a visit to Lithuania, that Europeans have \"no intention to impose a blockade on Kaliningrad\", the Russian exclave on the Baltic Sea between Poland and Lithuania. He called claims that European leaders want Russia to lose it Kremlin propaganda. The claims stem from an alleged transcript of a call between French President Emmanuel Macron and British Prime Minister Andy Burnham, which supposedly shows them hoping to prolong the war and take Kaliningrad and Crimea.\n\nParis and London say the transcript is fake, and a French government source told AFP it was probably produced by Russian operatives. The Kremlin insists, without evidence, that it is genuine, and Moscow summoned both ambassadors. Russia also calls recent NATO exercises near Kaliningrad an \"unprecedented escalation\"; in October Putin warned Russia could use all types of weapons, including nuclear, if NATO attacked it. Watch for more NATO drills and any new Russian warnings.",
+     "source": "France 24",
+     "date": "2026-12-06",
+     "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+     "image": "https://s.france24.com/media/display/699b389e-f171-11f1-844c-7347ce762d59/w:1280/p:16x9/AFP-20261205-D9KT2JA-v1-HighRes-EstoniaFranceDiplomacyNatoDefence.jpg",
+     "credit": "Photo: AFP / France 24",
+     "art": "flag"
+    }
+   ]
+  },
+  {
+   "name": "Asia and the Middle East",
+   "items": [
+    {
+     "title": "Eisenkot says he has formed an Israeli government to replace Netanyahu, but lacks a majority",
+     "summary": "Former army chief Gadi Eisenkot, who leads the Yashar party, announced late on Sunday 6 December that he had formed a government to put to parliament. On Monday he began talks to consolidate the coalition ahead of a Knesset vote later this week. France 24 says he is still short of the 61 seats needed for a majority, and Netanyahu's right-wing bloc has criticised his possible reliance on votes from Israel's Arab minority.\n\nThe row has spilled into the Iran war. Caretaker Defence Minister Israel Katz wrote that Eisenkot rushed to announce success to head off a possible joint Israeli-American attack on Iran. Yashar says Katz is lying, and that Eisenkot told Netanyahu he would back a joint operation and discussed it with Trump. Iran's foreign ministry says Israel's internal disputes make no difference to it. Watch the Knesset vote and whether Eisenkot can find the missing seats.",
+     "source": "France 24",
+     "date": "2026-12-07",
+     "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
+     "image": "https://s.france24.com/media/display/f5241ad2-f21d-11f1-87ed-6f4f4903fd92/w:1280/p:16x9/AP26336494685634.jpg",
+     "credit": "Photo: AP / France 24",
+     "art": "ballot",
+     "cover": true
+    },
+    {
+     "title": "Hezbollah supporters block Beirut airport road for a sixth day",
+     "summary": "Hezbollah supporters blocked the main highway to Beirut airport, Lebanon's only international airport, on Sunday 6 December, using trucks, rubble and burning tyres, on the sixth straight day of protests. They also blocked other major roads in the capital, and the army deployed along them. The government says more than 80 soldiers and security officers have been injured. Lebanon's interior minister says protesters threw hand grenades at security forces; the article gives no Hezbollah response to that claim.\n\nThe protests follow the government's decision to prosecute 13 people accused of smuggling explosives for Hezbollah, seized in October from a truck. The government has also approved a plan to disarm Hezbollah, which says officials are yielding to US and Israeli pressure. President Joseph Aoun says the right to protest cannot come \"at the expense of the nation's security\". Hezbollah leader Naim Qassem has vowed the protests will continue indefinitely, and Iran's parliament speaker pledged support. Watch for airport disruption and any clash between the army and the group.",
+     "source": "France 24",
+     "date": "2026-12-06",
+     "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+     "image": "https://s.france24.com/media/display/3b7a4584-f1dc-11f1-bd2e-39135063a4e7/w:1280/p:16x9/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg",
+     "credit": "Photo: France 24",
+     "art": "megaphone"
+    }
+   ]
+  },
+  {
+   "name": "Africa",
+   "items": [
+    {
+     "title": "UN asks for $37 billion in aid for 2027 as Ebola, wars and climate drive needs",
+     "summary": "The UN humanitarian office OCHA raised its 2027 appeal to $37 billion to reach 148 million people in the most dire need, $4 billion more than before and 13 million more people than the 2026 target. About 234 million people worldwide need emergency help. The biggest requests are for the Palestinian territories ($4.6 billion), Sudan ($3.3 billion), Syria ($2.9 billion) and Ukraine ($2.7 billion). Drivers include the wars in Gaza, Sudan and Ukraine, an Ebola epidemic in Africa and an expected strong El Niño.\n\nThe 2026 appeal is only 45% funded, and 31 million people the UN aimed to help were left without aid. UN aid chief Tom Fletcher said the UN \"cannot reform our way out of a global failure of solidarity\". Nearly 1,800 health facilities closed in the first half of 2026, and at least 117 aid workers were killed in the first eleven months of the year. Watch whether donors, who are cutting budgets, commit more.",
+     "source": "France 24",
+     "date": "2026-12-07",
+     "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
+     "image": "https://s.france24.com/media/display/23e77eca-f207-11f1-92b7-39135063a4e7/w:1280/p:16x9/AP26319787625044.jpg",
+     "credit": "Photo: AP / France 24",
+     "art": "globe"
+    },
+    {
+     "title": "Death toll from attacks on villages in central Nigeria rises to 98",
+     "summary": "At least 98 people were killed and 11 are missing after attacks from Thursday to Friday on villages in Barkin Ladi, Plateau State, central Nigeria, according to Dalyop Solomon Mwantiri of the Berom Youth Moulders Association. Local authorities had earlier said at least 80. The 98 victims were given a mass burial. Over 1,000 houses, churches and food barns were destroyed according to earlier reports, and Mwantiri claims more than 2,000 homes. It is not clear who carried out the attacks or what set them off.\n\nPlateau State is a long-standing flashpoint between farming and herding communities, driven partly by disputes over land. The villages are mostly Berom with a significant Fulani population. Governor Caleb Mutfwang announced a motorcycle ban after 5 p.m. and a ban on selling petrol in jerrycans. Former Vice President Atiku Abubakar urged President Tinubu to better protect the communities; security was a key promise of Tinubu's 2023 campaign.",
+     "source": "Al Jazeera",
+     "date": "2026-12-07",
+     "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
+     "art": "people"
+    }
+   ]
+  }
+ ],
+ "feature": {
+  "kicker": "Explain it from the start",
+  "title": "China and Taiwan: an island at the center of a standoff",
+  "steps": [
+   "How it began: In 1949 China's civil war ended with the Communists ruling the mainland and the defeated Nationalist government retreating to Taiwan. Both claimed to be China. Beijing still says Taiwan is part of its territory.",
+   "Key turning points: In 1979 Washington switched recognition to Beijing but kept informal ties and arms sales to Taipei. Taiwan became a democracy in the 1990s, and a distinct Taiwanese identity grew. Beijing passed an anti-secession law in 2005.",
+   "Where it stands: Taiwan governs itself with its own elected leaders, army and currency, but only a few countries recognise it. China sends planes and ships around the island. In December 2025 it held live-fire drills simulating a port blockade, after a record US arms package of more than $10 billion.",
+   "What each side wants: Beijing wants unification and has not ruled out force. Taiwan's government says only its people can decide its future and wants to keep its way of life. Washington says it opposes unilateral change by either side and sells defensive arms.",
+   "What to watch: Military drills near the island, US arms sales and statements, and the role of Japan, whose leader said its forces could get involved. Taiwan also makes most of the world's advanced chips, so a crisis would hit the global economy."
+  ],
+  "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan",
+  "source": "Council on Foreign Relations",
+  "art": "pin"
+ },
+ "recap": [
+  {
+   "label": "Colombia",
+   "line": "Bomb hits security-camera contractor in San José del Guaviare; nobody hurt.",
+   "art": "shield"
+  },
+  {
+   "label": "United States",
+   "line": "F-16 lost near Iran; another US boat strike kills two.",
+   "art": "plane"
+  },
+  {
+   "label": "Latin America",
+   "line": "Thousands in Mexico demand an independent electoral authority.",
+   "art": "ballot"
+  },
+  {
+   "label": "Europe",
+   "line": "Le Pen meets Meloni; France denies any Kaliningrad blockade plan.",
+   "art": "flag"
+  },
+  {
+   "label": "Asia and the Middle East",
+   "line": "Eisenkot announces government; Hezbollah protests block Beirut airport road.",
+   "art": "globe"
+  },
+  {
+   "label": "Africa",
+   "line": "UN seeks $37 billion; 98 dead in Nigeria's Plateau State.",
+   "art": "people"
+  }
+ ]
 }
