@@ -1,46 +1,48 @@
 {
   "section": "reading",
-  "edition": "2026-11-30",
+  "edition": "2026-12-07",
   "brief": [
-    "Start with Ted Chiang on *AI* and art: a sharp essay on authorship and choice.",
-    "A candid guide to freelance design life and a *logo* process book for your shelf.",
-    "A book on *Chrono Trigger* shows how a classic game holds together.",
-    "This week's topic: *decision-making*, from Kahneman's Nobel lecture.",
-    "Pixar's 22 *story* rules, a three-minute read for any brand narrative."
+    "Adobe's new research shows how *AI* is shifting creative work, and what clients now expect.",
+    "Michael Bierut on why the *tagline* is crowding out the logo, a sharp read for any branding job.",
+    "Derek Yu's *Spelunky* book explains how a game stays fresh through randomness.",
+    "This week's topic: *energy*, with Our World in Data's clear guide to how the world uses power.",
+    "Ellen Lupton's *Pensar con tipos* is the Spanish-language classic on typography."
   ],
   "groups": [
     {
       "name": "Books",
-      "intro": "Short, well regarded and on sale now.",
+      "intro": "Short to medium, well regarded and on sale now.",
       "items": [
         {
-          "title": "How to Be a Graphic Designer Without Losing Your Soul, by Adrian Shaughnessy",
-          "summary": "A practical, candid guide to working life as a graphic designer: finding clients, going freelance or starting a studio, handling difficult briefs, promoting yourself and keeping creative integrity. This second edition adds chapters on professional skills and on what graphic design is today, plus interviews with working designers. About 200 pages, in English.\n\nIt speaks directly to a freelancer who does branding and editorial work: how to talk with clients, how to find new work without feeling grubby, and how to protect your standards. Keep it nearby for the moments when a project goes sideways.",
-          "source": "Laurence King / Hachette",
-          "date": "2010-08-30",
-          "url": "https://www.hachette.co.uk/titles/adrian-shaughnessy-2/how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition/9781780677651",
-          "image": "https://www.hachette.co.uk/wp-content/uploads/2021/05/hbg-title-how-to-be-a-graphic-designer-without-losing-your-soul-2nd-edition-2-14.jpg",
-          "credit": "Cover: Laurence King Publishing",
-          "art": "magazine",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#5C5D5F'/><text x='60' y='80' font-family='General Sans' font-size='40' fill='#4FC3E8'>New Edition</text><text x='60' y='290' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>How to be</text><text x='60' y='520' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>a graphic designer</text><text x='60' y='750' font-family='General Sans' font-size='230' font-weight='700' fill='#FFFFFF' letter-spacing='-6'>without losing your soul</text><text x='60' y='920' font-family='General Sans' font-size='46' font-weight='500' fill='#FFFFFF'>Written by Adrian Shaughnessy</text><g fill='#4FC3E8'><rect x='1250' y='60' width='290' height='10'/><rect x='1250' y='90' width='220' height='10'/></g></svg>"
+          "title": "Pensar con tipos, by Ellen Lupton",
+          "summary": "The Spanish edition of Thinking with Type, a clear guide to using letters well: the history of type, how letters, text and grids work, and how to set type for print and screen. This second Spanish edition is revised and expanded, with new fonts, examples, exercises and tips. About 255 pages, in Spanish.\n\nIt is a practical reference you can open at any point in a branding or editorial project, and it is written for people who work with type every day. Having it in Spanish also gives you the vocabulary to explain typographic choices to local clients.",
+          "source": "Editorial Gustavo Gili",
+          "date": "2024-06-01",
+          "url": "https://www.marcialpons.es/libros/pensar-con-tipos/9788425235412/",
+          "image": "https://www.marcialpons.es/media/img/portadas/2024/6/6/9788425235412.jpg",
+          "credit": "Cover: Editorial Gustavo Gili",
+          "art": "grid",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E0EDFD'/><rect x='0' y='0' width='1600' height='70' fill='#F0EDE2'/><rect x='0' y='930' width='1600' height='70' fill='#B19D93'/><text x='120' y='230' font-family='General Sans' font-size='48' font-weight='700' fill='#D8202A' letter-spacing='4'>ELLEN LUPTON</text><text x='120' y='430' font-family='Gambetta' font-size='150' font-weight='500' fill='#111111' >pensar con</text><text x='120' y='720' font-family='Gambetta' font-size='330' font-weight='500' fill='#111111' letter-spacing='-8'>tipos</text><text x='900' y='320' font-family='General Sans' font-size='40' font-weight='700' fill='#D8202A' letter-spacing='2'>2a EDICION REVISADA Y AMPLIADA</text><text x='900' y='400' font-family='General Sans' font-size='44' font-weight='400' fill='#111111' >Una guia clave para estudiantes,</text><text x='900' y='460' font-family='General Sans' font-size='44' font-weight='400' fill='#111111' >disenadores, editores y escritores</text><rect x='1400' y='780' width='120' height='80' fill='#D8202A'/><text x='1420' y='835' font-family='General Sans' font-size='52' font-weight='700' fill='#FFFFFF' >GG</text></svg>"
         },
         {
-          "title": "Logo Design Love, by David Airey",
-          "summary": "A guide to creating iconic brand marks, built around the author's own process and case studies from working designers: researching a client, sketching, refining, presenting and building the identity around the logo. The third edition came out in 2026. About 224 pages, in English.\n\nIt is a clear, friendly walk through a whole logo project, from the first conversation to final files. Good for sharpening your process, and for explaining to clients why good marks take thought and not only taste.",
-          "source": "New Riders / Peachpit",
-          "date": "2026-02-09",
-          "url": "https://www.peachpit.com/store/logo-design-love-a-guide-to-creating-iconic-brand-marks-9780135476758",
-          "art": "bezier",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F4EFE6'/><circle cx='1200' cy='500' r='320' fill='#E8452C'/><circle cx='1200' cy='500' r='170' fill='#F4EFE6'/><text x='80' y='330' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>LOGO</text><text x='80' y='600' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#111111'>DESIGN</text><text x='80' y='870' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#E8452C'>LOVE</text></svg>"
+          "title": "Purple Cow, by Seth Godin",
+          "summary": "A short book with one idea: in a crowded market, being safe is the risky choice, and only something remarkable gets noticed and talked about. Godin uses many small business cases to show how to build a product, a service or a brand worth mentioning. About 210 pages, in English.\n\nFor a designer who shapes brands and social content, it is a good prompt to ask a client what would make their work worth sharing before you start designing. Read it for the questions it raises, not for formulas.",
+          "source": "Portfolio / Penguin Random House",
+          "date": "2009-11-12",
+          "url": "https://www.penguinrandomhouse.com/books/292254/purple-cow-new-edition-by-seth-godin/9781101184554",
+          "image": "https://images2.penguinrandomhouse.com/smedia/9781591843177",
+          "credit": "Cover: Portfolio / Penguin Random House",
+          "art": "megaphone",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#732B8F'/><ellipse cx='120' cy='140' rx='200' ry='130' fill='#FFFFFF'/><ellipse cx='1500' cy='880' rx='240' ry='150' fill='#FFFFFF'/><ellipse cx='1450' cy='90' rx='130' ry='90' fill='#FFFFFF'/><ellipse cx='180' cy='930' rx='170' ry='110' fill='#FFFFFF'/><rect x='260' y='120' width='1080' height='760' fill='#732B8F' stroke='#FFFFFF' stroke-width='14'/><rect x='290' y='150' width='1020' height='700' fill='none' stroke='#FFFFFF' stroke-width='4'/><ellipse cx='800' cy='200' rx='170' ry='55' fill='#9A78AA'/><ellipse cx='800' cy='200' rx='120' ry='30' fill='#5B8F3A'/><text x='380' y='400' font-family='General Sans' font-size='150' font-weight='700' fill='#FFFFFF' >Purple</text><text x='380' y='640' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#FFFFFF' letter-spacing='10'>COW</text><text x='900' y='520' font-family='General Sans' font-size='50' font-weight='500' fill='#FFFFFF' >Transform Your Business</text><text x='900' y='585' font-family='General Sans' font-size='50' font-weight='500' fill='#FFFFFF' >by Being Remarkable</text><text x='900' y='740' font-family='General Sans' font-size='70' font-weight='600' fill='#FFFFFF' >Seth Godin</text></svg>"
         },
         {
-          "title": "Chrono Trigger, by Michael P. Williams",
-          "summary": "Part of the Boss Fight Books series, in which writers take one classic video game and look at it closely. Williams explores the 1995 Super Nintendo role-playing game, its time-travel story, its design choices and what it meant to players, mixing history with personal reflection. About 192 pages, in English.\n\nFor a designer who cares about games, it shows how a game's art, music, pacing and structure serve a single idea. It is also a good model of how to write about design and culture with a personal voice.",
+          "title": "Spelunky, by Derek Yu",
+          "summary": "Part of the Boss Fight Books series, this is the creator of Spelunky explaining how the game was made: randomized levels, challenge, an indifferent game world, player feedback, team dynamics and what it takes to finish a game. About 224 pages, in English.\n\nIt is a rare designer's-eye view of a game by someone who is also an artist. You will take away ideas about constraints, systems and iteration that apply well beyond games.",
           "source": "Boss Fight Books",
-          "date": "2014-04-01",
-          "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
-          "art": "sword",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E9E7E2'/><ellipse cx='800' cy='260' rx='560' ry='330' fill='#8A6A2E'/><ellipse cx='800' cy='330' rx='330' ry='230' fill='#B79A5A'/><ellipse cx='800' cy='400' rx='70' ry='48' fill='#7A4A4A'/><circle cx='640' cy='320' r='26' fill='#4A2020'/><circle cx='960' cy='320' r='26' fill='#4A2020'/><rect x='0' y='820' width='1600' height='180' fill='#FFFFFF'/><rect x='170' y='820' width='6' height='180' fill='#111111'/><text x='220' y='900' font-family='General Sans' font-size='84' font-weight='700' fill='#111111'>Chrono Trigger</text><text x='220' y='970' font-family='General Sans' font-size='52' font-weight='500' fill='#111111'>by Michael P. Williams</text><rect x='40' y='870' width='100' height='60' fill='none' stroke='#111111' stroke-width='6'/></svg>"
+          "date": "2016-03-29",
+          "url": "https://www.bossfightbooks.com/products/spelunky-by-derek-yu",
+          "art": "pixel",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFEF9'/><path d='M560 470 C560 330 760 250 900 290 C1010 320 1060 420 1040 520 C1000 640 840 700 720 680 C610 660 560 580 560 470 Z' fill='#3A1B3F'/><path d='M860 300 C900 250 960 230 1010 250 C990 290 940 330 880 330 Z' fill='#5B8F3A'/><rect x='1000' y='215' width='24' height='60' fill='#4C7A2E'/><rect x='0' y='830' width='1600' height='6' fill='#111111'/><rect x='190' y='830' width='6' height='170' fill='#111111'/><rect x='60' y='875' width='90' height='70' fill='#746F6F'/><rect x='75' y='890' width='60' height='40' fill='#FFFEF9'/><text x='250' y='910' font-family='General Sans' font-size='64' font-weight='700' fill='#111111' >Spelunky</text><text x='250' y='970' font-family='General Sans' font-size='48' font-weight='400' fill='#111111' >by Derek Yu</text></svg>"
         }
       ]
     },
@@ -49,31 +51,46 @@
       "intro": "Free to read online.",
       "items": [
         {
-          "title": "Why A.I. Isn't Going to Make Art, by Ted Chiang",
-          "summary": "An essay by the science-fiction writer in The New Yorker. Chiang argues that art is the result of a great many choices, and that generative AI, which turns a short prompt into thousands of choices made by default, cannot supply the intention that makes something art. He compares it with earlier tools, including photography. About 20 minutes, in English, free on newyorker.com.\n\nWhatever you think of his conclusion, it gives you a precise way to talk about authorship, effort and taste, which are the things clients and audiences will keep asking about as AI tools spread through creative work.",
-          "source": "The New Yorker",
-          "date": "2024-08-01",
-          "url": "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
-          "image": "https://media.newyorker.com/photos/66d2199a855934acb4b4bfca/16:9/w_1280,c_limit/RoombaTest_final.png",
-          "credit": "Image: The New Yorker",
-          "art": "brain",
+          "title": "How AI is redistributing creative work, by Adobe Labs",
+          "summary": "A June 2026 research report on how AI is changing creative jobs. It finds that US creative job postings grew about 8% between September 2025 and April 2026, that most working creatives feel positive about AI (especially for brainstorming), and that clients want faster turnaround on lower-stakes work like social media. An online report, English.\n\nIt is useful for a freelancer because it shows where clients are pushing for speed and where distinctive work still matters. One finding to note: some creatives test the originality of an idea against AI output, and start over if the two match.",
+          "source": "Adobe",
+          "date": "2026-06-01",
+          "url": "https://www.adobe.com/ai/research/202606/ai-is-redistributing-creative-work.html",
+          "image": "https://labs.adobe.com/research/media_19bdc5f8d61067968c1a9bbfe53bacaf9b56b6104.jpg",
+          "credit": "Image: Adobe",
+          "art": "spark",
           "cover": true
         },
         {
-          "title": "Maps of Bounded Rationality, by Daniel Kahneman",
-          "summary": "Kahneman's 2002 Nobel Prize lecture, a first-person tour of the research on intuition and judgment that he did with Amos Tversky. It explains why quick, automatic impressions often feel right, how framing and anchors shift our choices, and where careful thinking has to step in. About 30 to 40 minutes, in English, free on NobelPrize.org.\n\nThis week's rotating topic is psychology and decision-making. It is a good primer for noticing your own biases when pricing, picking concepts or reacting to client feedback, written by the person who mapped them.",
-          "source": "NobelPrize.org",
-          "date": "2002-12-08",
-          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
-          "art": "brain"
+          "title": "The Tyranny of the Tagline, by Michael Bierut",
+          "summary": "A 2004 Design Observer essay in which the Pentagram designer argues that corporate identity follows fashion, and that taglines are beginning to overtake the logo in importance. A short essay, in English.\n\nIt makes you look at slogans and logos as a pair, and ask what each is really doing for the brand. A good way to sharpen how you explain identity decisions to clients.",
+          "source": "Design Observer",
+          "date": "2004-06-29",
+          "url": "https://designobserver.com/the-tyranny-of-the-tagline/",
+          "art": "bezier"
         },
         {
-          "title": "Pixar's 22 Rules of Storytelling, by Emma Coats",
-          "summary": "A list of 22 story guidelines that former Pixar storyboard artist Emma Coats shared on Twitter in 2011, collected here by Open Culture. They include writing what you would admire in a story, finding the simplest version of your idea, and finishing instead of polishing forever. About 3 minutes, in English, free on Open Culture.\n\nGood prompts for brand stories, campaigns and social series: each rule is a short test you can run on a draft before it reaches a client.",
-          "source": "Open Culture",
-          "date": "2013-03-01",
-          "url": "https://www.openculture.com/2013/03/pixars_22_rules_of_good_storytelling.html",
-          "art": "bulb"
+          "title": "Kurt Vonnegut on the Shapes of Stories, by Maria Popova",
+          "summary": "A short piece on Vonnegut's famous lecture, where he plots story arcs on a chalkboard along good fortune and ill fortune, and argues that uncertainty is what makes stories work. It includes his sketches and a link to the lecture video. A short read, in English.\n\nUseful for anyone building a brand narrative or a social series: a story is a shape, and you can choose where yours starts and where it dips.",
+          "source": "The Marginalian",
+          "date": "2012-11-26",
+          "url": "https://www.themarginalian.org/2012/11/26/kurt-vonnegut-on-the-shapes-of-stories/",
+          "art": "chartUp"
+        }
+      ]
+    },
+    {
+      "name": "One thing to know",
+      "intro": "A world topic worth being on top of.",
+      "items": [
+        {
+          "title": "Energy, by Our World in Data",
+          "summary": "A guide to how the world produces and uses energy, with charts. It explains that primary energy is all the energy entering the system, while electricity is only about a fifth of it, that global use keeps growing at roughly 1 to 2% a year, and that most energy still comes from fossil fuels, though their share is falling. Online, in English.\n\nBeing able to talk about energy makes you a better reader of news about climate, prices and politics. Notice the gap between regions: North Americans use more than twice the global average, and over ten times the African average.",
+          "source": "Our World in Data",
+          "url": "https://ourworldindata.org/energy",
+          "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/b3c80996-0668-4635-450c-5c9a9d91f600/public",
+          "credit": "Image: Our World in Data",
+          "art": "bolt"
         }
       ]
     }
