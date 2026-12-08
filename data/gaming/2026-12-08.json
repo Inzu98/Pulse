@@ -1,0 +1,72 @@
+{
+  "section": "gaming",
+  "edition": "2026-12-08",
+  "brief": [
+    "Take-Two's *takedown* wave hits more than 7,000 unofficial GTA VI PC projects on GitHub.",
+    "PUBG creator Brendan Greene's studio went *bankrupt* in August, and the news only surfaced this week.",
+    "Quantic Dream lays off more *Star Wars Eclipse* staff, starting December 1.",
+    "The Game Awards air *December 10*, with GTA VI leading on eight nominations.",
+    "Professor Layton and the New World of Steam lands *December 10* on Switch and Switch 2."
+  ],
+  "groups": [
+    {
+      "name": "Big news",
+      "items": [
+        {
+          "title": "Take-Two takes down more than 7,000 unofficial GTA VI PC projects on GitHub",
+          "summary": "Take-Two has filed a series of DMCA takedown notices against unofficial GTA VI PC ports on GitHub, and GamesRadar reports that more than 7,000 projects have now come down. Take-Two's stated basis is Rockstar's terms of service, which ban reverse engineering, and the notices reportedly refer to a commercial PC release of the game. Counts differ between outlets, and a few forks and smaller projects were reported still online.\n\nRockstar has not announced a PC version or a PC date for GTA VI. The wording in the notices is the first hint that one exists, but it is not an announcement. Watch for any Rockstar statement on PC, and for whether the leaked-build ports keep reappearing under new names.",
+          "source": "GamesRadar",
+          "date": "2026-12-02",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+          "image": "https://cdn.mos.cms.futurecdn.net/7GMWduYvHNCyQpEDcNjMch-1920-80.jpg",
+          "credit": "Photo: Rockstar Games via GamesRadar",
+          "art": "scale",
+          "cover": true
+        },
+        {
+          "title": "PUBG creator's studio went bankrupt in August and quietly shut down",
+          "summary": "PlayerUnknown Productions, the studio of PUBG creator Brendan Greene, was declared bankrupt on August 18, according to a Dutch government filing that Kotaku reported on December 3. The filing lists 25 employees, all let go, plus about 20 contractors who worked with the studio until shortly before. Its next project, Artemis, a planned Minecraft-style \"3D internet\", was about 30 percent complete.\n\nThe studio's survival game Prologue: Go Wayback! stays free on Steam and has left early access, but it is not expected to get more updates. Earlier this year the studio had already halted development and downsized. What happens to Artemis and its technology is now unclear.",
+          "source": "Kotaku",
+          "date": "2026-12-03",
+          "url": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
+          "image": "https://kotaku.com/app/uploads/2026/12/prologue-go-wayback.jpg",
+          "credit": "Image: PlayerUnknown Productions via Kotaku",
+          "art": "city"
+        },
+        {
+          "title": "More Star Wars Eclipse developers laid off at Quantic Dream",
+          "summary": "Insider Gaming reports on November 30 that developers working on Star Wars Eclipse at Quantic Dream in Paris are being laid off, as first reported by Bespin Bulletin. The VFX lead Florent Ducasse confirmed his own exit on LinkedIn, effective December 1, and tied it to a year-end redundancy plan and restructuring. The number of people affected has not been published, and Quantic Dream had not commented on these cuts.\n\nThe studio earlier said Eclipse development was continuing as planned, after a strike over layoffs linked to the shutdown of its live-service game Spellcasters Chronicles. Staff have warned the game cannot be finished with deep cuts. Watch for an official statement and any change to the game's status.",
+          "source": "Insider Gaming",
+          "date": "2026-11-30",
+          "url": "https://insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off/",
+          "art": "people"
+        }
+      ]
+    },
+    {
+      "name": "Coming soon",
+      "items": [
+        {
+          "title": "The Game Awards are December 10, and GTA VI leads with eight nominations",
+          "summary": "The Game Awards 2026 take place on December 10 at the Peacock Theater in Los Angeles. Grand Theft Auto VI leads with eight nominations, including Game of the Year, Best Art Direction and Best Performance. The Game of the Year list is 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nControl Resonant has six nominations, Phantom Blade Zero and Resident Evil Requiem five each. The show is also where studios reveal new games, so expect trailers and release dates. For a designer it is a good week to study key art and title cards. Public voting runs until shortly before the show.",
+          "source": "Game Informer",
+          "date": "2026-11-17",
+          "url": "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/17/2cb50a83/the-game-awards-2026-trophy.jpg.webp",
+          "credit": "Image: The Game Awards via Game Informer",
+          "art": "trophy"
+        },
+        {
+          "title": "Professor Layton and the New World of Steam arrives December 10",
+          "summary": "Professor Layton and the New World of Steam, announced in a Nintendo Direct on September 9, is due December 10, 2026 on Nintendo Switch and Switch 2. It is the first new mainline entry in years for the puzzle series, which had its last new game on iOS and Android in 2017. Check the Nintendo eShop for the final price, as listings vary.\n\nSome listings also mention a PC release, but that is not confirmed in Nintendo's own material. The series is known for its storybook look and puzzle-box interface, so it is a handy reference for illustrated UI.",
+          "source": "Game Informer",
+          "date": "2026-09-09",
+          "url": "https://gameinformer.com/nintendo-direct/2026/09/09/professor-layton-and-the-new-world-of-steam-arrives-this-december",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/09/09/e876929e/Professor%20Layton%20and%20the%20New%20World%20of%20Steam%20%E2%80%93%20Nintendo%20Direct%209.9.2026%200-44%20screenshot%20%281%29.jpg.webp",
+          "credit": "Image: Nintendo via Game Informer",
+          "art": "handheld"
+        }
+      ]
+    }
+  ]
+}

@@ -1,64 +1,70 @@
 {
   "section": "gaming",
-  "edition": "2026-12-01",
+  "edition": "2026-12-08",
   "brief": [
-    "*Path of Exile 2* leaves early access and goes free to play on December 11.",
-    "Thief: The Dark Project Remastered lands *December 3* from $29.99.",
-    "EVE Online's studio Fenris Creations confirms *layoffs*, with London cuts still in consultation.",
-    "The CS2 Singapore Major hits its *playoffs* December 10 to 13."
+    "Take-Two's *takedown* wave hits more than 7,000 unofficial GTA VI PC projects on GitHub.",
+    "PUBG creator Brendan Greene's studio went *bankrupt* in August, and the news only surfaced this week.",
+    "Quantic Dream lays off more *Star Wars Eclipse* staff, starting December 1.",
+    "The Game Awards air *December 10*, with GTA VI leading on eight nominations.",
+    "Professor Layton and the New World of Steam lands *December 10* on Switch and Switch 2."
   ],
   "groups": [
-    {
-      "name": "Coming soon",
-      "items": [
-        {
-          "title": "Path of Exile 2 leaves early access and goes free to play on December 11",
-          "summary": "Grinding Gear Games says Path of Exile 2 reaches version 1.0 on December 11, 2026, on PC, PlayStation 5 and Xbox Series X|S. The game drops its paid early-access price and becomes free to play at launch. Players can sign up on the official site for in-game rewards. The studio is also the publisher.\n\nThe announcement came in late August, after a long early-access run. Specifics of the 1.0 content were thin at announcement, and later coverage mentions the final campaign acts and a sword-focused Duelist class, so check the official patch notes closer to launch. Watch how the free-to-play switch changes player counts and how console versions handle the jump.",
-          "source": "Push Square",
-          "date": "2026-08-25",
-          "url": "https://www.pushsquare.com/news/2026/08/path-of-exile-2-reaches-1-0-on-11th-december-goes-free-to-play-on-ps5",
-          "image": "https://images.pushsquare.com/e58c1f57075f7/1280x720.jpg",
-          "credit": "Photo: Grinding Gear Games via Push Square",
-          "art": "sword",
-          "cover": true
-        },
-        {
-          "title": "Thief: The Dark Project Remastered arrives December 3 with a new campaign",
-          "summary": "Nightdive Studios and Atari release Thief: The Dark Project Remastered on December 3, 2026 for PC, PS5, Xbox and Switch 2. The standard edition costs $29.99 and the Deluxe edition $34.99, adding an art book, the soundtrack and a novelization excerpt. It runs on Nightdive's KEX Engine at up to 4K and 120 FPS, includes the Thief Gold content, and adds a new campaign, The Tarnished Mirror, made by the creators of the fan expansion The Black Parade.\n\nThe 1998 stealth classic also gets gamepad support with a weapon wheel and gyro, achievements, a mission selector and built-in support for custom campaigns and mods. Watch for how the remaster treats the original look, and for the physical edition, which one outlet lists at $40.",
-          "source": "Shacknews",
-          "date": "2026-11-02",
-          "url": "https://www.shacknews.com/article/151238/thief-the-dark-project-remastered-gets-december-release-date",
-          "image": "https://d1lss44hh2trtw.cloudfront.net/assets/articles/2026/11/02/thief-the-dark-project-release-date_feature.jpg",
-          "credit": "Image: Nightdive Studios / Atari via Shacknews",
-          "art": "pixel"
-        }
-      ]
-    },
     {
       "name": "Big news",
       "items": [
         {
-          "title": "EVE Online studio Fenris Creations confirms layoffs",
-          "summary": "Fenris Creations, the studio behind EVE Online, is cutting staff in Reykjavik and proposing reductions at its London office, which are still under consultation. It has not said how many people are affected. The company says the aim is a sustainable footing, that all three games continue and that 2027 plans remain on track. A later update says the Frontier and Vanguard teams took most of the cuts, and EVE Online was also touched.\n\nThe plans it still lists are an EVE: Frontier open beta then full launch, EVE: Vanguard in Steam Early Access, and the EVE Online Conquests update in February. Other outlets reported earlier EVE Frontier cuts in early November, so watch for a headcount and any schedule changes.",
-          "source": "MMORPG.com",
+          "title": "Take-Two takes down more than 7,000 unofficial GTA VI PC projects on GitHub",
+          "summary": "Take-Two has filed a series of DMCA takedown notices against unofficial GTA VI PC ports on GitHub, and GamesRadar reports that more than 7,000 projects have now come down. Take-Two's stated basis is Rockstar's terms of service, which ban reverse engineering, and the notices reportedly refer to a commercial PC release of the game. Counts differ between outlets, and a few forks and smaller projects were reported still online.\n\nRockstar has not announced a PC version or a PC date for GTA VI. The wording in the notices is the first hint that one exists, but it is not an announcement. Watch for any Rockstar statement on PC, and for whether the leaked-build ports keep reappearing under new names.",
+          "source": "GamesRadar",
+          "date": "2026-12-02",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+          "image": "https://cdn.mos.cms.futurecdn.net/7GMWduYvHNCyQpEDcNjMch-1920-80.jpg",
+          "credit": "Photo: Rockstar Games via GamesRadar",
+          "art": "scale",
+          "cover": true
+        },
+        {
+          "title": "PUBG creator's studio went bankrupt in August and quietly shut down",
+          "summary": "PlayerUnknown Productions, the studio of PUBG creator Brendan Greene, was declared bankrupt on August 18, according to a Dutch government filing that Kotaku reported on December 3. The filing lists 25 employees, all let go, plus about 20 contractors who worked with the studio until shortly before. Its next project, Artemis, a planned Minecraft-style \"3D internet\", was about 30 percent complete.\n\nThe studio's survival game Prologue: Go Wayback! stays free on Steam and has left early access, but it is not expected to get more updates. Earlier this year the studio had already halted development and downsized. What happens to Artemis and its technology is now unclear.",
+          "source": "Kotaku",
+          "date": "2026-12-03",
+          "url": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
+          "image": "https://kotaku.com/app/uploads/2026/12/prologue-go-wayback.jpg",
+          "credit": "Image: PlayerUnknown Productions via Kotaku",
+          "art": "city"
+        },
+        {
+          "title": "More Star Wars Eclipse developers laid off at Quantic Dream",
+          "summary": "Insider Gaming reports on November 30 that developers working on Star Wars Eclipse at Quantic Dream in Paris are being laid off, as first reported by Bespin Bulletin. The VFX lead Florent Ducasse confirmed his own exit on LinkedIn, effective December 1, and tied it to a year-end redundancy plan and restructuring. The number of people affected has not been published, and Quantic Dream had not commented on these cuts.\n\nThe studio earlier said Eclipse development was continuing as planned, after a strike over layoffs linked to the shutdown of its live-service game Spellcasters Chronicles. Staff have warned the game cannot be finished with deep cuts. Watch for an official statement and any change to the game's status.",
+          "source": "Insider Gaming",
           "date": "2026-11-30",
-          "url": "https://mmorpg.com/news/layoffs-have-hit-eve-online-developer-fenris-creations-though-2027-plans-remain-on-track-2000139389",
+          "url": "https://insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off/",
           "art": "people"
         }
       ]
     },
     {
-      "name": "Esports and community",
+      "name": "Coming soon",
       "items": [
         {
-          "title": "CS2 Singapore Major heads into its final stages",
-          "summary": "The PGL Singapore Major, the first Counter-Strike Major in Southeast Asia, runs from November 24 to December 13, 2026 with 32 teams. Stage 3 plays December 2 to 6, and the eight surviving teams enter a single-elimination playoff at the Singapore Indoor Stadium from December 10 to 13. Quarterfinals and semifinals are best of three and the grand final is best of five.\n\nThe most recent Major winner was Falcons, who took the Cologne Major earlier this year. Watch which teams survive Stage 3 and whether any Latin American sides reach the playoffs.",
-          "source": "Strafe",
-          "date": "2026-11-12",
-          "url": "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/",
-          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Singapore_major_2_2434d90d96.jpg",
-          "credit": "Image: PGL via Strafe",
+          "title": "The Game Awards are December 10, and GTA VI leads with eight nominations",
+          "summary": "The Game Awards 2026 take place on December 10 at the Peacock Theater in Los Angeles. Grand Theft Auto VI leads with eight nominations, including Game of the Year, Best Art Direction and Best Performance. The Game of the Year list is 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nControl Resonant has six nominations, Phantom Blade Zero and Resident Evil Requiem five each. The show is also where studios reveal new games, so expect trailers and release dates. For a designer it is a good week to study key art and title cards. Public voting runs until shortly before the show.",
+          "source": "Game Informer",
+          "date": "2026-11-17",
+          "url": "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/17/2cb50a83/the-game-awards-2026-trophy.jpg.webp",
+          "credit": "Image: The Game Awards via Game Informer",
           "art": "trophy"
+        },
+        {
+          "title": "Professor Layton and the New World of Steam arrives December 10",
+          "summary": "Professor Layton and the New World of Steam, announced in a Nintendo Direct on September 9, is due December 10, 2026 on Nintendo Switch and Switch 2. It is the first new mainline entry in years for the puzzle series, which had its last new game on iOS and Android in 2017. Check the Nintendo eShop for the final price, as listings vary.\n\nSome listings also mention a PC release, but that is not confirmed in Nintendo's own material. The series is known for its storybook look and puzzle-box interface, so it is a handy reference for illustrated UI.",
+          "source": "Game Informer",
+          "date": "2026-09-09",
+          "url": "https://gameinformer.com/nintendo-direct/2026/09/09/professor-layton-and-the-new-world-of-steam-arrives-this-december",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/09/09/e876929e/Professor%20Layton%20and%20the%20New%20World%20of%20Steam%20%E2%80%93%20Nintendo%20Direct%209.9.2026%200-44%20screenshot%20%281%29.jpg.webp",
+          "credit": "Image: Nintendo via Game Informer",
+          "art": "handheld"
         }
       ]
     }
