@@ -1,26 +1,36 @@
 {
  "section": "daily",
- "edition": "2026-12-07",
+ "edition": "2026-12-09",
  "brief": [
-  "Israel's *Eisenkot* says he has formed a government to replace Netanyahu, but still lacks a majority.",
-  "In Lebanon, six days of *Hezbollah* protests block the road to Beirut airport.",
-  "A US F-16 near Iran was lost to *friendly fire*, Iran says; the US is investigating.",
-  "Thousands march in Mexico for an *independent* electoral authority.",
-  "At least 98 killed in *Plateau State*, Nigeria, in attacks on villages."
+  "US strikes on alleged *drug boats* have now killed at least 251 people, and rights groups call them illegal.",
+  "Colombian police stopped a *car bomb* with 420 kg of explosives headed for a Jamundí police station.",
+  "Germany gets its first *far-right* state premier as the AfD's Ulrich Siegmund wins in Saxony-Anhalt.",
+  "Israel's *Eisenkot* has until 14 December to win a confidence vote against Netanyahu's bloc.",
+  "WHO says *Ebola* in Congo, at 12,550 cases, will worsen as fighting hits the response."
  ],
  "groups": [
   {
    "name": "Colombia",
    "items": [
     {
-     "title": "Explosive attack in San José del Guaviare aimed at a security-camera contractor",
-     "summary": "An explosive device went off on Sunday night, 6 December, around 9:30 p.m. on Avenida Parque de la Vida in San José del Guaviare, near the offices of the Red Cross. Nobody was hurt, but the blast damaged nearby buildings. Governor Yeison Rojas said the attack was apparently aimed at a company installing security cameras in the city under a project with the police. No suspects have been named, and the type of explosive has not been identified.\n\nRojas offered a reward of up to 50 million pesos for information that identifies those responsible, and authorities are reviewing camera footage. El Tiempo describes it as the latest violent incident in the region. It comes in the same week as explosive attacks in Valle, Cauca and Nariño and new explosions reported in Arenal, southern Bolívar. Watch for who is blamed and whether more attacks hit infrastructure linked to security projects.",
+     "title": "Police stop a car bomb with 420 kg of explosives headed for the Jamundí police station",
+     "summary": "Police say they intercepted a white pickup truck loaded with a car bomb before dawn on Tuesday 8 December, heading for the police station in Jamundí, Valle del Cauca. The trunk held four cylinders with about 420 kilograms of explosives, a fragmentation grenade and a firearm. Two suspected members of an Farc dissident group, known by the aliases El Pri and Bray, died in an exchange of fire, and bomb technicians detonated the load in a controlled way. Nobody else was hurt.\n\nPresident Abelardo De La Espriella and intelligence reports named alias Moto Moto, leader of the Ricardo Velásquez column of the Jaime Martínez front, as the person behind the plot. Authorities link the same structure to seven recent attacks in Cali and Palmira, including the 3 December attack on the Estambul toll booth. These attributions come from officials and El Tiempo did not verify them independently. Watch for arrests and for more attacks in the Valle and Cauca region.",
      "source": "El Tiempo",
-     "date": "2026-12-07",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-fuerte-explosion-en-san-jose-del-guaviare-esto-se-sabe-sobre-el-atentado-3607512",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b1629c35084e.jpeg",
+     "date": "2026-12-08",
+     "url": "https://www.eltiempo.com/colombia/cali/el-cabecilla-detras-del-atentado-con-carro-bomba-que-la-policia-logro-frustrar-en-jamundi-valle-es-el-cerebro-de-los-ultimos-ataques-en-la-region-3607907",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1871e502d4f.r_d.1652-93-19449.png",
      "credit": "Photo: El Tiempo",
      "art": "shield"
+    },
+    {
+     "title": "President announces an air force bombing of a 'narcoterrorist' target in Valdivia, Antioquia",
+     "summary": "President Abelardo De La Espriella said on X, in the early hours of Wednesday 9 December, that he had authorized an air force bombing against a \"high-value narcoterrorist\" target in Valdivia, Antioquia, about 30 minutes before his message. He did not say who the target was or which armed group was involved. No casualties, arrests or material results have been reported, and he said he would give more information once authorities consolidate their report.\n\nEl Tiempo notes that the announcement adds to other bombings the government has reported against armed groups, including Farc dissidents, the ELN and the Clan del Golfo, and says each operation should be judged on its own. Watch for the official results, who was hit, and whether civilians were affected.",
+     "source": "El Tiempo",
+     "date": "2026-12-09",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/presidente-abelardo-de-la-espriella-anuncio-bombardeo-de-la-fuerza-aerea-contra-un-objetivo-narcoterrorista-en-valdivia-antioquia-3607971",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b158079a08f1.r_d.680-536-0.jpeg",
+     "credit": "Photo: Presidencia, via El Tiempo",
+     "art": "plane"
     }
    ]
   },
@@ -28,24 +38,24 @@
    "name": "United States",
    "items": [
     {
-     "title": "US F-16 lost near Iran: Iran says it was friendly fire, the US says the cause is under investigation",
-     "summary": "A US F-16 went down near the coast of Oman on Friday 4 December and its pilot was rescued. US Central Command says the pilot is in good condition and the cause is under investigation; President Trump said it was unclear whether the jet was hit or had a mechanical problem. Iran's military says another US F-16 shot it down by mistake, citing its air-defence data. Iran's Revolutionary Guards also say they captured an unmanned US boat sent to help with the rescue, and state TV showed what appeared to be that boat. The Pentagon had not commented. On Sunday the US military said the jet went down after \"incorrect targeting\" by another American aircraft, according to France 24's live blog.\n\nThe US and Israel began a war on Iran on 28 February. A June accord brokered by Pakistan briefly halted fighting and set a path to reopen the Strait of Hormuz, but it collapsed, and the US has blockaded Iranian ports since July. Tehran says it will reopen Hormuz only if frozen assets are released, sanctions eased and the blockade ends. Qatar and Pakistan are trying to revive the ceasefire; Pakistan's prime minister met Iran's president in Tehran on Friday.",
-     "source": "France 24",
-     "date": "2026-12-05",
-     "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
-     "image": "https://s.france24.com/media/display/e55fc942-f0bb-11f1-8c1a-bb901a9e300d/w:1280/p:16x9/6b177b7126951e6c0a6d5fc5b32c98ae0ad2df60.jpg",
-     "credit": "Photo: AFP / France 24",
-     "art": "plane"
+     "title": "Senate fails to block a 30-year US-Saudi civilian nuclear deal",
+     "summary": "The US Senate voted 49 to 50 on Tuesday 8 December against a resolution that would have blocked a 30-year agreement to help Saudi Arabia build a civilian nuclear program with US technology. Senator Jeff Merkley, who introduced the resolution, called the deal \"the starting gun for a Middle East nuclear arms race.\" Senator Jim Risch defended it as safe and transparent. Because Congress did not block it, the agreement is expected to take effect by mid-December.\n\nCritics say it opens a distant path to Saudi uranium enrichment and leaves out the stricter inspection regime known as the Additional Protocol. The text starts a two-year study of enrichment rather than allowing it now, and the head of the UN nuclear agency, Rafael Grossi, called the bilateral safeguards \"very satisfactory.\" Saudi Arabia says it stays committed to non-proliferation. Trump has said the deal will not advance unless Riyadh normalizes relations with Israel. Democrats will control both chambers in January and could push for more scrutiny.",
+     "source": "Al Jazeera",
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "bolt"
     },
     {
-     "title": "Another US strike on a boat in the Caribbean kills two, as legal challenges grow",
-     "summary": "The US military's Southern Command said it struck a boat in the Caribbean Sea on Saturday 5 December, killing two people it called \"narco-terrorists\". It said \"confirmed intelligence\" tied the vessel to drug routes. The military has acknowledged at least 74 deadly boat strikes in the Caribbean and eastern Pacific since September 2025, with more than 250 people killed, according to Al Jazeera's count. The victims have not been publicly identified and no evidence has been shown in court.\n\nDefense Secretary Pete Hegseth says the strikes are needed to fight drug trafficking, and Trump says each boat destroyed saves 25,000 US lives, a figure experts dispute. Human rights experts and UN experts call the strikes extrajudicial killings that break international law. The ACLU is suing for the administration's legal reasoning, and families and fishermen have filed a petition with the Inter-American Commission on Human Rights. Several of the dead were from Latin American countries, so Colombia and its neighbours are watching closely.",
+     "title": "Supreme Court hears Arizona's proof-of-citizenship voter rules",
+     "summary": "The US Supreme Court heard arguments on 9 December in Republican National Committee v. Mi Familia Vota, a case over two 2022 Arizona laws that require proof of citizenship to register to vote. The question is whether the rules could lead to people being removed from voter rolls within 90 days of an election, which a 1993 federal law restricts. The Republican National Committee and the Trump administration back Arizona. Groups including LULAC argue the laws could wrongly purge eligible citizens.\n\nAl Jazeera reports the conservative majority seemed inclined to leave the Arizona measures in place, with Chief Justice Roberts skeptical of the challengers, while Justices Kavanaugh and Barrett questioned both sides and may decide it. The ruling is expected by the end of the court's term and could shape how states handle voter lists before the next elections.",
      "source": "Al Jazeera",
-     "date": "2026-12-07",
-     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440",
-     "credit": "Photo: AP / Al Jazeera",
-     "art": "ship"
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b766a7f7-1796781926.jpg",
+     "credit": "Photo: AFP via Al Jazeera",
+     "art": "ballot"
     }
    ]
   },
@@ -53,14 +63,15 @@
    "name": "Latin America",
    "items": [
     {
-     "title": "Thousands march in Mexico demanding an independent electoral authority",
-     "summary": "Thousands of people marched on Sunday 6 December in Mexico City and dozens of other cities, demanding an independent election authority before the 2027 legislative elections. The protest targets criteria approved by the National Electoral Institute (INE) for allocating 200 lower-house seats by proportional representation. Critics say the rules favour the ruling Morena party. The same rules were used in 2024, when Morena and its allies won about 54% of the vote but 73% of lower-house seats. France 24 gave no official crowd count.\n\nINE's chief, Guadalupe Taddei, resigned in October after corruption allegations, and days before the march opposition lawmakers occupied the INE council chamber. President Claudia Sheinbaum rejects the claim that electoral bodies favour Morena and says the rules follow existing law and were applied in earlier elections. Watch whether the INE changes the criteria before the 2027 vote.",
-     "source": "France 24",
-     "date": "2026-12-06",
-     "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-     "image": "https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1280/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg",
-     "credit": "Photo: AFP / France 24",
-     "art": "ballot"
+     "title": "Rights groups call US strikes on alleged drug boats 'mass murder' as the toll passes 250",
+     "summary": "At least 251 people have been killed in US strikes on alleged drug boats in the Caribbean and eastern Pacific, according to Al Jazeera's count. Roughly 75 vessels have been hit since the first strike was announced on 2 September 2025, most of them in the eastern Pacific off Latin America. The latest attack came on Saturday 5 December, and the US military reported two deaths. Rights groups, including Human Rights Watch, call the campaign illegal extrajudicial killing. Sarah Harrison, a former Pentagon lawyer, calls it mass murder.\n\nThe Pentagon says the strikes are needed to fight \"narco-terrorism,\" and President Trump says they save American lives. The government has not published evidence that the boats carried drugs or identified those on board, and it has not released a legal memo that reportedly calls the strikes lawful, on the theory that the US is in an armed conflict with trafficking groups. Many legal experts reject that idea. Some families say the dead were fishermen and informal workers. The strikes matter to Colombia because many routes and victims are in the region.",
+     "source": "Al Jazeera",
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25309587742931-1796776690.jpg",
+     "credit": "Photo: AP via Al Jazeera",
+     "art": "ship",
+     "cover": true
     }
    ]
   },
@@ -68,24 +79,22 @@
    "name": "Europe",
    "items": [
     {
-     "title": "Le Pen meets Meloni in Rome and calls for reform of the EU",
-     "summary": "French far-right leader Marine Le Pen met Italian Prime Minister Giorgia Meloni in Rome on Sunday 6 December. Le Pen called for reform of what she described as a \"technocratic\" European Union, and France 24 says both are looking at new alliances in Europe.\n\nThe meeting follows a week of European political shifts, including a swing to the right in Spain's election covered in our last edition, and France 24 ran analysis asking who gains from the two leaders getting closer. Meloni leads Italy's government; Le Pen is a leading figure of France's far right. The article reports no joint agreement. Watch whether the two announce any shared platform ahead of future European votes.",
-     "source": "France 24",
-     "date": "2026-12-06",
-     "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
-     "image": "https://s.france24.com/media/display/8969b718-f18f-11f1-89cd-39135063a4e7/w:1280/p:16x9/2026-12-06T160043Z-1934692859-RC2G2PA2NNB3-RTRMADP-3-ITALY-FRANCE-FAR-RIGHT.jpg",
-     "credit": "Photo: Reuters / France 24",
-     "art": "rings"
+     "title": "Ulrich Siegmund becomes Germany's first far-right state premier",
+     "summary": "Ulrich Siegmund, 36, of the Alternative for Germany (AfD) was elected minister-president of Saxony-Anhalt on 8 December, in the second round of voting in the state parliament in Magdeburg. He got 44 of 83 votes, the absolute majority, after falling short with 41 in the first round. He is the first AfD politician to lead a German state, and succeeds Sven Schulze of the CDU. AfD leader Alice Weidel called it historic.\n\nThe AfD won the 6 September state election with 43.8 percent, ahead of the CDU on 17.2 percent, but without a majority of its own. Other parties have said they will not form a coalition with it, so it is notable that he reached 44 votes. Reports differ on whether some of those came from lawmakers outside the party. Watch what his cabinet does, and how national parties respond to a long-standing taboo being broken.",
+     "source": "Landtag of Saxony-Anhalt",
+     "date": "2026-12-08",
+     "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+     "art": "flag"
     },
     {
-     "title": "France says Europe has no plan to blockade Kaliningrad, after a disputed call transcript",
-     "summary": "French Foreign Minister Jean-Noël Barrot said on Sunday 6 December, on a visit to Lithuania, that Europeans have \"no intention to impose a blockade on Kaliningrad\", the Russian exclave on the Baltic Sea between Poland and Lithuania. He called claims that European leaders want Russia to lose it Kremlin propaganda. The claims stem from an alleged transcript of a call between French President Emmanuel Macron and British Prime Minister Andy Burnham, which supposedly shows them hoping to prolong the war and take Kaliningrad and Crimea.\n\nParis and London say the transcript is fake, and a French government source told AFP it was probably produced by Russian operatives. The Kremlin insists, without evidence, that it is genuine, and Moscow summoned both ambassadors. Russia also calls recent NATO exercises near Kaliningrad an \"unprecedented escalation\"; in October Putin warned Russia could use all types of weapons, including nuclear, if NATO attacked it. Watch for more NATO drills and any new Russian warnings.",
-     "source": "France 24",
-     "date": "2026-12-06",
-     "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
-     "image": "https://s.france24.com/media/display/699b389e-f171-11f1-844c-7347ce762d59/w:1280/p:16x9/AFP-20261205-D9KT2JA-v1-HighRes-EstoniaFranceDiplomacyNatoDefence.jpg",
-     "credit": "Photo: AFP / France 24",
-     "art": "flag"
+     "title": "EU to unveil a 'kill switch' for faster import bans if a trade war with China erupts",
+     "summary": "The European Commission is expected to propose new measures on Wednesday 9 December to protect European industry if trade tensions with China widen. The core idea is a \"kill switch\" that would allow faster bans on imports from third countries than current rules permit. Industry Commissioner Stéphane Séjourné said firms are often \"already dead\" before protection arrives. France and Germany are pushing for tougher defenses, and the EU's trade deficit with China was roughly one billion euros a day last year, according to Al Jazeera. Beijing has accused the EU of protectionism.\n\nBrussels and Beijing began talks in summer 2026 to avoid a full trade war. In October they agreed to cap Chinese hybrid vehicle imports at 350,000 a year, which took effect in early December. Watch how member states vote on the details, since some depend heavily on trade with China.",
+     "source": "Al Jazeera",
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2025/07/2025-07-06T084220Z_1404828354_RC2VGFA3YAFX_RTRMADP_3_EUROPE-CHINA-TRADE-MEDICAL-1753243436.jpg",
+     "credit": "Photo: Reuters via Al Jazeera (file)",
+     "art": "ship"
     }
    ]
   },
@@ -93,25 +102,24 @@
    "name": "Asia and the Middle East",
    "items": [
     {
-     "title": "Eisenkot says he has formed an Israeli government to replace Netanyahu, but lacks a majority",
-     "summary": "Former army chief Gadi Eisenkot, who leads the Yashar party, announced late on Sunday 6 December that he had formed a government to put to parliament. On Monday he began talks to consolidate the coalition ahead of a Knesset vote later this week. France 24 says he is still short of the 61 seats needed for a majority, and Netanyahu's right-wing bloc has criticised his possible reliance on votes from Israel's Arab minority.\n\nThe row has spilled into the Iran war. Caretaker Defence Minister Israel Katz wrote that Eisenkot rushed to announce success to head off a possible joint Israeli-American attack on Iran. Yashar says Katz is lying, and that Eisenkot told Netanyahu he would back a joint operation and discussed it with Trump. Iran's foreign ministry says Israel's internal disputes make no difference to it. Watch the Knesset vote and whether Eisenkot can find the missing seats.",
-     "source": "France 24",
-     "date": "2026-12-07",
-     "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
-     "image": "https://s.france24.com/media/display/f5241ad2-f21d-11f1-87ed-6f4f4903fd92/w:1280/p:16x9/AP26336494685634.jpg",
-     "credit": "Photo: AP / France 24",
-     "art": "ballot",
-     "cover": true
+     "title": "Netanyahu to lead a protest as Eisenkot races to win a confidence vote by 14 December",
+     "summary": "Israel's caretaker prime minister, Benjamin Netanyahu, said he would lead a protest outside the Knesset on Wednesday 9 December against a government formed by opposition leader Gadi Eisenkot, which he called a \"government of destruction and disaster.\" After the inconclusive October election, Netanyahu's bloc won 53 seats and Eisenkot's bloc 48 in the 120-seat Knesset. Eisenkot announced an \"emergency government\" just before the 6 December deadline and must win a confidence vote by 14 December. He is reportedly negotiating with the ultra-Orthodox UTJ party over compromises on mandatory military service.\n\nDefence Minister Israel Katz accuses Eisenkot of rushing to stop renewed US-Israeli attacks on Iran, while Eisenkot's party says he is open to a new joint offensive. Watch whether UTJ and other parties give Eisenkot a majority in the vote.",
+     "source": "Al Jazeera",
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg",
+     "credit": "Photo: AFP via Al Jazeera (file)",
+     "art": "ballot"
     },
     {
-     "title": "Hezbollah supporters block Beirut airport road for a sixth day",
-     "summary": "Hezbollah supporters blocked the main highway to Beirut airport, Lebanon's only international airport, on Sunday 6 December, using trucks, rubble and burning tyres, on the sixth straight day of protests. They also blocked other major roads in the capital, and the army deployed along them. The government says more than 80 soldiers and security officers have been injured. Lebanon's interior minister says protesters threw hand grenades at security forces; the article gives no Hezbollah response to that claim.\n\nThe protests follow the government's decision to prosecute 13 people accused of smuggling explosives for Hezbollah, seized in October from a truck. The government has also approved a plan to disarm Hezbollah, which says officials are yielding to US and Israeli pressure. President Joseph Aoun says the right to protest cannot come \"at the expense of the nation's security\". Hezbollah leader Naim Qassem has vowed the protests will continue indefinitely, and Iran's parliament speaker pledged support. Watch for airport disruption and any clash between the army and the group.",
+     "title": "Afghanistan says it struck Pakistani sites after Pakistan hit an Afghan border site",
+     "summary": "Afghanistan's defence ministry said it carried out airstrikes late on Tuesday 8 December on Pakistani military and intelligence sites in Nushki district, Balochistan, in retaliation for a Pakistani attack the night before. The ministry claims 24 Pakistani officers were killed or wounded, a figure from preliminary reports that has not been verified. France 24 reports at least three dead in Pakistan's earlier strike, without naming a source. Experts say the Taliban have no known working air force, though they have used small drones.\n\nThe fighting escalated in October 2025, and Pakistan called it \"open war\" in February. The UN counts more than 500 civilians killed and over 1,200 wounded from 1 October 2025 to 30 September 2026. The latest round follows a mine attack on a Canadian-run mine in Balochistan that killed eight civilians, including three foreigners, per France 24. China, Qatar, Saudi Arabia and Turkey have all tried to mediate.",
      "source": "France 24",
-     "date": "2026-12-06",
-     "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
-     "image": "https://s.france24.com/media/display/3b7a4584-f1dc-11f1-bd2e-39135063a4e7/w:1280/p:16x9/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg",
-     "credit": "Photo: France 24",
-     "art": "megaphone"
+     "date": "2026-12-09",
+     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+     "image": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+     "credit": "Photo: Reuters via France 24",
+     "art": "flag"
     }
    ]
   },
@@ -119,70 +127,62 @@
    "name": "Africa",
    "items": [
     {
-     "title": "UN asks for $37 billion in aid for 2027 as Ebola, wars and climate drive needs",
-     "summary": "The UN humanitarian office OCHA raised its 2027 appeal to $37 billion to reach 148 million people in the most dire need, $4 billion more than before and 13 million more people than the 2026 target. About 234 million people worldwide need emergency help. The biggest requests are for the Palestinian territories ($4.6 billion), Sudan ($3.3 billion), Syria ($2.9 billion) and Ukraine ($2.7 billion). Drivers include the wars in Gaza, Sudan and Ukraine, an Ebola epidemic in Africa and an expected strong El Niño.\n\nThe 2026 appeal is only 45% funded, and 31 million people the UN aimed to help were left without aid. UN aid chief Tom Fletcher said the UN \"cannot reform our way out of a global failure of solidarity\". Nearly 1,800 health facilities closed in the first half of 2026, and at least 117 aid workers were killed in the first eleven months of the year. Watch whether donors, who are cutting budgets, commit more.",
-     "source": "France 24",
-     "date": "2026-12-07",
-     "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
-     "image": "https://s.france24.com/media/display/23e77eca-f207-11f1-92b7-39135063a4e7/w:1280/p:16x9/AP26319787625044.jpg",
-     "credit": "Photo: AP / France 24",
-     "art": "globe"
-    },
-    {
-     "title": "Death toll from attacks on villages in central Nigeria rises to 98",
-     "summary": "At least 98 people were killed and 11 are missing after attacks from Thursday to Friday on villages in Barkin Ladi, Plateau State, central Nigeria, according to Dalyop Solomon Mwantiri of the Berom Youth Moulders Association. Local authorities had earlier said at least 80. The 98 victims were given a mass burial. Over 1,000 houses, churches and food barns were destroyed according to earlier reports, and Mwantiri claims more than 2,000 homes. It is not clear who carried out the attacks or what set them off.\n\nPlateau State is a long-standing flashpoint between farming and herding communities, driven partly by disputes over land. The villages are mostly Berom with a significant Fulani population. Governor Caleb Mutfwang announced a motorcycle ban after 5 p.m. and a ban on selling petrol in jerrycans. Former Vice President Atiku Abubakar urged President Tinubu to better protect the communities; security was a key promise of Tinubu's 2023 campaign.",
+     "title": "WHO warns Ebola in Congo will worsen as fighting hits the response",
+     "summary": "The World Health Organization says Ebola in the Democratic Republic of Congo had 12,550 confirmed cases and 6,209 deaths as of 2 December, a fatality rate of 49.5 percent, across eight provinces. Ituri and North Kivu account for more than 90 percent of new cases. WHO's Catherine Smallwood said on Tuesday 8 December that fighting in the east will likely cause a surge in areas that had been brought under control. WHO chief Tedros Adhanom Ghebreyesus said armed conflict makes containment \"nearly impossible.\"\n\nThe army is fighting a group led by Thomas Lubanga, the Convention for the Popular Revolution. Fighting along the road from Bunia forced medical officials to flee and halted supplies for two weeks. In the Nizi area violence closed 18 health facilities and displaced about 80 percent of the population. On Saturday two workers for a WHO contractor carrying Ebola supplies were killed by unidentified attackers. A new vaccine is being tested.",
      "source": "Al Jazeera",
-     "date": "2026-12-07",
-     "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-     "art": "people"
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18252d-1796744493.jpg",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "pulse"
     }
    ]
   }
  ],
  "feature": {
   "kicker": "Explain it from the start",
-  "title": "China and Taiwan: an island at the center of a standoff",
+  "title": "The global economy: trade, prices and who pays",
   "steps": [
-   "How it began: In 1949 China's civil war ended with the Communists ruling the mainland and the defeated Nationalist government retreating to Taiwan. Both claimed to be China. Beijing still says Taiwan is part of its territory.",
-   "Key turning points: In 1979 Washington switched recognition to Beijing but kept informal ties and arms sales to Taipei. Taiwan became a democracy in the 1990s, and a distinct Taiwanese identity grew. Beijing passed an anti-secession law in 2005.",
-   "Where it stands: Taiwan governs itself with its own elected leaders, army and currency, but only a few countries recognise it. China sends planes and ships around the island. In December 2025 it held live-fire drills simulating a port blockade, after a record US arms package of more than $10 billion.",
-   "What each side wants: Beijing wants unification and has not ruled out force. Taiwan's government says only its people can decide its future and wants to keep its way of life. Washington says it opposes unilateral change by either side and sells defensive arms.",
-   "What to watch: Military drills near the island, US arms sales and statements, and the role of Japan, whose leader said its forces could get involved. Taiwan also makes most of the world's advanced chips, so a crisis would hit the global economy."
+   "How it began: After World War II, the US and its allies built a system of open trade and shared rules, with the IMF and later the World Trade Organization in 1995. Tariffs fell, supply chains spread across borders and China became the world's factory after joining the WTO in 2001.",
+   "Key turning points: The 2008 financial crisis showed how connected banks and countries are. The pandemic broke supply chains, and in 2021 and 2022 prices rose sharply, pushing central banks to raise interest rates. Since 2025 the US has raised tariffs on many partners, and other countries have answered with their own defenses.",
+   "Where it stands: Trade is being redrawn by politics. The US has proposed new tariffs of up to 20% on 14 economies, the EU is preparing a faster import-ban tool aimed at China, and the Iran war and the blockade around the Strait of Hormuz keep oil markets nervous. Argentina has entered a technical recession.",
+   "What each side wants: Washington says tariffs protect US industry from unfair competition and subsidies. Beijing calls such measures protectionism. The EU says it must defend its factories from a flood of cheap goods. Poorer countries mostly want stable prices, affordable credit and open markets for their exports.",
+   "What to watch: Whether new US tariffs take effect after hearings, how the EU and China handle trade defenses, oil prices and Hormuz, and what central banks do on interest rates. For Colombia, the main effects come through the price of oil and coal, the dollar, and the cost of imports."
   ],
-  "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan",
-  "source": "Council on Foreign Relations",
-  "art": "pin"
+  "url": "https://www.imf.org/en/publications/weo",
+  "source": "IMF",
+  "art": "chartUp"
  },
  "recap": [
   {
    "label": "Colombia",
-   "line": "Bomb hits security-camera contractor in San José del Guaviare; nobody hurt.",
+   "line": "Police stop a 420 kg car bomb; air force bombs Antioquia.",
    "art": "shield"
   },
   {
    "label": "United States",
-   "line": "F-16 lost near Iran; another US boat strike kills two.",
-   "art": "plane"
+   "line": "Senate lets US-Saudi nuclear deal stand; Supreme Court weighs voter rules.",
+   "art": "court"
   },
   {
    "label": "Latin America",
-   "line": "Thousands in Mexico demand an independent electoral authority.",
-   "art": "ballot"
+   "line": "US boat-strike toll passes 250; rights groups call it murder.",
+   "art": "ship"
   },
   {
    "label": "Europe",
-   "line": "Le Pen meets Meloni; France denies any Kaliningrad blockade plan.",
+   "line": "AfD's Siegmund wins Saxony-Anhalt; EU readies China trade defense.",
    "art": "flag"
   },
   {
    "label": "Asia and the Middle East",
-   "line": "Eisenkot announces government; Hezbollah protests block Beirut airport road.",
+   "line": "Eisenkot races for a vote; Afghanistan and Pakistan trade strikes.",
    "art": "globe"
   },
   {
    "label": "Africa",
-   "line": "UN seeks $37 billion; 98 dead in Nigeria's Plateau State.",
-   "art": "people"
+   "line": "WHO warns Ebola will worsen in Congo as fighting spreads.",
+   "art": "pulse"
   }
  ]
 }

@@ -1,0 +1,188 @@
+{
+ "section": "daily",
+ "edition": "2026-12-09",
+ "brief": [
+  "US strikes on alleged *drug boats* have now killed at least 251 people, and rights groups call them illegal.",
+  "Colombian police stopped a *car bomb* with 420 kg of explosives headed for a Jamundí police station.",
+  "Germany gets its first *far-right* state premier as the AfD's Ulrich Siegmund wins in Saxony-Anhalt.",
+  "Israel's *Eisenkot* has until 14 December to win a confidence vote against Netanyahu's bloc.",
+  "WHO says *Ebola* in Congo, at 12,550 cases, will worsen as fighting hits the response."
+ ],
+ "groups": [
+  {
+   "name": "Colombia",
+   "items": [
+    {
+     "title": "Police stop a car bomb with 420 kg of explosives headed for the Jamundí police station",
+     "summary": "Police say they intercepted a white pickup truck loaded with a car bomb before dawn on Tuesday 8 December, heading for the police station in Jamundí, Valle del Cauca. The trunk held four cylinders with about 420 kilograms of explosives, a fragmentation grenade and a firearm. Two suspected members of an Farc dissident group, known by the aliases El Pri and Bray, died in an exchange of fire, and bomb technicians detonated the load in a controlled way. Nobody else was hurt.\n\nPresident Abelardo De La Espriella and intelligence reports named alias Moto Moto, leader of the Ricardo Velásquez column of the Jaime Martínez front, as the person behind the plot. Authorities link the same structure to seven recent attacks in Cali and Palmira, including the 3 December attack on the Estambul toll booth. These attributions come from officials and El Tiempo did not verify them independently. Watch for arrests and for more attacks in the Valle and Cauca region.",
+     "source": "El Tiempo",
+     "date": "2026-12-08",
+     "url": "https://www.eltiempo.com/colombia/cali/el-cabecilla-detras-del-atentado-con-carro-bomba-que-la-policia-logro-frustrar-en-jamundi-valle-es-el-cerebro-de-los-ultimos-ataques-en-la-region-3607907",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1871e502d4f.r_d.1652-93-19449.png",
+     "credit": "Photo: El Tiempo",
+     "art": "shield"
+    },
+    {
+     "title": "President announces an air force bombing of a 'narcoterrorist' target in Valdivia, Antioquia",
+     "summary": "President Abelardo De La Espriella said on X, in the early hours of Wednesday 9 December, that he had authorized an air force bombing against a \"high-value narcoterrorist\" target in Valdivia, Antioquia, about 30 minutes before his message. He did not say who the target was or which armed group was involved. No casualties, arrests or material results have been reported, and he said he would give more information once authorities consolidate their report.\n\nEl Tiempo notes that the announcement adds to other bombings the government has reported against armed groups, including Farc dissidents, the ELN and the Clan del Golfo, and says each operation should be judged on its own. Watch for the official results, who was hit, and whether civilians were affected.",
+     "source": "El Tiempo",
+     "date": "2026-12-09",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/presidente-abelardo-de-la-espriella-anuncio-bombardeo-de-la-fuerza-aerea-contra-un-objetivo-narcoterrorista-en-valdivia-antioquia-3607971",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b158079a08f1.r_d.680-536-0.jpeg",
+     "credit": "Photo: Presidencia, via El Tiempo",
+     "art": "plane"
+    }
+   ]
+  },
+  {
+   "name": "United States",
+   "items": [
+    {
+     "title": "Senate fails to block a 30-year US-Saudi civilian nuclear deal",
+     "summary": "The US Senate voted 49 to 50 on Tuesday 8 December against a resolution that would have blocked a 30-year agreement to help Saudi Arabia build a civilian nuclear program with US technology. Senator Jeff Merkley, who introduced the resolution, called the deal \"the starting gun for a Middle East nuclear arms race.\" Senator Jim Risch defended it as safe and transparent. Because Congress did not block it, the agreement is expected to take effect by mid-December.\n\nCritics say it opens a distant path to Saudi uranium enrichment and leaves out the stricter inspection regime known as the Additional Protocol. The text starts a two-year study of enrichment rather than allowing it now, and the head of the UN nuclear agency, Rafael Grossi, called the bilateral safeguards \"very satisfactory.\" Saudi Arabia says it stays committed to non-proliferation. Trump has said the deal will not advance unless Riyadh normalizes relations with Israel. Democrats will control both chambers in January and could push for more scrutiny.",
+     "source": "Al Jazeera",
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "bolt"
+    },
+    {
+     "title": "Supreme Court hears Arizona's proof-of-citizenship voter rules",
+     "summary": "The US Supreme Court heard arguments on 9 December in Republican National Committee v. Mi Familia Vota, a case over two 2022 Arizona laws that require proof of citizenship to register to vote. The question is whether the rules could lead to people being removed from voter rolls within 90 days of an election, which a 1993 federal law restricts. The Republican National Committee and the Trump administration back Arizona. Groups including LULAC argue the laws could wrongly purge eligible citizens.\n\nAl Jazeera reports the conservative majority seemed inclined to leave the Arizona measures in place, with Chief Justice Roberts skeptical of the challengers, while Justices Kavanaugh and Barrett questioned both sides and may decide it. The ruling is expected by the end of the court's term and could shape how states handle voter lists before the next elections.",
+     "source": "Al Jazeera",
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b766a7f7-1796781926.jpg",
+     "credit": "Photo: AFP via Al Jazeera",
+     "art": "ballot"
+    }
+   ]
+  },
+  {
+   "name": "Latin America",
+   "items": [
+    {
+     "title": "Rights groups call US strikes on alleged drug boats 'mass murder' as the toll passes 250",
+     "summary": "At least 251 people have been killed in US strikes on alleged drug boats in the Caribbean and eastern Pacific, according to Al Jazeera's count. Roughly 75 vessels have been hit since the first strike was announced on 2 September 2025, most of them in the eastern Pacific off Latin America. The latest attack came on Saturday 5 December, and the US military reported two deaths. Rights groups, including Human Rights Watch, call the campaign illegal extrajudicial killing. Sarah Harrison, a former Pentagon lawyer, calls it mass murder.\n\nThe Pentagon says the strikes are needed to fight \"narco-terrorism,\" and President Trump says they save American lives. The government has not published evidence that the boats carried drugs or identified those on board, and it has not released a legal memo that reportedly calls the strikes lawful, on the theory that the US is in an armed conflict with trafficking groups. Many legal experts reject that idea. Some families say the dead were fishermen and informal workers. The strikes matter to Colombia because many routes and victims are in the region.",
+     "source": "Al Jazeera",
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25309587742931-1796776690.jpg",
+     "credit": "Photo: AP via Al Jazeera",
+     "art": "ship",
+     "cover": true
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "items": [
+    {
+     "title": "Ulrich Siegmund becomes Germany's first far-right state premier",
+     "summary": "Ulrich Siegmund, 36, of the Alternative for Germany (AfD) was elected minister-president of Saxony-Anhalt on 8 December, in the second round of voting in the state parliament in Magdeburg. He got 44 of 83 votes, the absolute majority, after falling short with 41 in the first round. He is the first AfD politician to lead a German state, and succeeds Sven Schulze of the CDU. AfD leader Alice Weidel called it historic.\n\nThe AfD won the 6 September state election with 43.8 percent, ahead of the CDU on 17.2 percent, but without a majority of its own. Other parties have said they will not form a coalition with it, so it is notable that he reached 44 votes. Reports differ on whether some of those came from lawmakers outside the party. Watch what his cabinet does, and how national parties respond to a long-standing taboo being broken.",
+     "source": "Landtag of Saxony-Anhalt",
+     "date": "2026-12-08",
+     "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+     "art": "flag"
+    },
+    {
+     "title": "EU to unveil a 'kill switch' for faster import bans if a trade war with China erupts",
+     "summary": "The European Commission is expected to propose new measures on Wednesday 9 December to protect European industry if trade tensions with China widen. The core idea is a \"kill switch\" that would allow faster bans on imports from third countries than current rules permit. Industry Commissioner Stéphane Séjourné said firms are often \"already dead\" before protection arrives. France and Germany are pushing for tougher defenses, and the EU's trade deficit with China was roughly one billion euros a day last year, according to Al Jazeera. Beijing has accused the EU of protectionism.\n\nBrussels and Beijing began talks in summer 2026 to avoid a full trade war. In October they agreed to cap Chinese hybrid vehicle imports at 350,000 a year, which took effect in early December. Watch how member states vote on the details, since some depend heavily on trade with China.",
+     "source": "Al Jazeera",
+     "date": "2026-12-09",
+     "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2025/07/2025-07-06T084220Z_1404828354_RC2VGFA3YAFX_RTRMADP_3_EUROPE-CHINA-TRADE-MEDICAL-1753243436.jpg",
+     "credit": "Photo: Reuters via Al Jazeera (file)",
+     "art": "ship"
+    }
+   ]
+  },
+  {
+   "name": "Asia and the Middle East",
+   "items": [
+    {
+     "title": "Netanyahu to lead a protest as Eisenkot races to win a confidence vote by 14 December",
+     "summary": "Israel's caretaker prime minister, Benjamin Netanyahu, said he would lead a protest outside the Knesset on Wednesday 9 December against a government formed by opposition leader Gadi Eisenkot, which he called a \"government of destruction and disaster.\" After the inconclusive October election, Netanyahu's bloc won 53 seats and Eisenkot's bloc 48 in the 120-seat Knesset. Eisenkot announced an \"emergency government\" just before the 6 December deadline and must win a confidence vote by 14 December. He is reportedly negotiating with the ultra-Orthodox UTJ party over compromises on mandatory military service.\n\nDefence Minister Israel Katz accuses Eisenkot of rushing to stop renewed US-Israeli attacks on Iran, while Eisenkot's party says he is open to a new joint offensive. Watch whether UTJ and other parties give Eisenkot a majority in the vote.",
+     "source": "Al Jazeera",
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg",
+     "credit": "Photo: AFP via Al Jazeera (file)",
+     "art": "ballot"
+    },
+    {
+     "title": "Afghanistan says it struck Pakistani sites after Pakistan hit an Afghan border site",
+     "summary": "Afghanistan's defence ministry said it carried out airstrikes late on Tuesday 8 December on Pakistani military and intelligence sites in Nushki district, Balochistan, in retaliation for a Pakistani attack the night before. The ministry claims 24 Pakistani officers were killed or wounded, a figure from preliminary reports that has not been verified. France 24 reports at least three dead in Pakistan's earlier strike, without naming a source. Experts say the Taliban have no known working air force, though they have used small drones.\n\nThe fighting escalated in October 2025, and Pakistan called it \"open war\" in February. The UN counts more than 500 civilians killed and over 1,200 wounded from 1 October 2025 to 30 September 2026. The latest round follows a mine attack on a Canadian-run mine in Balochistan that killed eight civilians, including three foreigners, per France 24. China, Qatar, Saudi Arabia and Turkey have all tried to mediate.",
+     "source": "France 24",
+     "date": "2026-12-09",
+     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+     "image": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+     "credit": "Photo: Reuters via France 24",
+     "art": "flag"
+    }
+   ]
+  },
+  {
+   "name": "Africa",
+   "items": [
+    {
+     "title": "WHO warns Ebola in Congo will worsen as fighting hits the response",
+     "summary": "The World Health Organization says Ebola in the Democratic Republic of Congo had 12,550 confirmed cases and 6,209 deaths as of 2 December, a fatality rate of 49.5 percent, across eight provinces. Ituri and North Kivu account for more than 90 percent of new cases. WHO's Catherine Smallwood said on Tuesday 8 December that fighting in the east will likely cause a surge in areas that had been brought under control. WHO chief Tedros Adhanom Ghebreyesus said armed conflict makes containment \"nearly impossible.\"\n\nThe army is fighting a group led by Thomas Lubanga, the Convention for the Popular Revolution. Fighting along the road from Bunia forced medical officials to flee and halted supplies for two weeks. In the Nizi area violence closed 18 health facilities and displaced about 80 percent of the population. On Saturday two workers for a WHO contractor carrying Ebola supplies were killed by unidentified attackers. A new vaccine is being tested.",
+     "source": "Al Jazeera",
+     "date": "2026-12-08",
+     "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18252d-1796744493.jpg",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "pulse"
+    }
+   ]
+  }
+ ],
+ "feature": {
+  "kicker": "Explain it from the start",
+  "title": "The global economy: trade, prices and who pays",
+  "steps": [
+   "How it began: After World War II, the US and its allies built a system of open trade and shared rules, with the IMF and later the World Trade Organization in 1995. Tariffs fell, supply chains spread across borders and China became the world's factory after joining the WTO in 2001.",
+   "Key turning points: The 2008 financial crisis showed how connected banks and countries are. The pandemic broke supply chains, and in 2021 and 2022 prices rose sharply, pushing central banks to raise interest rates. Since 2025 the US has raised tariffs on many partners, and other countries have answered with their own defenses.",
+   "Where it stands: Trade is being redrawn by politics. The US has proposed new tariffs of up to 20% on 14 economies, the EU is preparing a faster import-ban tool aimed at China, and the Iran war and the blockade around the Strait of Hormuz keep oil markets nervous. Argentina has entered a technical recession.",
+   "What each side wants: Washington says tariffs protect US industry from unfair competition and subsidies. Beijing calls such measures protectionism. The EU says it must defend its factories from a flood of cheap goods. Poorer countries mostly want stable prices, affordable credit and open markets for their exports.",
+   "What to watch: Whether new US tariffs take effect after hearings, how the EU and China handle trade defenses, oil prices and Hormuz, and what central banks do on interest rates. For Colombia, the main effects come through the price of oil and coal, the dollar, and the cost of imports."
+  ],
+  "url": "https://www.imf.org/en/publications/weo",
+  "source": "IMF",
+  "art": "chartUp"
+ },
+ "recap": [
+  {
+   "label": "Colombia",
+   "line": "Police stop a 420 kg car bomb; air force bombs Antioquia.",
+   "art": "shield"
+  },
+  {
+   "label": "United States",
+   "line": "Senate lets US-Saudi nuclear deal stand; Supreme Court weighs voter rules.",
+   "art": "court"
+  },
+  {
+   "label": "Latin America",
+   "line": "US boat-strike toll passes 250; rights groups call it murder.",
+   "art": "ship"
+  },
+  {
+   "label": "Europe",
+   "line": "AfD's Siegmund wins Saxony-Anhalt; EU readies China trade defense.",
+   "art": "flag"
+  },
+  {
+   "label": "Asia and the Middle East",
+   "line": "Eisenkot races for a vote; Afghanistan and Pakistan trade strikes.",
+   "art": "globe"
+  },
+  {
+   "label": "Africa",
+   "line": "WHO warns Ebola will worsen in Congo as fighting spreads.",
+   "art": "pulse"
+  }
+ ]
+}
