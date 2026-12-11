@@ -1,0 +1,186 @@
+{
+  "section": "daily",
+  "edition": "2026-12-11",
+  "brief": [
+    "Israel has a new prime minister: *Gadi Eisenkot* won a confidence vote and ended Netanyahu's term.",
+    "Putin gave *no timeline* to end the war in Ukraine and said Russia will take all of Donetsk.",
+    "The US House voted 213 to 208 to *end the Iran war*, but the measure has limited practical force.",
+    "Colombia's president backed off key *tax and subsidy* changes in his fiscal rescue law.",
+    "The WHO asks for a six-month *Ebola truce* in Congo, where the outbreak has passed 12,700 cases."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "President backs away from VAT on basic foods and the end of the diesel subsidy in his fiscal rescue law",
+          "summary": "El Tiempo counts a string of reversals by President Abelardo De La Espriella on the tax reform and fiscal adjustment law. The VAT extension to the family basket, farm inputs and internet for lower-income households was dropped. On Wednesday he also reversed the plan to dismantle the diesel subsidy (the government had projected savings of about 7 trillion pesos by 2028) and the full SOAT charge, which would have ended the 50% discount on mandatory car insurance. The text grew from 106 articles to 163 after the first debate in the economic committees and now awaits its second debate in the House.\n\nThe fiscal watchdog CARF says the package still corrects less than half of the expected gap in the government's finances for 2028 to 2030, and the adjustment is about 1.2 points of GDP smaller than in the bill first filed. The corporate rate stays at 35%, with a temporary 5-point surcharge for the largest companies. Watch the House debate and whether markets treat the thinner package as enough.",
+          "source": "El Tiempo",
+          "date": "2026-12-10",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/del-iva-a-la-canasta-familiar-y-el-diesel-al-soat-los-reversazos-del-presidente-de-la-espriella-a-la-reforma-tributaria-y-ley-de-ajuste-fiscal-3608408",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b09c84a73f.r_d.437-213-0.png",
+          "credit": "Photo: El Tiempo",
+          "art": "coin"
+        },
+        {
+          "title": "Four months after the Valle earthquake, the housing plan doubles to 4,000 new homes",
+          "summary": "Officials said on 10 December that the reconstruction target for Valle del Cauca rose from 2,000 to 4,000 new homes and to 30,000 home improvements, four months after the earthquake. Governor Dilian Francisca Toro, Housing Minister Jaime Andrés Beltrán and Fondo Milagro manager Luis Felipe Henao announced a joint plan worth 1.8 trillion pesos, with costs split among three partners. More than 4,000 families are registered, and SENA will train 1,200 people in assisted self-construction.\n\nFor families still without a home, the numbers matter less than delivery dates. Watch when the first new homes are handed over and whether the money arrives on schedule. El Tiempo's article does not give the quake's magnitude or toll.",
+          "source": "El Tiempo",
+          "date": "2026-12-10",
+          "url": "https://www.eltiempo.com/colombia/cali/cuatro-meses-del-terremoto-en-el-valle-amplian-a-4-000-las-viviendas-nuevas-y-a-30-000-los-mejoramientos-3608509",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b397b39384.r_d.532-345-0.jpeg",
+          "credit": "Photo: El Tiempo",
+          "art": "city"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "House votes 213 to 208 to end the Iran war, with four Republicans joining Democrats",
+          "summary": "The US House passed a war powers resolution on Thursday 10 December, 213 to 208, directing US forces to withdraw from hostilities against Iran unless Congress authorizes them. Republicans Warren Davidson, Brian Fitzpatrick and Nancy Mace joined Thomas Massie, who wrote the measure, and Democrats. The White House opposed it, arguing it lacks the force of law and infringes on the president's powers. Al Jazeera says it sets no deadline, has no enforcement mechanism and does not cut war funding, so its immediate effect is likely limited.\n\nThe US and Israel launched the war on 28 February. This is the fourth time the House has passed such a measure, and in June both chambers backed one but operations continued. Republicans lost both chambers in November's midterms, and Democrats take over on 3 January. Massie and Ro Khanna are also pushing to cut war funding, which would have more bite.",
+          "source": "Al Jazeera",
+          "date": "2026-12-11",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__2309009614__v1__HighRes__RepsMassieAndKhannaHoldPressConferenceOnEndi-1796957805.jpg",
+          "credit": "Photo: AFP via Al Jazeera",
+          "art": "court"
+        },
+        {
+          "title": "Nvidia's Jensen Huang promises tighter tracking of chips after a smuggling-to-China scandal",
+          "summary": "Nvidia chief Jensen Huang told a closed House Intelligence Committee hearing on 10 December that the company will keep ownership of its newest AI systems, inspect them, verify where its chips are, and require cloud customers to disclose end users and get any needed US licences. A Justice Department indictment alleges a Chinese executive tied to the firm Megaspeed conspired to divert servers with Nvidia chips to China. Megaspeed denies the executive worked for it and says it will cooperate. Huang also apologized for his personal conduct, saying \"compliance alone is not enough.\"\n\nLawmakers were not convinced: Democrat Jim Himes called it a \"massive counterintelligence failure\" and Republican Pat Fallon said Huang should not be CEO. The hearing also covered claims that a former Megaspeed executive, Alice Huang, spied for Beijing; China calls that \"unsubstantiated\" and \"nothing but smears.\" This is the chip fight behind the US-China rivalry we explained last week.",
+          "source": "France 24",
+          "date": "2026-12-11",
+          "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+          "image": "https://s.france24.com/media/display/ad00195a-f4d3-11f1-8965-f7e012e49acf/w:1280/p:16x9/6698a4b01151bed0736e8b97752caf5f8b130b65.jpg",
+          "credit": "Photo: France 24",
+          "art": "chip"
+        },
+        {
+          "title": "FBI director Kash Patel made an unannounced trip to Moscow, reports say",
+          "summary": "Axios, citing four sources, reported that FBI Director Kash Patel arrived in Moscow on Sunday and met Russian officials, and the Wall Street Journal said a US government plane was tracked in Russia. Attorney General Todd Blanche confirmed on Wednesday it was \"just coordination and work and discussions with his counterparts,\" on cybersecurity and anti-terrorism. It would be the first visit by an FBI director since Robert Mueller in 2013. Secretary of State Marco Rubio called such contacts \"not unusual\" but would not confirm the trip. The FBI and Justice Department did not announce it, and it is unclear whom Patel met.\n\nThe trip comes weeks after Trump met Putin and Xi Jinping at a summit in Shenzhen, and while US envoys are shuttling between Moscow and Kyiv on peace talks. Watch for questions from Congress about the purpose and who approved it.",
+          "source": "France 24",
+          "date": "2026-12-10",
+          "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
+          "image": "https://s.france24.com/media/display/815ac058-f478-11f1-b962-79671445f994/w:1280/p:16x9/KashPatel-m.jpg",
+          "credit": "Photo: Julia Demaree Nikhinson / AP via France 24",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "Latin America",
+      "items": [
+        {
+          "title": "Brazil sells its first 'panda bonds' in China, a small step away from the dollar",
+          "summary": "Brazil announced on 10 December that it sold 4.5 billion yuan (about 674 million dollars) of bonds in China's domestic market, with settlement set for 17 December. It is the first Latin American country to do so. The three-year tranche pays 2.6% and the five-year one just under 3%. Bank of China led the sale. Finance Minister Dario Durigan called it a \"test\" to help Brazilian companies expand in China.\n\nAnalyst Gustavo Ribeiro of The Brazilian Report calls it \"a modest financial step with real geopolitical weight\": it barely changes Brazil's debt, but it creates a yuan benchmark and signals Brasília wants more lenders without choosing between Washington and Beijing. President Lula, re-elected in October, has sought closer financial ties with China, and Brazil's gross debt is near 84% of GDP.",
+          "source": "Al Jazeera",
+          "date": "2026-12-10",
+          "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar",
+          "art": "coin"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Putin gives no end date for the Ukraine war and says Russia will take all of Donetsk",
+          "summary": "At his annual end-of-year news conference on 10 December, which lasted about four hours, Putin declined to say when the war in Ukraine will end. He said Russia will take the whole Donetsk region, asking only \"when,\" and claimed Kyiv holds about 8% of it, with spring as a target. He also invited Volodymyr Zelensky to Moscow, promising his safety, promised more forces in the Kaliningrad exclave, and said Russia \"never planned\" to attack Europe.\n\nThese are Putin's claims. He said Russian forces gained about 8,100 sq km, while the Institute for the Study of War puts proven gains at under 600. Ukraine's commander-in-chief, Mykhailo Drapatyi, rejects the idea that Russian victory is inevitable. A leak from Russia's statistics agency suggests Russian losses of 500,000 to 700,000, though official data are secret. US envoys Jared Kushner and Steve Witkoff are shuttling between Moscow and Kyiv, and Zelensky says Trump does not want Ukraine to win; Trump has not responded.",
+          "source": "France 24",
+          "date": "2026-12-10",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+          "image": "https://s.france24.com/media/display/28ef8326-f4b0-11f1-af96-79671445f994/w:1280/p:16x9/AP26344486764164.jpg",
+          "credit": "Photo: AP via France 24",
+          "art": "globe"
+        },
+        {
+          "title": "French prime minister faces no-confidence votes as he forces through the 2027 budget",
+          "summary": "French Prime Minister Sébastien Lecornu, who leads a weak minority government, was set to face two no-confidence motions on Friday 11 December from the Socialists and the hard-left France Unbowed. He used the constitution's Article 49.3, which passes a law without a vote unless lawmakers topple the government, on a social security bill on Tuesday, and the 2027 budget was expected to pass the lower house the same way. France 24 says he is likely to survive because the far-right National Rally, the largest party, is backing him, at a high price.\n\nThe budget aims to cut the deficit from 5.4% of GDP this year to 5.0% in 2027, though growth forecasts were lowered to 0.2% for 2026 and 0.5% for 2027. Debt is about 120% of output and investors are nervous. National Rally leader Marine Le Pen, the presidential frontrunner, wants more concessions and has not ruled out bringing the government down in later votes ahead of the April-May 2027 election.",
+          "source": "France 24",
+          "date": "2026-12-11",
+          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+          "image": "https://s.france24.com/media/display/9746331a-f4f6-11f1-8c0a-af8654021c81/w:1280/p:16x9/22018166c12f89c1204cc82a7112697654fcf159.jpg",
+          "credit": "Photo: France 24",
+          "art": "scale"
+        }
+      ]
+    },
+    {
+      "name": "Asia and the Middle East",
+      "items": [
+        {
+          "title": "Gadi Eisenkot wins a confidence vote and ends Netanyahu's long run as Israel's prime minister",
+          "summary": "Israel's parliament approved a new government led by Gadi Eisenkot, a former army chief and leader of the Yashar party, on Thursday 10 December. That ends the term of Benjamin Netanyahu, Israel's longest-serving prime minister. France 24 says October elections gave neither bloc a majority, and that Netanyahu pushed for a national unity government but Eisenkot refused. Netanyahu said he will lead \"a daily struggle against this bad, dangerous left-wing government to bring it down.\"\n\nNetanyahu faces a long-running corruption trial and an International Criminal Court arrest warrant over alleged Gaza war crimes, which Israel does not recognize. Reactions came quickly. Trump congratulated Eisenkot by phone and the two are expected to meet by the end of the year, Al Jazeera reports. Hamas said the new government must follow the Gaza ceasefire and let aid in. EU foreign policy chief Kaja Kallas said it \"offers a chance for change.\" Al Jazeera notes Eisenkot has repeated his opposition to a Palestinian state and leads a coalition that includes right-wing parties, so analysts expect less change on Gaza than the headlines suggest.",
+          "source": "France 24",
+          "date": "2026-12-10",
+          "url": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
+          "image": "https://s.france24.com/media/display/f44317c4-ced9-11f1-8dca-5b4a75578ebb/w:1280/p:16x9/b0a0f33718c60b34c4df95bac6e7e1c8ed2b9ac9.jpg",
+          "credit": "Photo: France 24",
+          "art": "flag",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "items": [
+        {
+          "title": "WHO asks the UN for a six-month truce in eastern Congo to fight the worst Ebola outbreak there on record",
+          "summary": "WHO chief Tedros Adhanom Ghebreyesus briefed the UN Security Council on Wednesday 9 December and urged a six-month \"humanitarian truce\" in eastern DR Congo so medical supplies can get through and health workers can be protected. He pointed to the 90-day humanitarian pause adopted during the Covid-19 pandemic as a model. The WHO reports more than 12,700 confirmed Ebola cases and more than 6,300 deaths since May, making it the country's fastest-growing outbreak on record and the second-deadliest in history.\n\nFighting between Congolese forces and the M23 militia, which is aligned with a newly formed alliance, has displaced people and hampered the response. The WHO has verified 119 attacks on health workers and facilities, and says violence in North Kivu last month displaced nearly 34,000 people. Watch whether the Security Council votes on a resolution and whether armed groups honor it.",
+          "source": "Al Jazeera",
+          "date": "2026-12-10",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+          "art": "pulse"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "Russia and Ukraine: the war in five steps",
+    "steps": [
+      "How it began: Russia took Crimea in 2014 and backed separatists in the Donbas in the east. On 24 February 2022 it launched a full-scale invasion, which Moscow called a special operation and Kyiv and most Western governments call unprovoked aggression.",
+      "Turning points: Ukraine held off the attack on Kyiv in 2022 and retook ground around Kharkiv and Kherson. Since 2023 the war has become a grinding contest of trenches, drones and long-range strikes, with Russia making slow gains.",
+      "Where it stands: Russia holds a large part of eastern and southern Ukraine. On 10 December Putin said Russia will take all of Donetsk, perhaps by spring. Ukraine's commander rejects the idea that Russia is bound to win. Estimates of losses are uncertain and disputed.",
+      "What each side wants: Moscow wants Ukrainian land, a ban on NATO membership and limits on Ukraine's army. Kyiv wants all its territory back or at least security guarantees that stop another invasion. Washington is mediating, and Zelensky says Trump does not want Ukraine to win.",
+      "What to watch: whether the shuttle talks led by Jared Kushner and Steve Witkoff produce a ceasefire, whether Putin and Zelensky ever meet, the spring fighting around Donetsk, and Europe's money for Ukraine, which EU leaders just delayed to January."
+    ],
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+    "source": "Council on Foreign Relations",
+    "art": "globe"
+  },
+  "recap": [
+    {
+      "label": "Colombia",
+      "line": "Government retreats on taxes and subsidies; quake housing plan doubles.",
+      "art": "coin"
+    },
+    {
+      "label": "United States",
+      "line": "House votes to end Iran war; Nvidia faces chip-smuggling heat.",
+      "art": "court"
+    },
+    {
+      "label": "Latin America",
+      "line": "Brazil sells its first yuan bonds in China.",
+      "art": "coin"
+    },
+    {
+      "label": "Europe",
+      "line": "Putin offers no end date; French budget heads to votes.",
+      "art": "globe"
+    },
+    {
+      "label": "Asia and the Middle East",
+      "line": "Eisenkot replaces Netanyahu as Israel's prime minister.",
+      "art": "flag"
+    },
+    {
+      "label": "Africa",
+      "line": "WHO seeks Ebola truce in Congo as cases pass 12,700.",
+      "art": "pulse"
+    }
+  ]
+}
