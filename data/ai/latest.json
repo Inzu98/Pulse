@@ -1,115 +1,91 @@
 {
   "section": "ai",
-  "edition": "2026-12-04",
+  "edition": "2026-12-11",
   "brief": [
-    "Instagram will cut the reach of *unlabeled* realistic AI images, so photoreal work needs a label.",
-    "Oxford named *slopaganda* its word of the year; brands are now showing the hands behind their work.",
-    "Automattic bought *Miles*, an AI agent that turns a brief into a WordPress theme.",
-    "A free font, *Sans AI*, scrambles text when AI bots scrape it.",
-    "Try this week: *Generative Expand* for new formats, and step-by-step Gemini edits for carousels."
+    "Google's *Nano Banana 3* can split a flat image into editable layers and recolor by hex code.",
+    "Two free *open models* turn images into layers or editable SVG; one is easy to try in a browser.",
+    "ComfyUI's *agent* now runs in the desktop app, building node workflows from a plain request.",
+    "Try this week: *layers* for rebranding a flat graphic, and *SVG* redraws for rough logo sketches."
   ],
   "groups": [
     {
       "name": "What's new",
       "items": [
         {
-          "title": "Instagram will limit the reach of realistic AI images that aren't labeled",
-          "summary": "On December 2, Instagram said realistic AI-generated content that could pass for an authentic photo must carry an AI disclosure. Unlabeled posts become ineligible for recommendations to new audiences, and profiles that repeatedly skip the label lose recommendation eligibility. Clearly stylized work, such as cartoons and digital art, and content with only minor AI edits does not need a label. Creators get a warning before publishing if the file carries industry-standard AI signals, and can request a review if they think a post was flagged by mistake. Meta also says it recently added a \"Captured with a camera\" label for media it can confirm came from a camera.\n\nFor a designer posting client work or your own, the line to watch is realism. A photoreal AI product shot or portrait in a carousel can lose reach if it goes out unlabeled; an illustration or stylized graphic should not. Check what your export tools write into file metadata, and label anything photoreal before it goes live. Treat the exact enforcement as unproven until you see it in your own analytics.",
-          "source": "TechCrunch",
-          "date": "2026-12-02",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "title": "Google launches Nano Banana 3, an image model that edits one object and splits images into layers",
+          "summary": "On December 8, Google announced Nano Banana 3, its newest image model, rolling out globally. Google says it can isolate a single object by tap, doodle or description and change it without disturbing the rest, split a flat image into background, object and text layers, set colors by hex code, restyle text by naming a font, and make transparent backgrounds. Outputs are 1K or 2K natively, with upscaling to 4K and 8K, and the API and Google Flow can export SVG with editable text. Every image carries a SynthID watermark and C2PA Content Credentials. Google gave no benchmarks or API prices, so the quality claims are Google's own.\n\nFor a designer this moves AI image tools toward how layout software works: separate pieces you can move, recolor and resize. Free users get the Gemini app (up to 4 images at once); Google AI Pro and Ultra subscribers get more, including Google Pics, Docs, Slides and Drive, and extra tools in Flow. Adobe, Comfy and Figma integrations are listed too. Test the layer split on a real client file before promising it to anyone, and keep the C2PA label in mind when posting photoreal results.",
+          "source": "Google",
+          "date": "2026-12-08",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "cover": true,
-          "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
-          "credit": "Photo: Jonathan Raa/NurPhoto / Getty Images, via TechCrunch",
-          "art": "camera"
-        },
-        {
-          "title": "Automattic buys Miles, an AI agent that turns a brief into a WordPress theme",
-          "summary": "Automattic, the company behind WordPress.com, said on December 3 that it has acquired Miles, an AI design agent built by long-time Automattic developer Andy Peatling. You can start from a text prompt, an existing website or a document, and Miles produces a design brief and direction, suggesting themes, tone, imagery and layout. You keep iterating, then export the result as a block WordPress theme you can keep editing. Peatling will keep building it. Automattic is also in the middle of a reorganization with executive departures and layoffs, according to TechCrunch.\n\nIf you hand off websites as part of a brand identity project, this is the direction tools are moving: brief in, theme out. Treat the output as a starting point for layout and tone, not a finished identity. No pricing was reported, so check before promising it to a client.",
-          "source": "TechCrunch",
-          "date": "2026-12-03",
-          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-          "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-          "credit": "Image: Bryce Durbin / TechCrunch",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+          "credit": "Image: Google",
           "art": "wand"
         },
         {
-          "title": "Google tests Pillowfort, a Gemini 4 tool for making 2D and 3D games with AI",
-          "summary": "Google announced Pillowfort on December 3, an experimental tool built on its Gemini 4 models for building, iterating on and publishing 2D and 3D games. You can start from guided questions about concept and visual style, or upload your own sketches and assets, which Google says are not used to train its models. You can pause a running game and circle, sketch or pin comments on the screen to request changes. Projects can be shared as a hosted link or exported as a ZIP. Google says the studios Ustwo and Plai have already built games with it.\n\nThe interesting part for a designer is the interface: drawing on the canvas to direct the AI, instead of typing long prompts. Expect that pattern to reach graphic tools. It is an experiment, so the details of access were not confirmed here.",
-          "source": "The Verge",
-          "date": "2026-12-03",
-          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-          "credit": "Image: Google, via The Verge",
-          "art": "controller"
-        }
-      ]
-    },
-    {
-      "name": "How people use it",
-      "items": [
-        {
-          "title": "Oxford picks 'slopaganda' as its word of the year",
-          "summary": "Oxford University Press chose \"slopaganda\" as its 2026 word of the year, ahead of \"doomerism\", \"microdrama\" and \"post-literate\". It defines it as \"low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media\". Oxford says use of the word has risen 1300% since an academic paper on generative AI and political messaging last year. Creative Bloq ties the word to the wave of cheap AI advertising brands have run this year.\n\nFor a designer this is a client conversation tool: audiences now have a name for work that looks machine-made and thoughtless. Craft, specific ideas and visible authorship are becoming selling points, and a deck that explains where AI was used and where it wasn't will help.",
-          "source": "Creative Bloq",
-          "date": "2026-12-02",
-          "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
-          "image": "https://cdn.mos.cms.futurecdn.net/JTaQUjdTmyd248qzNVnHEB-1920-80.jpg",
-          "credit": "Image: Creative Bloq",
-          "art": "newspaper"
+          "title": "Ming-Image-0.2-Design-Layer splits an illustration into editable transparent layers",
+          "summary": "On December 1, the inclusionAI team released Ming-Image-0.2-Design-Layer, a 6-billion-parameter open model under the MIT license that decomposes an image into RGBA layers. Version 0.2 adds character-rigging splits (body and clothing parts) and lets you draw boxes around the objects you want pulled out. The model page lists one tested setup, a GPU with 80 GB of memory, and no demo for this version.\n\nThis is a research-grade tool, not an app, so most freelancers will not run it locally. It is worth knowing because it shows where layered AI output is heading, the same idea Google shipped on a consumer level the same week. Watch for hosted versions and for how clean the cut-outs are on real artwork.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ming-Image-0.2-Design-Layer.png",
+          "credit": "Image: inclusionAI, via Hugging Face",
+          "art": "swatches",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"120\" cy=\"75\" r=\"11\"/><rect x=\"40\" y=\"88\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"54\" y=\"62\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"68\" y=\"36\" width=\"90\" height=\"36\" rx=\"3\"/><line x1=\"172\" y1=\"54\" x2=\"206\" y2=\"54\"/><polyline points=\"198,46 206,54 198,62\"/></svg>"
         },
         {
-          "title": "Spotify shows the hands behind Wrapped as AI-slop accusations spread",
-          "summary": "On December 2, Spotify posted a behind-the-scenes look at its 2026 Wrapped teaser, showing in-person photography and hand-cut melons in a \"how it started, how it's going\" format. Creative Bloq reads it as brands feeling the need to prove no AI was involved, and points to Laika's film Wildwood, marketed with \"from the hands that made Coraline\". That is the outlet's interpretation, not a statement from Spotify. The context: fans disliked Spotify's AI podcast version of Wrapped in 2024, and AI features and fake AI artists have cost the platform some trust.\n\nHandmade process is turning into a marketing asset. Photograph or screen-record your own process on a client project, such as sketches, type tests and print proofs, and use it in case studies and social posts.",
-          "source": "Creative Bloq",
-          "date": "2026-12-02",
-          "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
-          "image": "https://cdn.mos.cms.futurecdn.net/QBJJgxayiGjMzPtSWSEvNB-1920-80.jpg",
-          "credit": "Image: Spotify, via Creative Bloq",
-          "art": "camera"
-        },
-        {
-          "title": "A free font called Sans AI scrambles text for AI scrapers",
-          "summary": "Sans AI, reported on December 3, looks like Courier but turns into nonsense when the text is copied or scraped. It was developed with the Australian Writers' Guild and the agency TBWA\\Australia, with the letterforms designed by Eino Korkala and Daniel Coull of Public Letters in Helsinki. Each character is swapped for a random hidden code that only a document's unique copy of the font can turn back into the right shape. The 395-character font keeps Courier spacing, so screenplay line lengths and page counts stay intact. For PDFs there is a converter that returns a protected file. Creative Bloq calls it free; the makers say it cannot fully stop scraping, only make it harder.\n\nIt is a useful example of designers answering AI training with typography. Be careful before using it for anything that must stay accessible: scrambled text underneath may also trouble screen readers and search.",
-          "source": "Creative Bloq",
-          "date": "2026-12-03",
-          "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
-          "image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
-          "credit": "Image: Creative Bloq",
+          "title": "Baidu's Unlimited-SVG redraws images as editable SVG code",
+          "summary": "Baidu released Unlimited-SVG on December 1, an MIT-licensed model that converts an image into structured SVG. It is small for what it does (about 3 billion parameters in total, around 0.5 billion active at a time), accepts images up to 2048 by 2048 pixels, and has public demo pages on Hugging Face. Its page suggests low sampling temperature for diagrams and higher for photos. Baidu's claims of fine detail and very long outputs come with no benchmarks.\n\nVectorizing a rough raster has long been a chore for logo and icon work, and an AI that writes clean shapes could save tracing time. Treat the output as a first draft: open it in Illustrator, Figma or Inkscape, check the paths, and expect it to struggle with complex artwork.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+          "credit": "Image: Baidu, via Hugging Face",
           "art": "bezier"
+        },
+        {
+          "title": "ComfyUI's agent now runs inside the desktop app",
+          "summary": "On December 4, Comfy announced that Comfy Agent, previously a Comfy Cloud feature, is available in local ComfyUI Desktop. You describe what you want and it builds the node workflow on your canvas, runs it, can write and install custom nodes, checks your GPU and models to suggest workflows that fit, and shows a credit estimate before runs in Ask mode.\n\nRunning workflows locally is free, but chatting with the agent uses Comfy Credits, since its language model runs online; Comfy says local model support is coming. For designers who found node graphs intimidating, this lowers the entry point to image pipelines such as batch style-consistent assets. Watch what the credits cost in practice before building a client workflow on it.",
+          "source": "Comfy Blog",
+          "date": "2026-12-04",
+          "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+          "image": "https://substackcdn.com/image/fetch/$s_!YNmN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+          "credit": "Image: Comfy",
+          "art": "robot"
         }
       ]
     },
     {
       "name": "Use it in your work",
+      "intro": "Three things to try this week with tools available today.",
       "items": [
         {
-          "title": "Resize a finished design with Generative Expand in Photoshop",
-          "summary": "Take a finished social post or carousel slide and extend its canvas for a new format, such as turning a square into a story or a banner. In Photoshop, use the Crop tool to drag the canvas wider or taller, choose Generative Expand in the Contextual Task Bar and generate. Adobe's guide says to leave the prompt blank so Photoshop extends the image from what's there, and that each generation uses one generative credit. It is a paid tool with a monthly credit allowance; check your plan's number.\n\nThis works for photo and texture backgrounds, not for type or logos, so extend the background layer only and keep text live. Pick one of the variations and check edges for seams before delivering.",
-          "source": "Adobe Help Center",
-          "date": "2026-12-04",
-          "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/explore-beyond-the-canvas-with-generative-expand.html",
-          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"196\" cy=\"40\"/><rect x=\"70\" y=\"50\" width=\"60\" height=\"60\"/><rect x=\"40\" y=\"30\" width=\"160\" height=\"100\" stroke-dasharray=\"4 4\"/><line x1=\"130\" y1=\"80\" x2=\"170\" y2=\"80\"/><polyline points=\"162,72 170,80 162,88\"/></svg>",
-          "art": "wand"
+          "title": "Split a flat graphic into layers, then recolor it to a client palette",
+          "summary": "Take a flattened social graphic or an old export with no source file, open it in the Gemini app with Nano Banana 3, and ask it to split the image into layers (background, objects, text). Then ask for specific changes: recolor one object with a hex code from the brand palette, or restyle the headline by naming a font. Google says edits leave the rest of the scene untouched. It is free in the Gemini app within limits; layer tools in Google Flow and Pics need a paid Google AI plan, and API use is paid.\n\nThis is useful for refreshing old assets when the original file is lost. Check the text carefully for small errors, and rebuild final type in your layout software for anything client-facing.",
+          "source": "Google",
+          "date": "2026-12-08",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "art": "swatches",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"120\" cy=\"75\" r=\"11\"/><rect x=\"40\" y=\"88\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"54\" y=\"62\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"68\" y=\"36\" width=\"90\" height=\"36\" rx=\"3\"/><line x1=\"172\" y1=\"54\" x2=\"206\" y2=\"54\"/><polyline points=\"198,46 206,54 198,62\"/></svg>"
         },
         {
-          "title": "Keep a consistent look across carousel slides with Gemini's conversational edits",
-          "summary": "Google's own prompting guide for the Gemini app recommends building an image step by step in one conversation: generate a base image, then ask for single changes, such as a different color or an added object, with direct and specific requests. Google says the model is designed to keep a character's or object's look consistent across edits. The Gemini app has a free tier; higher limits need a paid plan.\n\nTry it for a carousel: generate slide one, then ask for the same scene with a new element for each following slide. Google's own model page warns the model can still struggle with small faces, accurate spelling and fine details, so add all real text and logos in your layout app.",
-          "source": "Google Blog",
-          "date": "2026-12-04",
-          "url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gempix_prompt_ss.width-1300.png",
-          "credit": "Image: Google",
-          "art": "chat"
+          "title": "Turn a rough logo sketch into a vector starting point",
+          "summary": "Photograph or scan a hand-drawn logo or icon, then upload it to the Unlimited-SVG demo Space linked from its Hugging Face page. For simple shapes use a low sampling temperature (0 to 0.3), as the model page advises. Download the SVG and open it in Illustrator, Figma or Inkscape to clean up paths and points. The model and demos are free and MIT-licensed, though demos can be slow or busy.\n\nExpect a rough trace, not a finished mark. It can save time on the first pass for sketches and icons; check curve quality, stray points and anything unexpectedly filled before it goes into a brand system.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "art": "bezier",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"64\" cy=\"75\" r=\"11\"/><rect x=\"28\" y=\"42\" width=\"72\" height=\"66\" rx=\"3\"/><polyline points=\"40,96 56,68 70,84 86,56\"/><line x1=\"112\" y1=\"75\" x2=\"138\" y2=\"75\"/><polyline points=\"130,67 138,75 130,83\"/><path d=\"M150 100 C160 40 190 40 200 100\"/><circle cx=\"150\" cy=\"100\" r=\"4\"/><circle cx=\"200\" cy=\"100\" r=\"4\"/></svg>"
         },
         {
-          "title": "Add an AI-label check to your posting routine before Instagram does it for you",
-          "summary": "With Instagram limiting the reach of unlabeled realistic AI images, add a short step before each post. List which assets are photoreal and AI-made or AI-edited, label those at upload, and leave stylized illustration alone. Meta's help page explains how AI content is identified and labelled across its products. It costs nothing, and it takes a minute.\n\nFor client accounts, put the rule in your handoff notes so whoever posts knows to apply it. Keep the original file with its metadata for any review request.",
-          "source": "Meta Help Center",
-          "date": "2026-12-04",
-          "url": "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/",
-          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" r=\"11\" cx=\"170\" cy=\"46\"/><rect x=\"82\" y=\"20\" width=\"76\" height=\"110\" rx=\"10\"/><rect x=\"92\" y=\"34\" width=\"56\" height=\"56\"/><line x1=\"92\" y1=\"104\" x2=\"148\" y2=\"104\"/><line x1=\"92\" y1=\"114\" x2=\"130\" y2=\"114\"/></svg>",
-          "art": "shield"
+          "title": "Resize one carousel slide for every format and keep the brand look",
+          "summary": "In the Gemini app with Nano Banana 3, upload a finished slide plus two or three reference images from the client's brand, and ask for the same design in 1:1, 4:3, 3:4, 9:16 and 16:9. 9to5Google reports the editor offers these aspect ratios, and Google says the model handles brand and style control from multiple references. Free users can generate up to 4 images at once; paid Google AI Pro and Ultra raise that to 10.\n\nUse it for quick format drafts, such as a feed post turned into a story, then compare them with the original, since AI can shift spacing and text. Label photoreal results where platforms require it.",
+          "source": "9to5Google",
+          "date": "2026-12-08",
+          "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&strip=all&resize=1200,628",
+          "credit": "Image: 9to5Google",
+          "art": "frame"
         }
       ]
     }

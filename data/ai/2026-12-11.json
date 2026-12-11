@@ -1,0 +1,93 @@
+{
+  "section": "ai",
+  "edition": "2026-12-11",
+  "brief": [
+    "Google's *Nano Banana 3* can split a flat image into editable layers and recolor by hex code.",
+    "Two free *open models* turn images into layers or editable SVG; one is easy to try in a browser.",
+    "ComfyUI's *agent* now runs in the desktop app, building node workflows from a plain request.",
+    "Try this week: *layers* for rebranding a flat graphic, and *SVG* redraws for rough logo sketches."
+  ],
+  "groups": [
+    {
+      "name": "What's new",
+      "items": [
+        {
+          "title": "Google launches Nano Banana 3, an image model that edits one object and splits images into layers",
+          "summary": "On December 8, Google announced Nano Banana 3, its newest image model, rolling out globally. Google says it can isolate a single object by tap, doodle or description and change it without disturbing the rest, split a flat image into background, object and text layers, set colors by hex code, restyle text by naming a font, and make transparent backgrounds. Outputs are 1K or 2K natively, with upscaling to 4K and 8K, and the API and Google Flow can export SVG with editable text. Every image carries a SynthID watermark and C2PA Content Credentials. Google gave no benchmarks or API prices, so the quality claims are Google's own.\n\nFor a designer this moves AI image tools toward how layout software works: separate pieces you can move, recolor and resize. Free users get the Gemini app (up to 4 images at once); Google AI Pro and Ultra subscribers get more, including Google Pics, Docs, Slides and Drive, and extra tools in Flow. Adobe, Comfy and Figma integrations are listed too. Test the layer split on a real client file before promising it to anyone, and keep the C2PA label in mind when posting photoreal results.",
+          "source": "Google",
+          "date": "2026-12-08",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "cover": true,
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+          "credit": "Image: Google",
+          "art": "wand"
+        },
+        {
+          "title": "Ming-Image-0.2-Design-Layer splits an illustration into editable transparent layers",
+          "summary": "On December 1, the inclusionAI team released Ming-Image-0.2-Design-Layer, a 6-billion-parameter open model under the MIT license that decomposes an image into RGBA layers. Version 0.2 adds character-rigging splits (body and clothing parts) and lets you draw boxes around the objects you want pulled out. The model page lists one tested setup, a GPU with 80 GB of memory, and no demo for this version.\n\nThis is a research-grade tool, not an app, so most freelancers will not run it locally. It is worth knowing because it shows where layered AI output is heading, the same idea Google shipped on a consumer level the same week. Watch for hosted versions and for how clean the cut-outs are on real artwork.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ming-Image-0.2-Design-Layer.png",
+          "credit": "Image: inclusionAI, via Hugging Face",
+          "art": "swatches",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"120\" cy=\"75\" r=\"11\"/><rect x=\"40\" y=\"88\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"54\" y=\"62\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"68\" y=\"36\" width=\"90\" height=\"36\" rx=\"3\"/><line x1=\"172\" y1=\"54\" x2=\"206\" y2=\"54\"/><polyline points=\"198,46 206,54 198,62\"/></svg>"
+        },
+        {
+          "title": "Baidu's Unlimited-SVG redraws images as editable SVG code",
+          "summary": "Baidu released Unlimited-SVG on December 1, an MIT-licensed model that converts an image into structured SVG. It is small for what it does (about 3 billion parameters in total, around 0.5 billion active at a time), accepts images up to 2048 by 2048 pixels, and has public demo pages on Hugging Face. Its page suggests low sampling temperature for diagrams and higher for photos. Baidu's claims of fine detail and very long outputs come with no benchmarks.\n\nVectorizing a rough raster has long been a chore for logo and icon work, and an AI that writes clean shapes could save tracing time. Treat the output as a first draft: open it in Illustrator, Figma or Inkscape, check the paths, and expect it to struggle with complex artwork.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+          "credit": "Image: Baidu, via Hugging Face",
+          "art": "bezier"
+        },
+        {
+          "title": "ComfyUI's agent now runs inside the desktop app",
+          "summary": "On December 4, Comfy announced that Comfy Agent, previously a Comfy Cloud feature, is available in local ComfyUI Desktop. You describe what you want and it builds the node workflow on your canvas, runs it, can write and install custom nodes, checks your GPU and models to suggest workflows that fit, and shows a credit estimate before runs in Ask mode.\n\nRunning workflows locally is free, but chatting with the agent uses Comfy Credits, since its language model runs online; Comfy says local model support is coming. For designers who found node graphs intimidating, this lowers the entry point to image pipelines such as batch style-consistent assets. Watch what the credits cost in practice before building a client workflow on it.",
+          "source": "Comfy Blog",
+          "date": "2026-12-04",
+          "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+          "image": "https://substackcdn.com/image/fetch/$s_!YNmN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+          "credit": "Image: Comfy",
+          "art": "robot"
+        }
+      ]
+    },
+    {
+      "name": "Use it in your work",
+      "intro": "Three things to try this week with tools available today.",
+      "items": [
+        {
+          "title": "Split a flat graphic into layers, then recolor it to a client palette",
+          "summary": "Take a flattened social graphic or an old export with no source file, open it in the Gemini app with Nano Banana 3, and ask it to split the image into layers (background, objects, text). Then ask for specific changes: recolor one object with a hex code from the brand palette, or restyle the headline by naming a font. Google says edits leave the rest of the scene untouched. It is free in the Gemini app within limits; layer tools in Google Flow and Pics need a paid Google AI plan, and API use is paid.\n\nThis is useful for refreshing old assets when the original file is lost. Check the text carefully for small errors, and rebuild final type in your layout software for anything client-facing.",
+          "source": "Google",
+          "date": "2026-12-08",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "art": "swatches",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"120\" cy=\"75\" r=\"11\"/><rect x=\"40\" y=\"88\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"54\" y=\"62\" width=\"90\" height=\"36\" rx=\"3\"/><rect x=\"68\" y=\"36\" width=\"90\" height=\"36\" rx=\"3\"/><line x1=\"172\" y1=\"54\" x2=\"206\" y2=\"54\"/><polyline points=\"198,46 206,54 198,62\"/></svg>"
+        },
+        {
+          "title": "Turn a rough logo sketch into a vector starting point",
+          "summary": "Photograph or scan a hand-drawn logo or icon, then upload it to the Unlimited-SVG demo Space linked from its Hugging Face page. For simple shapes use a low sampling temperature (0 to 0.3), as the model page advises. Download the SVG and open it in Illustrator, Figma or Inkscape to clean up paths and points. The model and demos are free and MIT-licensed, though demos can be slow or busy.\n\nExpect a rough trace, not a finished mark. It can save time on the first pass for sketches and icons; check curve quality, stray points and anything unexpectedly filled before it goes into a brand system.",
+          "source": "Hugging Face",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "art": "bezier",
+          "illustration": "<svg viewBox=\"0 0 240 150\"><circle class=\"f\" cx=\"64\" cy=\"75\" r=\"11\"/><rect x=\"28\" y=\"42\" width=\"72\" height=\"66\" rx=\"3\"/><polyline points=\"40,96 56,68 70,84 86,56\"/><line x1=\"112\" y1=\"75\" x2=\"138\" y2=\"75\"/><polyline points=\"130,67 138,75 130,83\"/><path d=\"M150 100 C160 40 190 40 200 100\"/><circle cx=\"150\" cy=\"100\" r=\"4\"/><circle cx=\"200\" cy=\"100\" r=\"4\"/></svg>"
+        },
+        {
+          "title": "Resize one carousel slide for every format and keep the brand look",
+          "summary": "In the Gemini app with Nano Banana 3, upload a finished slide plus two or three reference images from the client's brand, and ask for the same design in 1:1, 4:3, 3:4, 9:16 and 16:9. 9to5Google reports the editor offers these aspect ratios, and Google says the model handles brand and style control from multiple references. Free users can generate up to 4 images at once; paid Google AI Pro and Ultra raise that to 10.\n\nUse it for quick format drafts, such as a feed post turned into a story, then compare them with the original, since AI can shift spacing and text. Label photoreal results where platforms require it.",
+          "source": "9to5Google",
+          "date": "2026-12-08",
+          "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&strip=all&resize=1200,628",
+          "credit": "Image: 9to5Google",
+          "art": "frame"
+        }
+      ]
+    }
+  ]
+}
