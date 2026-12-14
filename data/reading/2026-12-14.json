@@ -1,0 +1,81 @@
+{
+  "section": "reading",
+  "edition": "2026-12-14",
+  "brief": [
+    "Richard Hollis maps a century of *graphic design* in 240 pages.",
+    "Ellen Lupton shows why *storytelling* sits under every logo, layout and post.",
+    "Nielsen Norman Group offers a calm way to start using *AI* in your work.",
+    "This week's world topic is *media literacy*: the SIFT method checks a claim in a minute.",
+    "Pentiment's director on why a good *limit* makes player choices matter."
+  ],
+  "groups": [
+    {
+      "name": "Books",
+      "items": [
+        {
+          "title": "Graphic Design in the Twentieth Century, by Richard Hollis",
+          "summary": "A compact history of how graphic design grew from the poster into a force in print, advertising, corporate identity and television, ending with digital media. The third edition (previously titled Graphic Design: A Concise History) keeps the original layout and has over 800 illustrations. About 240 pages, in English.\n\nIt is the quickest way to see where today's branding and editorial habits came from, and it gives you a stock of references to cite when you explain a choice to a client. Read a chapter at a time and keep notes on the designers you want to look up.",
+          "source": "Thames & Hudson",
+          "date": "2021-10-07",
+          "url": "https://www.thamesandhudson.com/products/graphic-design-in-the-twentieth-century-world-of-art",
+          "image": "https://www.thamesandhudson.com/cdn/shop/products/9780500204511_graphic-design-in-the-twentieth-century-woa.jpg?v=1696402850",
+          "credit": "Cover: Thames & Hudson",
+          "art": "magazine",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F7F7F7'/><rect x='760' y='0' width='840' height='1000' fill='#7FB0E0'/><polygon points='760,1000 1600,300 1600,1000' fill='#111111'/><polygon points='1000,0 1600,0 1600,380 1250,600' fill='#EDEDED' opacity='0.9'/><circle cx='1400' cy='260' r='150' fill='#111111'/><text x='80' y='220' font-family='General Sans' font-size='46' font-weight='700' fill='#D23A2B' letter-spacing='4'>WORLD OF ART</text><text x='80' y='440' font-family='Gambetta' font-size='140' font-weight='700' fill='#111111'>Graphic</text><text x='80' y='580' font-family='Gambetta' font-size='140' font-weight='700' fill='#111111'>Design in</text><text x='80' y='720' font-family='Gambetta' font-size='100' font-weight='700' fill='#111111'>the Twentieth</text><text x='80' y='830' font-family='Gambetta' font-size='100' font-weight='700' fill='#111111'>Century</text><text x='80' y='940' font-family='Gambetta' font-size='56' font-style='italic' fill='#111111'>Richard Hollis</text></svg>",
+          "cover": true
+        },
+        {
+          "title": "Design Is Storytelling, by Ellen Lupton",
+          "summary": "A guide from the Cooper Hewitt design museum to how stories shape design: the hero's journey, narrative arcs, the gaze, and the small cues that make an object or a page feel like it has a plot. About 160 pages with around 250 color images, in English.\n\nStorytelling is what ties logos, social content and editorial layouts together. This short book gives you a clear vocabulary for it, plus quick exercises, so you can pitch a concept as a story and not only as a look.",
+          "source": "Cooper Hewitt, Smithsonian Design Museum",
+          "date": "2017-01-01",
+          "url": "https://www.artbook.com/9781942303190.html",
+          "art": "openbook",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#0A0A0A'/><rect x='40' y='40' width='1520' height='920' fill='none' stroke='#B2B2B4' stroke-width='6'/><rect x='120' y='140' width='560' height='110' rx='20' fill='#B2B2B4'/><text x='160' y='220' font-family='Big Shoulders Display' font-size='84' font-weight='900' fill='#0A0A0A'>DESIGN IS</text><rect x='120' y='290' width='1360' height='250' rx='40' fill='#F4F4F5'/><text x='800' y='480' font-family='Big Shoulders Display' font-size='220' font-weight='900' fill='#0A0A0A' text-anchor='middle' letter-spacing='6'>STORYTELLING</text><rect x='120' y='650' width='420' height='100' rx='16' fill='#F4F4F5'/><text x='330' y='722' font-family='General Sans' font-size='56' font-weight='700' fill='#0A0A0A' text-anchor='middle'>ELLEN LUPTON</text><circle cx='760' cy='700' r='60' fill='none' stroke='#F4F4F5' stroke-width='8'/><polygon points='1000,640 1100,640 1050,760' fill='none' stroke='#F4F4F5' stroke-width='8'/><rect x='1200' y='640' width='120' height='120' fill='none' stroke='#F4F4F5' stroke-width='8'/><circle cx='1440' cy='700' r='60' fill='none' stroke='#F4F4F5' stroke-width='8'/><text x='120' y='880' font-family='General Sans' font-size='40' font-weight='500' fill='#B2B2B4' letter-spacing='3'>HERO'S JOURNEY   THE GAZE   NARRATIVE ARC</text></svg>"
+        }
+      ]
+    },
+    {
+      "name": "Free reads",
+      "items": [
+        {
+          "title": "AI for UX: Getting Started, by Kate Moran and Jakob Nielsen",
+          "summary": "A short Nielsen Norman Group article on using generative AI to strengthen design skills instead of replacing them. Its advice is to start with small tasks, check the output, and watch for made-up facts and weak advice. A quick read of a few minutes, in English.\n\nIt is a calm, practical starting point if AI tools make you either anxious or over-excited. You will leave with a safe way to test them on your own work and a habit of checking what they tell you.",
+          "source": "Nielsen Norman Group",
+          "date": "2023-11-03",
+          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+          "image": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
+          "credit": "Image: Nielsen Norman Group",
+          "art": "wand"
+        },
+        {
+          "title": "SIFT (The Four Moves), by Mike Caulfield",
+          "summary": "A simple method for judging anything you see online in under a minute: Stop, Investigate the source, Find better coverage, and Trace claims, quotes and media back to the original context. About 5 minutes, in English.\n\nThis week's world topic is media literacy. Designers handle images and claims all day, and SIFT is a habit that protects you from sharing or building on something false. It also makes you a sharper judge of the sources you cite to clients.",
+          "source": "Hapgood",
+          "date": "2019-06-19",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "image": "https://hapgood.us/wp-content/uploads/2021/02/sift-infographic.png",
+          "credit": "Image: Mike Caulfield / Hapgood",
+          "art": "eye"
+        },
+        {
+          "title": "Pentiment director emphasizes the importance of RPG players not controlling everything, by Diego Arguello",
+          "summary": "A Game Developer piece on Josh Sawyer's view that role-playing games work best when players choose freely but cannot control everything. In Pentiment, you must accuse someone even though the truth can't be known for sure. About 550 words, in English.\n\nIt is a short lesson in constraint as a design tool, which applies as much to a brand system or a content series as to a game. A good limit makes the choices left to the user feel meaningful.",
+          "source": "Game Developer",
+          "date": "2026-07-21",
+          "url": "https://www.gamedeveloper.com/design/pentiment-director-emphasizes-the-importance-of-rpg-players-not-controlling-everything",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta9d21c971ed109a0/6a5f8affdf9ef6216a11001d/deadfire.jpg?disable=upscale&width=1200&height=630&fit=crop",
+          "credit": "Image: Obsidian Entertainment via Game Developer",
+          "art": "sword"
+        },
+        {
+          "title": "Voice and Tone, from the Mailchimp Content Style Guide",
+          "summary": "The Mailchimp guide's section on the difference between voice and tone: a brand has one voice all the time, but its tone shifts with the moment and the reader's mood. A short web page, in English.\n\nIt is one of the clearest free explanations of brand voice, and a good model for the voice sections of your own brand guidelines. Use it to write captions and copy that sound like the same brand on a happy day and a bad one.",
+          "source": "Mailchimp",
+          "url": "https://styleguide.mailchimp.com/voice-and-tone/",
+          "art": "chat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,96 +1,79 @@
 {
   "section": "reading",
-  "edition": "2026-12-07",
+  "edition": "2026-12-14",
   "brief": [
-    "Adobe's new research shows how *AI* is shifting creative work, and what clients now expect.",
-    "Michael Bierut on why the *tagline* is crowding out the logo, a sharp read for any branding job.",
-    "Derek Yu's *Spelunky* book explains how a game stays fresh through randomness.",
-    "This week's topic: *energy*, with Our World in Data's clear guide to how the world uses power.",
-    "Ellen Lupton's *Pensar con tipos* is the Spanish-language classic on typography."
+    "Richard Hollis maps a century of *graphic design* in 240 pages.",
+    "Ellen Lupton shows why *storytelling* sits under every logo, layout and post.",
+    "Nielsen Norman Group offers a calm way to start using *AI* in your work.",
+    "This week's world topic is *media literacy*: the SIFT method checks a claim in a minute.",
+    "Pentiment's director on why a good *limit* makes player choices matter."
   ],
   "groups": [
     {
       "name": "Books",
-      "intro": "Short to medium, well regarded and on sale now.",
       "items": [
         {
-          "title": "Pensar con tipos, by Ellen Lupton",
-          "summary": "The Spanish edition of Thinking with Type, a clear guide to using letters well: the history of type, how letters, text and grids work, and how to set type for print and screen. This second Spanish edition is revised and expanded, with new fonts, examples, exercises and tips. About 255 pages, in Spanish.\n\nIt is a practical reference you can open at any point in a branding or editorial project, and it is written for people who work with type every day. Having it in Spanish also gives you the vocabulary to explain typographic choices to local clients.",
-          "source": "Editorial Gustavo Gili",
-          "date": "2024-06-01",
-          "url": "https://www.marcialpons.es/libros/pensar-con-tipos/9788425235412/",
-          "image": "https://www.marcialpons.es/media/img/portadas/2024/6/6/9788425235412.jpg",
-          "credit": "Cover: Editorial Gustavo Gili",
-          "art": "grid",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#E0EDFD'/><rect x='0' y='0' width='1600' height='70' fill='#F0EDE2'/><rect x='0' y='930' width='1600' height='70' fill='#B19D93'/><text x='120' y='230' font-family='General Sans' font-size='48' font-weight='700' fill='#D8202A' letter-spacing='4'>ELLEN LUPTON</text><text x='120' y='430' font-family='Gambetta' font-size='150' font-weight='500' fill='#111111' >pensar con</text><text x='120' y='720' font-family='Gambetta' font-size='330' font-weight='500' fill='#111111' letter-spacing='-8'>tipos</text><text x='900' y='320' font-family='General Sans' font-size='40' font-weight='700' fill='#D8202A' letter-spacing='2'>2a EDICION REVISADA Y AMPLIADA</text><text x='900' y='400' font-family='General Sans' font-size='44' font-weight='400' fill='#111111' >Una guia clave para estudiantes,</text><text x='900' y='460' font-family='General Sans' font-size='44' font-weight='400' fill='#111111' >disenadores, editores y escritores</text><rect x='1400' y='780' width='120' height='80' fill='#D8202A'/><text x='1420' y='835' font-family='General Sans' font-size='52' font-weight='700' fill='#FFFFFF' >GG</text></svg>"
+          "title": "Graphic Design in the Twentieth Century, by Richard Hollis",
+          "summary": "A compact history of how graphic design grew from the poster into a force in print, advertising, corporate identity and television, ending with digital media. The third edition (previously titled Graphic Design: A Concise History) keeps the original layout and has over 800 illustrations. About 240 pages, in English.\n\nIt is the quickest way to see where today's branding and editorial habits came from, and it gives you a stock of references to cite when you explain a choice to a client. Read a chapter at a time and keep notes on the designers you want to look up.",
+          "source": "Thames & Hudson",
+          "date": "2021-10-07",
+          "url": "https://www.thamesandhudson.com/products/graphic-design-in-the-twentieth-century-world-of-art",
+          "image": "https://www.thamesandhudson.com/cdn/shop/products/9780500204511_graphic-design-in-the-twentieth-century-woa.jpg?v=1696402850",
+          "credit": "Cover: Thames & Hudson",
+          "art": "magazine",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F7F7F7'/><rect x='760' y='0' width='840' height='1000' fill='#7FB0E0'/><polygon points='760,1000 1600,300 1600,1000' fill='#111111'/><polygon points='1000,0 1600,0 1600,380 1250,600' fill='#EDEDED' opacity='0.9'/><circle cx='1400' cy='260' r='150' fill='#111111'/><text x='80' y='220' font-family='General Sans' font-size='46' font-weight='700' fill='#D23A2B' letter-spacing='4'>WORLD OF ART</text><text x='80' y='440' font-family='Gambetta' font-size='140' font-weight='700' fill='#111111'>Graphic</text><text x='80' y='580' font-family='Gambetta' font-size='140' font-weight='700' fill='#111111'>Design in</text><text x='80' y='720' font-family='Gambetta' font-size='100' font-weight='700' fill='#111111'>the Twentieth</text><text x='80' y='830' font-family='Gambetta' font-size='100' font-weight='700' fill='#111111'>Century</text><text x='80' y='940' font-family='Gambetta' font-size='56' font-style='italic' fill='#111111'>Richard Hollis</text></svg>",
+          "cover": true
         },
         {
-          "title": "Purple Cow, by Seth Godin",
-          "summary": "A short book with one idea: in a crowded market, being safe is the risky choice, and only something remarkable gets noticed and talked about. Godin uses many small business cases to show how to build a product, a service or a brand worth mentioning. About 210 pages, in English.\n\nFor a designer who shapes brands and social content, it is a good prompt to ask a client what would make their work worth sharing before you start designing. Read it for the questions it raises, not for formulas.",
-          "source": "Portfolio / Penguin Random House",
-          "date": "2009-11-12",
-          "url": "https://www.penguinrandomhouse.com/books/292254/purple-cow-new-edition-by-seth-godin/9781101184554",
-          "image": "https://images2.penguinrandomhouse.com/smedia/9781591843177",
-          "credit": "Cover: Portfolio / Penguin Random House",
-          "art": "megaphone",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#732B8F'/><ellipse cx='120' cy='140' rx='200' ry='130' fill='#FFFFFF'/><ellipse cx='1500' cy='880' rx='240' ry='150' fill='#FFFFFF'/><ellipse cx='1450' cy='90' rx='130' ry='90' fill='#FFFFFF'/><ellipse cx='180' cy='930' rx='170' ry='110' fill='#FFFFFF'/><rect x='260' y='120' width='1080' height='760' fill='#732B8F' stroke='#FFFFFF' stroke-width='14'/><rect x='290' y='150' width='1020' height='700' fill='none' stroke='#FFFFFF' stroke-width='4'/><ellipse cx='800' cy='200' rx='170' ry='55' fill='#9A78AA'/><ellipse cx='800' cy='200' rx='120' ry='30' fill='#5B8F3A'/><text x='380' y='400' font-family='General Sans' font-size='150' font-weight='700' fill='#FFFFFF' >Purple</text><text x='380' y='640' font-family='Big Shoulders Display' font-size='300' font-weight='900' fill='#FFFFFF' letter-spacing='10'>COW</text><text x='900' y='520' font-family='General Sans' font-size='50' font-weight='500' fill='#FFFFFF' >Transform Your Business</text><text x='900' y='585' font-family='General Sans' font-size='50' font-weight='500' fill='#FFFFFF' >by Being Remarkable</text><text x='900' y='740' font-family='General Sans' font-size='70' font-weight='600' fill='#FFFFFF' >Seth Godin</text></svg>"
-        },
-        {
-          "title": "Spelunky, by Derek Yu",
-          "summary": "Part of the Boss Fight Books series, this is the creator of Spelunky explaining how the game was made: randomized levels, challenge, an indifferent game world, player feedback, team dynamics and what it takes to finish a game. About 224 pages, in English.\n\nIt is a rare designer's-eye view of a game by someone who is also an artist. You will take away ideas about constraints, systems and iteration that apply well beyond games.",
-          "source": "Boss Fight Books",
-          "date": "2016-03-29",
-          "url": "https://www.bossfightbooks.com/products/spelunky-by-derek-yu",
-          "art": "pixel",
-          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFEF9'/><path d='M560 470 C560 330 760 250 900 290 C1010 320 1060 420 1040 520 C1000 640 840 700 720 680 C610 660 560 580 560 470 Z' fill='#3A1B3F'/><path d='M860 300 C900 250 960 230 1010 250 C990 290 940 330 880 330 Z' fill='#5B8F3A'/><rect x='1000' y='215' width='24' height='60' fill='#4C7A2E'/><rect x='0' y='830' width='1600' height='6' fill='#111111'/><rect x='190' y='830' width='6' height='170' fill='#111111'/><rect x='60' y='875' width='90' height='70' fill='#746F6F'/><rect x='75' y='890' width='60' height='40' fill='#FFFEF9'/><text x='250' y='910' font-family='General Sans' font-size='64' font-weight='700' fill='#111111' >Spelunky</text><text x='250' y='970' font-family='General Sans' font-size='48' font-weight='400' fill='#111111' >by Derek Yu</text></svg>"
+          "title": "Design Is Storytelling, by Ellen Lupton",
+          "summary": "A guide from the Cooper Hewitt design museum to how stories shape design: the hero's journey, narrative arcs, the gaze, and the small cues that make an object or a page feel like it has a plot. About 160 pages with around 250 color images, in English.\n\nStorytelling is what ties logos, social content and editorial layouts together. This short book gives you a clear vocabulary for it, plus quick exercises, so you can pitch a concept as a story and not only as a look.",
+          "source": "Cooper Hewitt, Smithsonian Design Museum",
+          "date": "2017-01-01",
+          "url": "https://www.artbook.com/9781942303190.html",
+          "art": "openbook",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#0A0A0A'/><rect x='40' y='40' width='1520' height='920' fill='none' stroke='#B2B2B4' stroke-width='6'/><rect x='120' y='140' width='560' height='110' rx='20' fill='#B2B2B4'/><text x='160' y='220' font-family='Big Shoulders Display' font-size='84' font-weight='900' fill='#0A0A0A'>DESIGN IS</text><rect x='120' y='290' width='1360' height='250' rx='40' fill='#F4F4F5'/><text x='800' y='480' font-family='Big Shoulders Display' font-size='220' font-weight='900' fill='#0A0A0A' text-anchor='middle' letter-spacing='6'>STORYTELLING</text><rect x='120' y='650' width='420' height='100' rx='16' fill='#F4F4F5'/><text x='330' y='722' font-family='General Sans' font-size='56' font-weight='700' fill='#0A0A0A' text-anchor='middle'>ELLEN LUPTON</text><circle cx='760' cy='700' r='60' fill='none' stroke='#F4F4F5' stroke-width='8'/><polygon points='1000,640 1100,640 1050,760' fill='none' stroke='#F4F4F5' stroke-width='8'/><rect x='1200' y='640' width='120' height='120' fill='none' stroke='#F4F4F5' stroke-width='8'/><circle cx='1440' cy='700' r='60' fill='none' stroke='#F4F4F5' stroke-width='8'/><text x='120' y='880' font-family='General Sans' font-size='40' font-weight='500' fill='#B2B2B4' letter-spacing='3'>HERO'S JOURNEY   THE GAZE   NARRATIVE ARC</text></svg>"
         }
       ]
     },
     {
       "name": "Free reads",
-      "intro": "Free to read online.",
       "items": [
         {
-          "title": "How AI is redistributing creative work, by Adobe Labs",
-          "summary": "A June 2026 research report on how AI is changing creative jobs. It finds that US creative job postings grew about 8% between September 2025 and April 2026, that most working creatives feel positive about AI (especially for brainstorming), and that clients want faster turnaround on lower-stakes work like social media. An online report, English.\n\nIt is useful for a freelancer because it shows where clients are pushing for speed and where distinctive work still matters. One finding to note: some creatives test the originality of an idea against AI output, and start over if the two match.",
-          "source": "Adobe",
-          "date": "2026-06-01",
-          "url": "https://www.adobe.com/ai/research/202606/ai-is-redistributing-creative-work.html",
-          "image": "https://labs.adobe.com/research/media_19bdc5f8d61067968c1a9bbfe53bacaf9b56b6104.jpg",
-          "credit": "Image: Adobe",
-          "art": "spark",
-          "cover": true
+          "title": "AI for UX: Getting Started, by Kate Moran and Jakob Nielsen",
+          "summary": "A short Nielsen Norman Group article on using generative AI to strengthen design skills instead of replacing them. Its advice is to start with small tasks, check the output, and watch for made-up facts and weak advice. A quick read of a few minutes, in English.\n\nIt is a calm, practical starting point if AI tools make you either anxious or over-excited. You will leave with a safe way to test them on your own work and a habit of checking what they tell you.",
+          "source": "Nielsen Norman Group",
+          "date": "2023-11-03",
+          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+          "image": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
+          "credit": "Image: Nielsen Norman Group",
+          "art": "wand"
         },
         {
-          "title": "The Tyranny of the Tagline, by Michael Bierut",
-          "summary": "A 2004 Design Observer essay in which the Pentagram designer argues that corporate identity follows fashion, and that taglines are beginning to overtake the logo in importance. A short essay, in English.\n\nIt makes you look at slogans and logos as a pair, and ask what each is really doing for the brand. A good way to sharpen how you explain identity decisions to clients.",
-          "source": "Design Observer",
-          "date": "2004-06-29",
-          "url": "https://designobserver.com/the-tyranny-of-the-tagline/",
-          "art": "bezier"
+          "title": "SIFT (The Four Moves), by Mike Caulfield",
+          "summary": "A simple method for judging anything you see online in under a minute: Stop, Investigate the source, Find better coverage, and Trace claims, quotes and media back to the original context. About 5 minutes, in English.\n\nThis week's world topic is media literacy. Designers handle images and claims all day, and SIFT is a habit that protects you from sharing or building on something false. It also makes you a sharper judge of the sources you cite to clients.",
+          "source": "Hapgood",
+          "date": "2019-06-19",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "image": "https://hapgood.us/wp-content/uploads/2021/02/sift-infographic.png",
+          "credit": "Image: Mike Caulfield / Hapgood",
+          "art": "eye"
         },
         {
-          "title": "Kurt Vonnegut on the Shapes of Stories, by Maria Popova",
-          "summary": "A short piece on Vonnegut's famous lecture, where he plots story arcs on a chalkboard along good fortune and ill fortune, and argues that uncertainty is what makes stories work. It includes his sketches and a link to the lecture video. A short read, in English.\n\nUseful for anyone building a brand narrative or a social series: a story is a shape, and you can choose where yours starts and where it dips.",
-          "source": "The Marginalian",
-          "date": "2012-11-26",
-          "url": "https://www.themarginalian.org/2012/11/26/kurt-vonnegut-on-the-shapes-of-stories/",
-          "art": "chartUp"
-        }
-      ]
-    },
-    {
-      "name": "One thing to know",
-      "intro": "A world topic worth being on top of.",
-      "items": [
+          "title": "Pentiment director emphasizes the importance of RPG players not controlling everything, by Diego Arguello",
+          "summary": "A Game Developer piece on Josh Sawyer's view that role-playing games work best when players choose freely but cannot control everything. In Pentiment, you must accuse someone even though the truth can't be known for sure. About 550 words, in English.\n\nIt is a short lesson in constraint as a design tool, which applies as much to a brand system or a content series as to a game. A good limit makes the choices left to the user feel meaningful.",
+          "source": "Game Developer",
+          "date": "2026-07-21",
+          "url": "https://www.gamedeveloper.com/design/pentiment-director-emphasizes-the-importance-of-rpg-players-not-controlling-everything",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta9d21c971ed109a0/6a5f8affdf9ef6216a11001d/deadfire.jpg?disable=upscale&width=1200&height=630&fit=crop",
+          "credit": "Image: Obsidian Entertainment via Game Developer",
+          "art": "sword"
+        },
         {
-          "title": "Energy, by Our World in Data",
-          "summary": "A guide to how the world produces and uses energy, with charts. It explains that primary energy is all the energy entering the system, while electricity is only about a fifth of it, that global use keeps growing at roughly 1 to 2% a year, and that most energy still comes from fossil fuels, though their share is falling. Online, in English.\n\nBeing able to talk about energy makes you a better reader of news about climate, prices and politics. Notice the gap between regions: North Americans use more than twice the global average, and over ten times the African average.",
-          "source": "Our World in Data",
-          "url": "https://ourworldindata.org/energy",
-          "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/b3c80996-0668-4635-450c-5c9a9d91f600/public",
-          "credit": "Image: Our World in Data",
-          "art": "bolt"
+          "title": "Voice and Tone, from the Mailchimp Content Style Guide",
+          "summary": "The Mailchimp guide's section on the difference between voice and tone: a brand has one voice all the time, but its tone shifts with the moment and the reader's mood. A short web page, in English.\n\nIt is one of the clearest free explanations of brand voice, and a good model for the voice sections of your own brand guidelines. Use it to write captions and copy that sound like the same brand on a happy day and a bad one.",
+          "source": "Mailchimp",
+          "url": "https://styleguide.mailchimp.com/voice-and-tone/",
+          "art": "chat"
         }
       ]
     }
