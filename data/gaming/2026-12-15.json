@@ -1,0 +1,89 @@
+{
+  "section": "gaming",
+  "edition": "2026-12-15",
+  "brief": [
+    "*GTA VI* takes Game of the Year at The Game Awards and sweeps most of the night.",
+    "FURIA win the Singapore Major, the first *Brazilian* organization to lift a CS Major.",
+    "2K finally shows the next *BioShock*, but the remake of the original lands first, in 2028.",
+    "The Witcher 4 gets a new trailer with *Lady Gaga* as a vampire governor; the game is still due in 2028.",
+    "EVE Online's developer confirms a *breach* that links characters to accounts and, for some, real names."
+  ],
+  "groups": [
+    {
+      "name": "Big news",
+      "items": [
+        {
+          "title": "GTA VI wins Game of the Year and sweeps The Game Awards",
+          "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards on December 10, the show's biggest prize, and took most of the other trophies it was up for: Game Direction, Narrative, Score and Music, Audio Design, Performance (Manni L. Perez) and Action/Adventure. Outlets count seven or eight wins, so check the official list for the exact total. The Legend of Zelda: Ocarina of Time took Best Art Direction, and The Witcher 4 won Most Anticipated. The Weeknd and Michael McDonald also performed a GTA VI musical number.\n\nFor a designer, the game is a case study in a world and a brand that hold together from key art to in-game signage, in-world radio and merchandise. Rockstar has not announced a PC version, so watch for that next. This week's winners list also shows how much the show now works as a trailer slot for 2028 projects.",
+          "source": "SVG",
+          "date": "2026-12-11",
+          "url": "https://www.svg.com/2342801/the-game-awards-2026-winners-list/",
+          "image": "https://www.svg.com/img/gallery/the-game-awards-2026-winners-the-full-list/l-intro-1796962353.jpg",
+          "credit": "Photo: SVG",
+          "art": "trophy",
+          "cover": true
+        },
+        {
+          "title": "EVE Online developer confirms a breach that links characters to accounts",
+          "summary": "Fenris Creations, the studio formerly known as CCP Games, says a third party obtained an internal login-service credential on December 5. The company found the intrusion on December 9 and closed the hole the same day. Usernames, email addresses and character names were exposed for most accounts, and full names and dates of birth for some, mostly accounts created before June 2019. Passwords and payment details were not affected.\n\nThe worry in the community is that EVE is a game of spies and betrayal, and the leak can tie characters to the same person. Fenris has not said how many accounts were hit or how the credential was obtained, and it is notifying the Icelandic data protection authority. Turn on two-factor authentication and change any reused password.",
+          "source": "PC Gamer",
+          "date": "2026-12-13",
+          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+          "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1280-80.jpg",
+          "credit": "Photo: Fenris Creations via PC Gamer",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "Coming soon",
+      "items": [
+        {
+          "title": "The Witcher 4 shows Lady Gaga as a vampire governor in a new trailer",
+          "summary": "CD Projekt RED showed a new story trailer at The Game Awards on December 10. It features Ciri, a returning Geralt and Lady Gaga as Aurelia Vanderhoff, the vampire Governor of Cintra. The cast also includes Matthew Lewis and Travis Fimmel. The game is still dated only to 2028, for PS5, Xbox Series X|S and PC, with no day or month and no price.\n\nIt won Most Anticipated at the show. Expect a long marketing run before launch; the next signals to watch are a firm date and any preorder details.",
+          "source": "Windows Central",
+          "date": "2026-12-11",
+          "url": "https://windowscentral.com/gaming/the-witcher-4-blows-minds-with-new-trailer-as-lady-gaga-takes-lead-villain-role",
+          "image": "https://cdn.mos.cms.futurecdn.net/7a8Vt3Vso8Qce9WBf5BBbh-1095-80.jpg",
+          "credit": "Image: CD Projekt RED via Windows Central",
+          "art": "sword"
+        },
+        {
+          "title": "BioShock: Memento Mori is real, but the original's remake comes first",
+          "summary": "2K revealed BioShock: Memento Mori at The Game Awards, a new game from developer Lightkeeper, with no release date, window, platforms or price. It also announced a ground-up remake of the original BioShock, co-developed by Certain Affinity and Lightkeeper. Coverage lists the remake for 2028 on PS5, Xbox Series X|S and PC; the platform list comes from fewer sources, so confirm it on 2K's channels.\n\nThe remake is described as the next BioShock to ship, so Memento Mori is further out. Art deco Rapture is among gaming's strongest examples of a visual identity carried by posters, type and signage, so watch how the remake handles it.",
+          "source": "Game Informer",
+          "date": "2026-12-11",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/bioshock-memento-mori-revealed-alongside-bioshock-1-remake-which-is",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/7f964776/bioshock_01.jpg.webp",
+          "credit": "Image: 2K via Game Informer",
+          "art": "play"
+        },
+        {
+          "title": "Marathon gets a PvE endgame map on December 15 and a new map in March",
+          "summary": "Bungie's Marathon adds Cryo Archive on December 15, a PvE-only endgame map in its Expeditions mode. A further update in March 2027 brings a new map on Tau Ceti IV, plus events, enemies and a challenge run, and reworks progression with upgrade trees for shells.\n\nThe move toward PvE gives wary players a way in without extraction-shooter stress, and it shows the studio shaping the game around player feedback. Watch the March update for how the game's strong graphic identity carries into the new map.",
+          "source": "PC Gamer",
+          "date": "2026-12-13",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+          "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
+          "credit": "Image: Bungie via PC Gamer",
+          "art": "controller"
+        }
+      ]
+    },
+    {
+      "name": "Esports and community",
+      "items": [
+        {
+          "title": "FURIA beat NAVI 3-1 to win the Singapore Major, a first for Brazil",
+          "summary": "FURIA won the PGL Major Singapore 2026 on December 13, beating Natus Vincere 3-1 in the grand final: Dust2 13-5, Ancient 13-7 and Cache 13-4, with NAVI taking Inferno 13-8. The title earned $500,000 and made FURIA the first Brazilian organization to win a Counter-Strike Major. molodoy was named MVP, and FalleN took the third world title of his career.\n\nThe win comes six months after FURIA lost the IEM Cologne Major final 3-0 to Falcons. For Latin American fans it is a milestone for the whole region's scene, and it is worth watching how the team's brand and merchandise use the moment.",
+          "source": "Strafe",
+          "date": "2026-12-13",
+          "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/",
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/furia_pgl_singapure_major_2026_champions_548b7b8f88.jpg",
+          "credit": "Photo: PGL via Strafe",
+          "art": "trophy"
+        }
+      ]
+    }
+  ]
+}
