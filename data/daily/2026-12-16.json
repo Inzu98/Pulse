@@ -1,0 +1,108 @@
+{
+  "section": "daily",
+  "edition": "2026-12-16",
+  "brief": [
+    "Colombia broke diplomatic ties with *Cuba and Nicaragua*, giving Cuba's ambassador until 6 p.m. to leave.",
+    "At the *G20 in Miami*, Putin spoke by video and European leaders told him to end the war.",
+    "Russia and Ukraine began their *biggest prisoner swap* of the war: 3,404 people in all.",
+    "President De La Espriella signed another *spending cut*, bringing the total to 17 trillion pesos.",
+    "Belgium's government fell over the *2027 budget*, and a new coalition or an early election is next."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "Colombia breaks diplomatic relations with Cuba and Nicaragua",
+          "summary": "In an address on Monday 14 December, President Abelardo De La Espriella announced that Colombia was cutting diplomatic relations with Cuba and Nicaragua. He said Colombia \"will not have any kind of relations with authoritarian regimes\". He first gave Cuba's ambassador, Carlos de Céspedes Piedra, 24 hours to leave, then shortened it to 6 p.m. the same day after the ambassador posted \"Patria o muerte, venceremos\" on X. El Tiempo reports he left the country that afternoon and said \"I love Colombia\". The article reports no reaction from Nicaragua's government. Vice President José Manuel Restrepo and several US Republican congress members backed the move.\n\nThe Foreign Ministry says only diplomatic ties are cut, not consular ones, so it is not yet clear whether consulates will keep serving the public. Travel is not banned, flights are not suspended and visas already approved stay valid, but El Tiempo advises against buying non-refundable tickets for now. The decision fits a pattern of closer alignment with Washington; the same article says Colombia had already broken ties with Cuba and with Ecuador, Peru and Venezuela. Watch what happens to consular services and whether Havana or Managua retaliate.",
+          "source": "El Tiempo",
+          "date": "2026-12-15",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua-conozca-las-ultimas-noticias-y-reacciones-sobre-la-decision-3609392",
+          "art": "flag"
+        },
+        {
+          "title": "De La Espriella signs a new 3.2 trillion peso spending cut",
+          "summary": "On Monday 14 December the president said he had signed a decree cutting public spending by another 3.2 trillion pesos (about US$917 million). Together with a 13.8 trillion peso cut approved in October, the government puts the total at 17.06 trillion pesos (about US$4.9 billion). The government says austerity measures have so far saved about 546,000 million pesos in staff costs and 568,000 million in goods and services. He repeated his goal of shrinking the size of the state by 40%.\n\nThe president says his room to cut is limited because he lacks extraordinary powers. He expects Congress to grant them through his fiscal rescue bill, which is still being debated, and said that would let him make \"the real big cut\". Vanguardia does not say which agencies are hit. Watch the vote on the bill, and which public services take the cuts.",
+          "source": "Vanguardia",
+          "date": "2026-12-15",
+          "url": "https://www.vanguardia.com/economia/nacional/2026/12/15/de-la-espriella-anuncia-nuevo-recorte-del-gasto-publico-por-32-billones-de-pesos/",
+          "image": "https://www.vanguardia.com/resizer/v2/ZSGTZVSKINFZLLUZ45CPBE44PY.jpg?auth=a022ad57c43fe4c5538fa5b6f2bebe1bbe6fe49c5515b78d7e710e1e037f73db&smart=true&width=1200&height=630&quality=70",
+          "credit": "Photo: Vanguardia",
+          "art": "coin"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "At Trump's G20 in Miami, Putin speaks by video and European leaders push back",
+          "summary": "The G20 summit ran on 14 and 15 December at Trump National Doral in Florida. Vladimir Putin did not come in person: he sent Foreign Minister Sergey Lavrov and addressed the meeting by video. NPR reports he said Moscow is open to a peaceful settlement with Ukraine but that Kyiv's government must \"confirm its legitimacy\", and CNBC says he called the war not an invasion and criticized Western sanctions. UK Prime Minister Andy Burnham, Italy's Giorgia Meloni and Germany's Friedrich Merz all told Russia to stop the war. Merz said: \"We are ready to engage in talks with you, but you have to stop the war.\" Asked about the criticism, Trump said \"it takes two to tango. You have to get President Zelenskyy also.\" Zelenskyy did not attend and said \"Only pressure on Russia can end this war.\"\n\nThe G20 brings together the world's biggest economies, and this year Trump chose his own golf resort as the venue. South Africa was not invited, and Saudi Arabia's crown prince stayed home. One analyst quoted by CNBC called the outcome \"very standard\", with no real change expected. Watch whether the prisoner swap and the Christmas truces lead to real talks.",
+          "source": "NPR",
+          "date": "2026-12-15",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+          "credit": "Photo: AP via NPR",
+          "art": "globe",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Russia and Ukraine begin their biggest prisoner swap since the 2022 invasion",
+          "summary": "The first stage took place on Tuesday 15 December: Ukraine says 500 of its prisoners of war came home, and the Kremlin says it received 500 Russian troops. ABC News reports the full exchange covers 3,404 prisoners, half from each side, according to Trump's account of his call with Putin, and is due to finish on Wednesday. Russian state TV said the handover took place in the Belarus border region. Zelenskyy said some of those freed had been held since 2022 and called this the first stage, with more to follow soon.\n\nThe deal was agreed at US-mediated talks in Abu Dhabi in November, and details were announced after a Trump-Putin call. Separately, Moscow said its forces will pause fighting during three 48-hour ceasefires over Christmas and New Year, and Zelenskyy said Kyiv supports them. Both sides are still far apart on the terms for ending the war. Watch whether the truces hold and whether the swap leads to wider talks.",
+          "source": "ABC News (Australia)",
+          "date": "2026-12-16",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+          "image": "https://live-production.wcms.abc-cdn.net.au/4cc8d60979ab446c185e0695efbe89cd?impolicy=wcms_watermark_news&cropH=665&cropW=1183&xPos=304&yPos=71&width=862&height=485&imformat=generic",
+          "credit": "Photo: ABC News",
+          "art": "people"
+        },
+        {
+          "title": "Belgium's government collapses over the 2027 budget",
+          "summary": "King Philippe accepted the resignation of Prime Minister Bart De Wever on 12 December after his five-party coalition failed to agree on the 2027 budget, Al Jazeera reports. The government must find 10 billion euros in savings by 2029, and Belgium's deficit is above 5% of its economy. Proposed health cuts and a VAT increase met opposition from unions and from the Vooruit party, whose chairman Conner Rousseau rejected De Wever's final proposal. The king asked the outgoing cabinet to handle day-to-day business.\n\nThis was De Wever's second offer to quit: the king refused the first, on 2 November, and set a 31 December deadline. As of 14 December party leaders were trying to rebuild a coalition to avoid early elections, according to Euronews-based reports. Belgium holds the record for the longest government formation, 541 days in 2010-2011. Watch whether the parties relaunch the coalition and how the caretaker government handles the budget.",
+          "source": "Al Jazeera",
+          "date": "2026-12-12",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/AFP__20251002__77HB26M__v1__HighRes__DenmarkEuPoliticsDiplomacyEpc-1760063033.jpg?resize=1200%2C675",
+          "credit": "Photo: AFP / Al Jazeera",
+          "art": "city"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "Venezuela: from disputed election to a US-backed interim government",
+    "steps": [
+      "How it began: Hugo Chávez's socialist movement took power in 1999. After him, Nicolás Maduro ruled from 2013 as the economy collapsed and millions of people left the country. On 28 July 2024, the election council declared Maduro the winner with 51% but did not publish the usual vote breakdown. The opposition published tally sheets showing Edmundo González had won, and the US, Argentina and European governments refused to recognize Maduro.",
+      "Key turning points: González left for Spain in September 2024 after an arrest warrant, and Maduro was sworn in for a third term on 10 January 2025. On 3 January 2026 the US conducted a military operation that removed Maduro, who was flown to New York to face drug, weapons and torture charges. His vice president, Delcy Rodríguez, became interim president, and Washington chose to work with her.",
+      "Where it stands: Rodríguez still governs and has authorized prisoner releases. The US has restored relations and lifted some sanctions, and its plan has three stages: stability, economic recovery, then a political transition. María Corina Machado, now a Nobel laureate, returned in October, and González came home on 3 December after more than two years away.",
+      "What each side wants: The opposition and González say he won in 2024 and want a new vote soon. Rodríguez's government says elections will come under the constitution but has set no date. The Trump administration has put access to Venezuela's oil and minerals first and has not openly pushed for near-term elections. Critics worry the stabilization stage could drag on.",
+      "What to watch next: Whether a date for elections is announced, how big Machado's planned rally becomes, and whether the government repeals the 2024 law that bars some opposition figures from running. Also watch for more prisoner releases and for how Colombia, a neighbor with a long border, deals with Caracas under its new foreign policy."
+    ],
+    "url": "https://www.cfr.org/articles/guide-maduros-capture-and-venezuelas-uncertain-future",
+    "source": "Council on Foreign Relations",
+    "art": "flag"
+  },
+  "recap": [
+    {
+      "label": "Colombia",
+      "line": "Ties with Cuba and Nicaragua cut; new spending cut signed.",
+      "art": "flag"
+    },
+    {
+      "label": "United States",
+      "line": "Trump hosts G20; Europeans press Putin on Ukraine by video.",
+      "art": "globe"
+    },
+    {
+      "label": "Europe",
+      "line": "Biggest Russia-Ukraine prisoner swap begins; Belgium's government falls.",
+      "art": "people"
+    }
+  ]
+}

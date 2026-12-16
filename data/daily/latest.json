@@ -1,37 +1,34 @@
 {
   "section": "daily",
-  "edition": "2026-12-14",
+  "edition": "2026-12-16",
   "brief": [
-    "Armed groups killed *six soldiers* in a drone ambush in Norte de Santander, part of a violent weekend across Colombia.",
-    "An earthquake in northwest China killed at least *61 people* in Gansu and Ningxia, with rescuers fighting snow and cold.",
-    "Iran says it struck a US drone center at a *Kuwaiti airbase*; Kuwait condemns the attack.",
-    "Israel's new prime minister *Gadi Eisenkot* is due at Trump's Mar-a-Lago next week.",
-    "A blast at a Serbian explosives plant has killed at least *14 people* and injured more than 1,700."
+    "Colombia broke diplomatic ties with *Cuba and Nicaragua*, giving Cuba's ambassador until 6 p.m. to leave.",
+    "At the *G20 in Miami*, Putin spoke by video and European leaders told him to end the war.",
+    "Russia and Ukraine began their *biggest prisoner swap* of the war: 3,404 people in all.",
+    "President De La Espriella signed another *spending cut*, bringing the total to 17 trillion pesos.",
+    "Belgium's government fell over the *2027 budget*, and a new coalition or an early election is next."
   ],
   "groups": [
     {
       "name": "Colombia",
       "items": [
         {
-          "title": "Drone ambush kills six soldiers in Norte de Santander during a weekend of attacks",
-          "summary": "El Tiempo reports that at least six soldiers were killed and about 58 people wounded in attacks across six departments between Friday 11 and Sunday 13 December. The deadliest came on Saturday night in Ábrego, Norte de Santander, where a swarm of explosive-carrying drones hit an army unit and also wounded four soldiers. Military intelligence blames the ELN's 'Carlos Armando Cacua Guerrero' front. Other incidents: a motorcycle bomb in El Paujil, Caquetá, that wounded about 30 people (the governor blames a FARC dissident group), and drone and explosive attacks in Bolívar, Cauca, Nariño and Huila. The newspaper's headline gives 52 wounded while its text says at least 58, so the count may not be final.\n\nPresident Abelardo De La Espriella said the Ábrego attack \"will not go unpunished\" and the government offered a reward of up to 4 billion pesos for the alleged coordinator. Drone attacks by armed groups have grown fast this year: the Fundación Ideas para la Paz counted 390 nationwide by mid-November, against two in 2023. Watch whether new anti-drone equipment arrives quickly and how the ELN responds.",
+          "title": "Colombia breaks diplomatic relations with Cuba and Nicaragua",
+          "summary": "In an address on Monday 14 December, President Abelardo De La Espriella announced that Colombia was cutting diplomatic relations with Cuba and Nicaragua. He said Colombia \"will not have any kind of relations with authoritarian regimes\". He first gave Cuba's ambassador, Carlos de Céspedes Piedra, 24 hours to leave, then shortened it to 6 p.m. the same day after the ambassador posted \"Patria o muerte, venceremos\" on X. El Tiempo reports he left the country that afternoon and said \"I love Colombia\". The article reports no reaction from Nicaragua's government. Vice President José Manuel Restrepo and several US Republican congress members backed the move.\n\nThe Foreign Ministry says only diplomatic ties are cut, not consular ones, so it is not yet clear whether consulates will keep serving the public. Travel is not banned, flights are not suspended and visas already approved stay valid, but El Tiempo advises against buying non-refundable tickets for now. The decision fits a pattern of closer alignment with Washington; the same article says Colombia had already broken ties with Cuba and with Ecuador, Peru and Venezuela. Watch what happens to consular services and whether Havana or Managua retaliate.",
           "source": "El Tiempo",
-          "date": "2026-12-13",
-          "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025",
-          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1eaa3fb878c.r_d.441-229-16528.jpeg",
-          "credit": "Photo: El Tiempo",
-          "art": "shield",
-          "cover": true
+          "date": "2026-12-15",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua-conozca-las-ultimas-noticias-y-reacciones-sobre-la-decision-3609392",
+          "art": "flag"
         },
         {
-          "title": "Government announces five Black Hawk helicopters and plans to buy anti-drone systems",
-          "summary": "On 13 December President De La Espriella announced that five UH-60 Black Hawk helicopters and one C-130 Hercules transport plane, delivered through the US State Department's anti-narcotics office (INL), have arrived for Colombia's police. The Defense Ministry says 70 billion pesos are set aside to maintain the police's fleet of 34 Black Hawks. The president also said the government is working to buy anti-drone systems and called drone attacks \"one of the biggest challenges to national security\".\n\nThe aircraft show the restored security cooperation with Washington. They help with patrols and troop movement, but they do not stop small drones, which is why the anti-drone purchase matters. Watch for the price, the timeline and whether it reaches soldiers in the most exposed regions.",
-          "source": "El Tiempo",
-          "date": "2026-12-13",
-          "url": "https://www.eltiempo.com/politica/gobierno/abelardo-de-la-espriella-anuncia-llegada-de-cinco-helicopteros-black-hawk-de-estados-unidos-a-colombia-y-compra-de-sistemas-antidrones-prioridad-3609059",
-          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1f00e3c1857.r_d.154-361-0.png",
-          "credit": "Photo: El Tiempo",
-          "art": "plane"
+          "title": "De La Espriella signs a new 3.2 trillion peso spending cut",
+          "summary": "On Monday 14 December the president said he had signed a decree cutting public spending by another 3.2 trillion pesos (about US$917 million). Together with a 13.8 trillion peso cut approved in October, the government puts the total at 17.06 trillion pesos (about US$4.9 billion). The government says austerity measures have so far saved about 546,000 million pesos in staff costs and 568,000 million in goods and services. He repeated his goal of shrinking the size of the state by 40%.\n\nThe president says his room to cut is limited because he lacks extraordinary powers. He expects Congress to grant them through his fiscal rescue bill, which is still being debated, and said that would let him make \"the real big cut\". Vanguardia does not say which agencies are hit. Watch the vote on the bill, and which public services take the cuts.",
+          "source": "Vanguardia",
+          "date": "2026-12-15",
+          "url": "https://www.vanguardia.com/economia/nacional/2026/12/15/de-la-espriella-anuncia-nuevo-recorte-del-gasto-publico-por-32-billones-de-pesos/",
+          "image": "https://www.vanguardia.com/resizer/v2/ZSGTZVSKINFZLLUZ45CPBE44PY.jpg?auth=a022ad57c43fe4c5538fa5b6f2bebe1bbe6fe49c5515b78d7e710e1e037f73db&smart=true&width=1200&height=630&quality=70",
+          "credit": "Photo: Vanguardia",
+          "art": "coin"
         }
       ]
     },
@@ -39,27 +36,15 @@
       "name": "United States",
       "items": [
         {
-          "title": "Trump to host Israel's new prime minister Eisenkot at Mar-a-Lago next week",
-          "summary": "Al Jazeera reports, citing unnamed administration sources, that Trump will host Israeli Prime Minister Gadi Eisenkot at his Florida resort during the week of 20 December. It would be Eisenkot's first visit since he replaced Benjamin Netanyahu last Thursday. The two are expected to discuss Gaza and the US-Israeli war with Iran. Eisenkot, a former army chief of staff, leads a minority government approved 58 to 50 with 11 abstentions, after October elections gave no bloc a majority.\n\nThe visit comes as Washington-Israel ties are under strain: on election day in November Trump announced an end to $4 billion a year in military aid, though critics note arms sales are likely to continue. Trump says Eisenkot shares his view that Iran must not get a nuclear weapon. Watch what Israel promises on Gaza and Iran, and whether the aid decision changes.",
-          "source": "Al Jazeera",
-          "date": "2026-12-14",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1200%2C675",
-          "credit": "Photo: Getty Images via Al Jazeera",
-          "art": "flag"
-        }
-      ]
-    },
-    {
-      "name": "Latin America",
-      "items": [
-        {
-          "title": "Lula heads to Trump's G20 in Miami with meetings planned with Xi, Carney and Sheinbaum",
-          "summary": "Brazil's president Luiz Inácio Lula da Silva is at the G20 leaders' summit on 14 and 15 December at Trump's Doral resort near Miami, Al Jazeera reports. Meetings are planned with China's Xi Jinping and, in a three-way format, with Canada's Mark Carney and Mexico's Claudia Sheinbaum on trade, defence, critical minerals and drug trafficking. No one-on-one with Trump is scheduled, though Brazil's trade minister called one \"very likely\". Lula also plans to meet 15 to 20 US union leaders. Putin is skipping the summit and Foreign Minister Sergei Lavrov leads Russia's delegation; Trump left out South Africa and did not invite Ukraine, and a joint declaration may not be agreed.\n\nTrade is the pressure point. Brazil faces a 25% US tariff on many goods plus a separate 12.5% levy, and China now takes just under a third of its exports while the US takes under 10%, the smallest share on record. Lula also wants the final text to mention the energy transition, which Washington resists. Watch for a Trump-Lula meeting and any tariff relief.",
-          "source": "Al Jazeera",
-          "date": "2026-12-13",
-          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
-          "art": "globe"
+          "title": "At Trump's G20 in Miami, Putin speaks by video and European leaders push back",
+          "summary": "The G20 summit ran on 14 and 15 December at Trump National Doral in Florida. Vladimir Putin did not come in person: he sent Foreign Minister Sergey Lavrov and addressed the meeting by video. NPR reports he said Moscow is open to a peaceful settlement with Ukraine but that Kyiv's government must \"confirm its legitimacy\", and CNBC says he called the war not an invasion and criticized Western sanctions. UK Prime Minister Andy Burnham, Italy's Giorgia Meloni and Germany's Friedrich Merz all told Russia to stop the war. Merz said: \"We are ready to engage in talks with you, but you have to stop the war.\" Asked about the criticism, Trump said \"it takes two to tango. You have to get President Zelenskyy also.\" Zelenskyy did not attend and said \"Only pressure on Russia can end this war.\"\n\nThe G20 brings together the world's biggest economies, and this year Trump chose his own golf resort as the venue. South Africa was not invited, and Saudi Arabia's crown prince stayed home. One analyst quoted by CNBC called the outcome \"very standard\", with no real change expected. Watch whether the prisoner swap and the Christmas truces lead to real talks.",
+          "source": "NPR",
+          "date": "2026-12-15",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+          "credit": "Photo: AP via NPR",
+          "art": "globe",
+          "cover": true
         }
       ]
     },
@@ -67,88 +52,57 @@
       "name": "Europe",
       "items": [
         {
-          "title": "Explosion at Serbian explosives plant kills at least 14 and injures more than 1,700",
-          "summary": "A blast at the Prva Iskra arms factory near Belgrade, which makes TNT and other explosives, has killed at least 14 people, according to Al Jazeera. Serbia's health minister put the injured at 1,727 or more and rescuers fear the toll may rise. The explosion registered as a magnitude 2.8 earthquake and forced about 6,000 residents of nearby Barić from their homes.\n\nThe cause is unknown. Acting President Aleksandar Cupic said \"no cause is rejected outright\", including sabotage, and on Sunday he ordered tighter security at military and defence-industry sites. Al Jazeera notes that recent sabotage and arson in Europe have been blamed on Russia, but no link has been shown for this blast. Watch the investigation and the housing plan for displaced families.",
-          "source": "Al Jazeera",
-          "date": "2026-12-14",
-          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast",
-          "art": "bolt"
-        }
-      ]
-    },
-    {
-      "name": "Asia and the Middle East",
-      "items": [
-        {
-          "title": "Earthquake in Gansu, China, kills at least 61 in freezing weather",
-          "summary": "A quake struck Huining county, Baiyin city, in Gansu province at 5:13 a.m. local time on Monday 14 December. China's earthquake network measured magnitude 5.8; the US Geological Survey said 5.4. Al Jazeera reports at least 61 dead (59 in Gansu, two in neighbouring Ningxia) and 116 injured, with more than 6,300 houses damaged or destroyed. A team of more than 900 rescuers is working in snow and about -3°C, with landslides and debris blocking rural roads. Xi Jinping ordered \"all-out\" rescue efforts.\n\nGansu is among China's most earthquake-prone regions; a 2023 quake there killed about 150 people. Weak rural housing and winter cold make the next days critical for anyone trapped. Watch the death toll and how fast heating, tents and food reach villages.",
-          "source": "Al Jazeera",
-          "date": "2026-12-14",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1f671e-1797220126.jpg?resize=1200%2C675",
-          "credit": "Photo: Reuters via Al Jazeera",
-          "art": "pin"
+          "title": "Russia and Ukraine begin their biggest prisoner swap since the 2022 invasion",
+          "summary": "The first stage took place on Tuesday 15 December: Ukraine says 500 of its prisoners of war came home, and the Kremlin says it received 500 Russian troops. ABC News reports the full exchange covers 3,404 prisoners, half from each side, according to Trump's account of his call with Putin, and is due to finish on Wednesday. Russian state TV said the handover took place in the Belarus border region. Zelenskyy said some of those freed had been held since 2022 and called this the first stage, with more to follow soon.\n\nThe deal was agreed at US-mediated talks in Abu Dhabi in November, and details were announced after a Trump-Putin call. Separately, Moscow said its forces will pause fighting during three 48-hour ceasefires over Christmas and New Year, and Zelenskyy said Kyiv supports them. Both sides are still far apart on the terms for ending the war. Watch whether the truces hold and whether the swap leads to wider talks.",
+          "source": "ABC News (Australia)",
+          "date": "2026-12-16",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+          "image": "https://live-production.wcms.abc-cdn.net.au/4cc8d60979ab446c185e0695efbe89cd?impolicy=wcms_watermark_news&cropH=665&cropW=1183&xPos=304&yPos=71&width=862&height=485&imformat=generic",
+          "credit": "Photo: ABC News",
+          "art": "people"
         },
         {
-          "title": "Iran says it hit a US drone center in Kuwait; Kuwait condemns the attacks",
-          "summary": "Iran's Revolutionary Guards said they targeted a communications center at Kuwait's Ali Al Salem airbase used to guide US military drones, Iranian state news agency IRNA reported. Kuwait's army said air defences were responding to \"hostile drone attacks\" and that explosions heard were interceptions. Kuwait's Foreign Ministry condemned \"repeated, criminal Iranian attacks\" and said it reserves the right to self-defence. The Guards also claimed a US strike on a telecom tower on Iran's Hengam Island on Sunday night failed. The claims by both sides are not independently confirmed. The image is a March satellite photo of the base.\n\nThe war began on 28 February, when the US and Israel attacked Iran, and has spread to Iranian strikes on Gulf states that host US bases. Tehran denies involvement in a late-November drone attack that killed two Italians in Kuwait. Al Jazeera says Trump suggested the US may escalate to end the war. Watch for US retaliation and any talks.",
+          "title": "Belgium's government collapses over the 2027 budget",
+          "summary": "King Philippe accepted the resignation of Prime Minister Bart De Wever on 12 December after his five-party coalition failed to agree on the 2027 budget, Al Jazeera reports. The government must find 10 billion euros in savings by 2029, and Belgium's deficit is above 5% of its economy. Proposed health cuts and a VAT increase met opposition from unions and from the Vooruit party, whose chairman Conner Rousseau rejected De Wever's final proposal. The king asked the outgoing cabinet to handle day-to-day business.\n\nThis was De Wever's second offer to quit: the king refused the first, on 2 November, and set a 31 December deadline. As of 14 December party leaders were trying to rebuild a coalition to avoid early elections, according to Euronews-based reports. Belgium holds the record for the longest government formation, 541 days in 2010-2011. Watch whether the parties relaunch the coalition and how the caretaker government handles the budget.",
           "source": "Al Jazeera",
-          "date": "2026-12-14",
-          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C675",
-          "credit": "Photo: Planet Labs PBC via Reuters (satellite image of Ali Al Salem, 1 March 2026)",
-          "art": "plane"
-        },
-        {
-          "title": "Explosion at an Indian coal mine leaves two dead and dozens feared trapped",
-          "summary": "An explosion on Sunday evening at the Chinakuri No 3 coal mine near Asansol in West Bengal killed at least two workers, Al Jazeera reports, citing a state minister. About 48 workers were underground and officials fear all of them are still trapped. Rescuers are moving slowly because of carbon monoxide and flammable gas, and are trying to restore ventilation.\n\nThe mine belongs to state-run Eastern Coalfields but is run by a private company. An ECL director said early findings point to methane building up during digging; the state says the cause is under investigation, and the coal minister said the operator will be held to account if negligence is found. The same mine had a 1958 explosion that killed at least 175. Watch the rescue and the inquiry.",
-          "source": "Al Jazeera",
-          "date": "2026-12-14",
-          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion",
-          "art": "drop"
+          "date": "2026-12-12",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/AFP__20251002__77HB26M__v1__HighRes__DenmarkEuPoliticsDiplomacyEpc-1760063033.jpg?resize=1200%2C675",
+          "credit": "Photo: AFP / Al Jazeera",
+          "art": "city"
         }
       ]
     }
   ],
   "feature": {
     "kicker": "Explain it from the start",
-    "title": "Sudan: the war between two generals",
+    "title": "Venezuela: from disputed election to a US-backed interim government",
     "steps": [
-      "How it began: Sudan's army chief and the commander of the Rapid Support Forces (RSF) shared power after a 2021 coup. In April 2023 they fell out over a plan to hand power to civilians and fold the RSF, a force that grew out of the Janjaweed militias used in Darfur, into the army.",
-      "Key turning points: Fighting began in Khartoum and spread. The RSF took most of Darfur and overran the city of El Fasher in late October 2025, after an 18-month siege, with survivors reporting mass killings. The country now has two rival governments, one backed by the army in Port Sudan and one backed by the RSF in Nyala.",
-      "Where it stands: the fight is centred on Kordofan. Al Jazeera reported in October that the army had the upper hand in the north, the RSF in the west, and South Kordofan was contested. On 8 December the RSF raided villages in South Kordofan, killing 14 civilians, according to Al Jazeera. Millions are displaced and the death toll is disputed.",
-      "What each side wants: the army wants the RSF dissolved or absorbed under its command and has rejected the Quad truce plan. The RSF wants a share of power and to keep its own forces. The UAE denies arming the RSF. Quad mediators ask for a truce, a ceasefire and a civilian-led transition.",
-      "What to watch: whether any truce for aid deliveries holds, shifting front lines in Kordofan, civilians trapped by the fighting, and whether outside backers face pressure to stop supplying arms."
+      "How it began: Hugo Chávez's socialist movement took power in 1999. After him, Nicolás Maduro ruled from 2013 as the economy collapsed and millions of people left the country. On 28 July 2024, the election council declared Maduro the winner with 51% but did not publish the usual vote breakdown. The opposition published tally sheets showing Edmundo González had won, and the US, Argentina and European governments refused to recognize Maduro.",
+      "Key turning points: González left for Spain in September 2024 after an arrest warrant, and Maduro was sworn in for a third term on 10 January 2025. On 3 January 2026 the US conducted a military operation that removed Maduro, who was flown to New York to face drug, weapons and torture charges. His vice president, Delcy Rodríguez, became interim president, and Washington chose to work with her.",
+      "Where it stands: Rodríguez still governs and has authorized prisoner releases. The US has restored relations and lifted some sanctions, and its plan has three stages: stability, economic recovery, then a political transition. María Corina Machado, now a Nobel laureate, returned in October, and González came home on 3 December after more than two years away.",
+      "What each side wants: The opposition and González say he won in 2024 and want a new vote soon. Rodríguez's government says elections will come under the constitution but has set no date. The Trump administration has put access to Venezuela's oil and minerals first and has not openly pushed for near-term elections. Critics worry the stabilization stage could drag on.",
+      "What to watch next: Whether a date for elections is announced, how big Machado's planned rally becomes, and whether the government repeals the 2024 law that bars some opposition figures from running. Also watch for more prisoner releases and for how Colombia, a neighbor with a long border, deals with Caracas under its new foreign policy."
     ],
-    "url": "https://www.thestar.com.my/news/world/2026/04/15/explainer-why-is-sudan-at-war-and-what-is-the-impact",
-    "source": "Reuters via The Star",
-    "art": "globe"
+    "url": "https://www.cfr.org/articles/guide-maduros-capture-and-venezuelas-uncertain-future",
+    "source": "Council on Foreign Relations",
+    "art": "flag"
   },
   "recap": [
     {
       "label": "Colombia",
-      "line": "Drone ambush kills six soldiers; government buys helicopters, anti-drone tools.",
-      "art": "shield"
-    },
-    {
-      "label": "United States",
-      "line": "Trump to host Israel's new leader Eisenkot at Mar-a-Lago.",
+      "line": "Ties with Cuba and Nicaragua cut; new spending cut signed.",
       "art": "flag"
     },
     {
-      "label": "Latin America",
-      "line": "Lula meets Xi, Carney and Sheinbaum at Miami G20.",
+      "label": "United States",
+      "line": "Trump hosts G20; Europeans press Putin on Ukraine by video.",
       "art": "globe"
     },
     {
       "label": "Europe",
-      "line": "Blast at Serbian explosives plant kills 14, injures 1,700.",
-      "art": "bolt"
-    },
-    {
-      "label": "Asia and the Middle East",
-      "line": "China quake kills 61; Iran strikes Kuwait airbase, Kuwait protests.",
-      "art": "pin"
+      "line": "Biggest Russia-Ukraine prisoner swap begins; Belgium's government falls.",
+      "art": "people"
     }
   ]
 }
