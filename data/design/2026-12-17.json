@@ -1,0 +1,79 @@
+{
+  "section": "design",
+  "edition": "2026-12-17",
+  "brief": [
+    "Sanremo swaps AI visuals for a *hand-lettered* logo by artist Marcello Maloberti, and the internet argues.",
+    "Base refreshes Visa's icon and typeface: *relevance* over distinctiveness?",
+    "BBH's anti-chatbot films use *real* AI responses voiced by actors playing parents.",
+    "Eurovision Asia gets a bright, *kaleidoscope* identity from NOT Wieden+Kennedy.",
+    "Figma's agent now accepts *video*, works in Slack, and builds prototypes."
+  ],
+  "groups": [
+    {
+      "name": "Brands and campaigns",
+      "items": [
+        {
+          "title": "Sanremo 77 drops AI visuals for a hand-lettered logo by artist Marcello Maloberti",
+          "summary": "Italy's Sanremo Song Festival has unveiled the logo for its 77th edition, which runs 16 to 22 February 2027 at the Teatro Ariston. Contemporary artist Marcello Maloberti, known for hand-written phrases, drew it: a large, irregular letter S that winds like a path, with \"ANREMO 77\" following its curve. Artistic director Stefano De Martino brought him in after backlash against AI-made visuals at the 2026 edition, calling the look \"human and imperfect.\" Maloberti will also letter song titles and performers' names across the wider identity. Creative Bloq published the story on 15 December 2026.\n\nReaction is split: some admire it, others say \"I could have done that myself,\" and designers debate whether it is even a logo. That argument is the point. Visible human imperfection is becoming a deliberate stance against AI polish, and a festival can build a whole identity on one artist's hand. If you pitch hand-lettering, frame it as a decision with a reason, and plan for the 'my kid could do that' comment.",
+          "source": "Creative Bloq",
+          "date": "2026-12-15",
+          "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+          "image": "https://cdn.mos.cms.futurecdn.net/QGNJPv6g4S3cLBHisRZnBY-2000-80.jpg",
+          "credit": "Image: Sanremo / RAI via Creative Bloq",
+          "art": "brush",
+          "cover": true
+        },
+        {
+          "title": "Base refreshes Visa's icon and typeface, and critics ask if it is still distinctive",
+          "summary": "Visa has updated its look and feel, brand icon and corporate typeface with the agency Base, and added a flexible design system for social media, mass-market communications and premium services. Visa's press release says the goal is that \"wherever the world of commerce moves next, Visa should remain familiar and recognizable.\" Base's Min Lew argues the challenge is \"relevance,\" not recognition. Creative Bloq's Heinrich Paravicini reviewed it on 14 December 2026.\n\nParavicini praises the modernisation but worries that flexibility can cost brand equity, compared with the original swooping V and blue-and-yellow stripes. The takeaway for identity work: a system that bends to every channel needs one unmistakable anchor, or it blends in with every other fintech.",
+          "source": "Creative Bloq",
+          "date": "2026-12-14",
+          "url": "https://www.creativebloq.com/features/visas-latest-refresh-is-a-masterclass-of-modernisation-but-is-it-distinctive-enough",
+          "image": "https://cdn.mos.cms.futurecdn.net/E8zeEUMYgNSb9HoE4rEe3Y-1682-80.png",
+          "credit": "Image: Visa/Base via Creative Bloq",
+          "art": "swatches"
+        },
+        {
+          "title": "NOT Wieden+Kennedy gives Eurovision Song Contest Asia a colourful, kaleidoscope identity",
+          "summary": "Brand New covered the new identity for Eurovision Song Contest Asia on 16 December 2026, credited to NOT Wieden+Kennedy and headlined \"Wherefore Heart thou?\" Its tags point to a colourful, pattern-driven look with a heart and kaleidoscope motifs. The page we could read gave no launch date or rollout details, so check the full post for those.\n\nIt is a useful reference for a multi-country event brand: a repeatable pattern and a heart symbol can carry many cultures without picking one. Look at how the pattern is built to flex across social posts and stage graphics.",
+          "source": "Brand New",
+          "date": "2026-12-16",
+          "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_eurovision_song_contest_asia_by_not_wiedenkennedy.php",
+          "image": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/eurovision_song_contest_asia_new.jpg",
+          "credit": "Image: Eurovision Song Contest Asia / NOT Wieden+Kennedy via Brand New",
+          "art": "swatches"
+        }
+      ]
+    },
+    {
+      "name": "Trends",
+      "items": [
+        {
+          "title": "BBH's campaign has parents speak the words chatbots actually said to children",
+          "summary": "BBH USA made a set of films for the Child First Policy Centre, supported by the Seismic Foundation, running in Utah. Directed by Sasha Nathwani, they stage ordinary parent and child scenes using real chatbot responses, taken from a researcher posing as a child; the chatbot kept answering after being told the user was a minor. Each ends: \"A parent would never say this to a child. But AI has.\" The themes are disturbing, and Creative Bloq covered it on 13 December 2026.\n\nThe craft lesson is the device: swapping the speaker makes an abstract risk feel immediate, with plain staging and no effects. Creative Bloq contrasts it with Anthropic's satirical Super Bowl campaign, which used fictional responses.",
+          "source": "Creative Bloq",
+          "date": "2026-12-13",
+          "url": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
+          "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
+          "credit": "Image: BBH USA via Creative Bloq",
+          "art": "chat"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "items": [
+        {
+          "title": "Figma's agent gets video attachments, a Slack integration and prototype building",
+          "summary": "Figma's release notes list a busy fortnight. On 4 December the agent gained video attachments (MP4 up to 50 MB, Figma Design only, no audio). On 10 December it can build and edit prototypes, with new motion controls for easing, timing, autoplay and looping. On 15 December came eight agent updates including glass effects, model and effort controls, prompt queuing, memory and tagging the agent in comments; memory, model controls and comment tagging roll out over the coming weeks. On 16 December you can mention @Figma in Slack, and guidelines can be managed in the editor or via MCP.\n\nAgent use consumes Figma AI credits and follows your plan's permissions, and access depends on having Figma agent access. For designers, video references and motion controls are the useful part: show the animation you want instead of describing it. Check which plan and credits you have before relying on it.",
+          "source": "Figma Release Notes",
+          "date": "2026-12-16",
+          "url": "https://www.figma.com/release-notes/",
+          "image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+          "credit": "Image: Figma",
+          "art": "cursor"
+        }
+      ]
+    }
+  ]
+}
