@@ -1,108 +1,190 @@
 {
-  "section": "daily",
-  "edition": "2026-12-16",
-  "brief": [
-    "Colombia broke diplomatic ties with *Cuba and Nicaragua*, giving Cuba's ambassador until 6 p.m. to leave.",
-    "At the *G20 in Miami*, Putin spoke by video and European leaders told him to end the war.",
-    "Russia and Ukraine began their *biggest prisoner swap* of the war: 3,404 people in all.",
-    "President De La Espriella signed another *spending cut*, bringing the total to 17 trillion pesos.",
-    "Belgium's government fell over the *2027 budget*, and a new coalition or an early election is next."
-  ],
-  "groups": [
+ "section": "daily",
+ "edition": "2026-12-18",
+ "brief": [
+  "Colombia's Senate passed the *fiscal rescue law*, which now goes back to the House.",
+  "Congress overrode Trump's veto, forcing the release of more *Epstein files*.",
+  "Tankers keep getting hit near *Hormuz* as Iran tightens control and Qatar mediates.",
+  "Cuba is preparing for possible *US air strikes*, and the US struck another Caribbean boat.",
+  "Romania says it foiled *Russian-linked sabotage* aimed at a NATO airbase."
+ ],
+ "groups": [
+  {
+   "name": "Colombia",
+   "items": [
     {
-      "name": "Colombia",
-      "items": [
-        {
-          "title": "Colombia breaks diplomatic relations with Cuba and Nicaragua",
-          "summary": "In an address on Monday 14 December, President Abelardo De La Espriella announced that Colombia was cutting diplomatic relations with Cuba and Nicaragua. He said Colombia \"will not have any kind of relations with authoritarian regimes\". He first gave Cuba's ambassador, Carlos de Céspedes Piedra, 24 hours to leave, then shortened it to 6 p.m. the same day after the ambassador posted \"Patria o muerte, venceremos\" on X. El Tiempo reports he left the country that afternoon and said \"I love Colombia\". The article reports no reaction from Nicaragua's government. Vice President José Manuel Restrepo and several US Republican congress members backed the move.\n\nThe Foreign Ministry says only diplomatic ties are cut, not consular ones, so it is not yet clear whether consulates will keep serving the public. Travel is not banned, flights are not suspended and visas already approved stay valid, but El Tiempo advises against buying non-refundable tickets for now. The decision fits a pattern of closer alignment with Washington; the same article says Colombia had already broken ties with Cuba and with Ecuador, Peru and Venezuela. Watch what happens to consular services and whether Havana or Managua retaliate.",
-          "source": "El Tiempo",
-          "date": "2026-12-15",
-          "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua-conozca-las-ultimas-noticias-y-reacciones-sobre-la-decision-3609392",
-          "art": "flag"
-        },
-        {
-          "title": "De La Espriella signs a new 3.2 trillion peso spending cut",
-          "summary": "On Monday 14 December the president said he had signed a decree cutting public spending by another 3.2 trillion pesos (about US$917 million). Together with a 13.8 trillion peso cut approved in October, the government puts the total at 17.06 trillion pesos (about US$4.9 billion). The government says austerity measures have so far saved about 546,000 million pesos in staff costs and 568,000 million in goods and services. He repeated his goal of shrinking the size of the state by 40%.\n\nThe president says his room to cut is limited because he lacks extraordinary powers. He expects Congress to grant them through his fiscal rescue bill, which is still being debated, and said that would let him make \"the real big cut\". Vanguardia does not say which agencies are hit. Watch the vote on the bill, and which public services take the cuts.",
-          "source": "Vanguardia",
-          "date": "2026-12-15",
-          "url": "https://www.vanguardia.com/economia/nacional/2026/12/15/de-la-espriella-anuncia-nuevo-recorte-del-gasto-publico-por-32-billones-de-pesos/",
-          "image": "https://www.vanguardia.com/resizer/v2/ZSGTZVSKINFZLLUZ45CPBE44PY.jpg?auth=a022ad57c43fe4c5538fa5b6f2bebe1bbe6fe49c5515b78d7e710e1e037f73db&smart=true&width=1200&height=630&quality=70",
-          "credit": "Photo: Vanguardia",
-          "art": "coin"
-        }
-      ]
+     "title": "Colombia's Senate approves the government's fiscal rescue and tax law",
+     "summary": "Early on Friday 18 December, after a debate of more than 15 hours, the Senate approved the government's \"fiscal rescue\" law by 56 votes to 24. According to El Tiempo, 148 of the 161 articles in the original proposal passed, 13 were dropped and 18 new ones were added. The law gives President Abelardo De La Espriella extraordinary powers for six months to reorganize state agencies, and cuts personnel spending by 20% and service contracts by 50%. It also adds taxes on liquor, beer and energy consumption. The proposed 19% VAT on cultural and sporting events was removed. Finance Minister Miguel Gómez Martínez said there is no firm revenue estimate yet and one will come in the coming days.\n\nThe government needs the money after a year of spending cuts, and the powers are what the president said he lacked to make \"the real big cut\". The House of Representatives still has to finish its vote. If the two chambers' texts differ, a conciliation committee must merge them before the president can sign, and El Tiempo cites 21 December as the deadline. Watch whether the House simply adopts the Senate text, and which agencies are reorganized first.",
+     "source": "El Tiempo",
+     "date": "2026-12-18",
+     "url": "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3610276",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/15/6b21dec3c81b7.jpeg",
+     "credit": "Photo: El Tiempo",
+     "art": "doc",
+     "cover": true
     },
     {
-      "name": "United States",
-      "items": [
-        {
-          "title": "At Trump's G20 in Miami, Putin speaks by video and European leaders push back",
-          "summary": "The G20 summit ran on 14 and 15 December at Trump National Doral in Florida. Vladimir Putin did not come in person: he sent Foreign Minister Sergey Lavrov and addressed the meeting by video. NPR reports he said Moscow is open to a peaceful settlement with Ukraine but that Kyiv's government must \"confirm its legitimacy\", and CNBC says he called the war not an invasion and criticized Western sanctions. UK Prime Minister Andy Burnham, Italy's Giorgia Meloni and Germany's Friedrich Merz all told Russia to stop the war. Merz said: \"We are ready to engage in talks with you, but you have to stop the war.\" Asked about the criticism, Trump said \"it takes two to tango. You have to get President Zelenskyy also.\" Zelenskyy did not attend and said \"Only pressure on Russia can end this war.\"\n\nThe G20 brings together the world's biggest economies, and this year Trump chose his own golf resort as the venue. South Africa was not invited, and Saudi Arabia's crown prince stayed home. One analyst quoted by CNBC called the outcome \"very standard\", with no real change expected. Watch whether the prisoner swap and the Christmas truces lead to real talks.",
-          "source": "NPR",
-          "date": "2026-12-15",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
-          "credit": "Photo: AP via NPR",
-          "art": "globe",
-          "cover": true
-        }
-      ]
-    },
-    {
-      "name": "Europe",
-      "items": [
-        {
-          "title": "Russia and Ukraine begin their biggest prisoner swap since the 2022 invasion",
-          "summary": "The first stage took place on Tuesday 15 December: Ukraine says 500 of its prisoners of war came home, and the Kremlin says it received 500 Russian troops. ABC News reports the full exchange covers 3,404 prisoners, half from each side, according to Trump's account of his call with Putin, and is due to finish on Wednesday. Russian state TV said the handover took place in the Belarus border region. Zelenskyy said some of those freed had been held since 2022 and called this the first stage, with more to follow soon.\n\nThe deal was agreed at US-mediated talks in Abu Dhabi in November, and details were announced after a Trump-Putin call. Separately, Moscow said its forces will pause fighting during three 48-hour ceasefires over Christmas and New Year, and Zelenskyy said Kyiv supports them. Both sides are still far apart on the terms for ending the war. Watch whether the truces hold and whether the swap leads to wider talks.",
-          "source": "ABC News (Australia)",
-          "date": "2026-12-16",
-          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
-          "image": "https://live-production.wcms.abc-cdn.net.au/4cc8d60979ab446c185e0695efbe89cd?impolicy=wcms_watermark_news&cropH=665&cropW=1183&xPos=304&yPos=71&width=862&height=485&imformat=generic",
-          "credit": "Photo: ABC News",
-          "art": "people"
-        },
-        {
-          "title": "Belgium's government collapses over the 2027 budget",
-          "summary": "King Philippe accepted the resignation of Prime Minister Bart De Wever on 12 December after his five-party coalition failed to agree on the 2027 budget, Al Jazeera reports. The government must find 10 billion euros in savings by 2029, and Belgium's deficit is above 5% of its economy. Proposed health cuts and a VAT increase met opposition from unions and from the Vooruit party, whose chairman Conner Rousseau rejected De Wever's final proposal. The king asked the outgoing cabinet to handle day-to-day business.\n\nThis was De Wever's second offer to quit: the king refused the first, on 2 November, and set a 31 December deadline. As of 14 December party leaders were trying to rebuild a coalition to avoid early elections, according to Euronews-based reports. Belgium holds the record for the longest government formation, 541 days in 2010-2011. Watch whether the parties relaunch the coalition and how the caretaker government handles the budget.",
-          "source": "Al Jazeera",
-          "date": "2026-12-12",
-          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/AFP__20251002__77HB26M__v1__HighRes__DenmarkEuPoliticsDiplomacyEpc-1760063033.jpg?resize=1200%2C675",
-          "credit": "Photo: AFP / Al Jazeera",
-          "art": "city"
-        }
-      ]
+     "title": "Grenade attack in central Bogotá leaves five injured",
+     "summary": "Around 11 p.m. on Thursday 17 December, two men on a motorcycle threw an explosive device at a group of people outside a house in the Las Cruces neighborhood, at Carrera 9 and Calle 2, a few blocks from the Casa de Nariño. Five people were hurt; El Tiempo reports two are in serious condition and went into surgery at Hospital La Samaritana. Metropolitan Police commander Brig. Gen. Giovanni Cristancho called it a \"terrorist attack\". The first hypothesis is a fragmentation grenade, but police are still confirming the type of device. Blu Radio, cited by El Tiempo, says camera footage shows the attackers fled east along Calle 6. No arrests have been reported.\n\nThe motive is unknown. El Tiempo notes that earlier attacks in the area were linked to drug-gang disputes, but authorities have not said whether anyone was targeted. Watch for arrests and for the police's account of who the target was.",
+     "source": "El Tiempo",
+     "date": "2026-12-18",
+     "url": "https://www.eltiempo.com/bogota/atentado-con-granada-en-el-barrio-las-cruces-en-el-centro-de-bogota-deja-cinco-heridos-dos-hombres-en-moto-lanzaron-el-artefacto-3610277",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b24da04af930.png",
+     "credit": "Photo: El Tiempo",
+     "art": "shield"
     }
-  ],
-  "feature": {
-    "kicker": "Explain it from the start",
-    "title": "Venezuela: from disputed election to a US-backed interim government",
-    "steps": [
-      "How it began: Hugo Chávez's socialist movement took power in 1999. After him, Nicolás Maduro ruled from 2013 as the economy collapsed and millions of people left the country. On 28 July 2024, the election council declared Maduro the winner with 51% but did not publish the usual vote breakdown. The opposition published tally sheets showing Edmundo González had won, and the US, Argentina and European governments refused to recognize Maduro.",
-      "Key turning points: González left for Spain in September 2024 after an arrest warrant, and Maduro was sworn in for a third term on 10 January 2025. On 3 January 2026 the US conducted a military operation that removed Maduro, who was flown to New York to face drug, weapons and torture charges. His vice president, Delcy Rodríguez, became interim president, and Washington chose to work with her.",
-      "Where it stands: Rodríguez still governs and has authorized prisoner releases. The US has restored relations and lifted some sanctions, and its plan has three stages: stability, economic recovery, then a political transition. María Corina Machado, now a Nobel laureate, returned in October, and González came home on 3 December after more than two years away.",
-      "What each side wants: The opposition and González say he won in 2024 and want a new vote soon. Rodríguez's government says elections will come under the constitution but has set no date. The Trump administration has put access to Venezuela's oil and minerals first and has not openly pushed for near-term elections. Critics worry the stabilization stage could drag on.",
-      "What to watch next: Whether a date for elections is announced, how big Machado's planned rally becomes, and whether the government repeals the 2024 law that bars some opposition figures from running. Also watch for more prisoner releases and for how Colombia, a neighbor with a long border, deals with Caracas under its new foreign policy."
-    ],
-    "url": "https://www.cfr.org/articles/guide-maduros-capture-and-venezuelas-uncertain-future",
-    "source": "Council on Foreign Relations",
-    "art": "flag"
+   ]
   },
-  "recap": [
+  {
+   "name": "United States",
+   "items": [
     {
-      "label": "Colombia",
-      "line": "Ties with Cuba and Nicaragua cut; new spending cut signed.",
-      "art": "flag"
+     "title": "Congress overrides Trump's veto of the Epstein files bill",
+     "summary": "On Thursday 17 December, the US House voted 415 to 5 and the Senate 98 to 1 to override President Donald Trump's veto of a bill forcing the release of more files on the late sex offender Jeffrey Epstein. Euronews reports it is the first time Congress has overridden a Trump veto in his second term. Trump had vetoed the \"Epstein Files Transparency Act II\" minutes before it would have become law, calling it \"unconstitutional\" and saying it risked the privacy of survivors and would overwhelm the Justice Department. After the vote he said he had \"nothing to hide\".\n\nThe vote shows how weak Trump's position is after the Democrats' strong result in November's midterm elections: many Republicans joined the vote rather than be seen blocking the files. Files released earlier have shown Epstein's ties to many prominent people, including Trump, who denies wrongdoing. Watch what the Justice Department releases and how quickly.",
+     "source": "Euronews",
+     "date": "2026-12-18",
+     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+     "image": "https://images.euronews.com/articles/stories/10/03/99/48/1200x675_cmsv2_3f65e745-22c6-5c26-96da-840d3eef287e-10039948.jpg",
+     "credit": "Photo: Julia Demaree Nikhinson / AP via Euronews",
+     "art": "scale"
     },
     {
-      "label": "United States",
-      "line": "Trump hosts G20; Europeans press Putin on Ukraine by video.",
-      "art": "globe"
-    },
-    {
-      "label": "Europe",
-      "line": "Biggest Russia-Ukraine prisoner swap begins; Belgium's government falls.",
-      "art": "people"
+     "title": "US strike on a boat in the Caribbean kills three",
+     "summary": "The US military announced on Friday 18 December that it struck a vessel in the Caribbean and killed three people. The US Southern Command says \"confirmed intelligence\" showed the boat was involved in drug trafficking and called the dead \"narco-terrorists\", but gave no evidence. Al Jazeera says it is the fourth such strike in three weeks. It counts at least 253 people killed in boat strikes since September 2025, and at least 76 deadly strikes confirmed by the military in the Caribbean and eastern Pacific.\n\nPresident Trump says the US is in an \"armed conflict\" with drug cartels and that the strikes cut drug supply. Several Democratic lawmakers, legal scholars and human rights groups call them extrajudicial killings. Two lawsuits have been filed, one by Ecuadorian fishermen who survived a strike and one by families of two Trinidadian men killed in another. The strikes happen close to Colombia's waters and Venezuela, so watch for more of them and for any court ruling.",
+     "source": "Al Jazeera",
+     "date": "2026-12-18",
+     "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24d00b-1797574667.jpg?resize=1200%2C675",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "ship"
     }
-  ]
+   ]
+  },
+  {
+   "name": "Latin America",
+   "items": [
+    {
+     "title": "Cuba prepares for possible US air strikes as pressure grows",
+     "summary": "General Roberto Legra Sotolongo, Cuba's first deputy armed forces minister, told the National Assembly on Thursday that emergency plans have been revised in case of US air strikes. He said Cuba has held more than 1,700 local defence exercises, trained more reservists and militia, and reviewed plans to move civilians away from possible targets. Havana says US reconnaissance flights have increased since February and that Washington is trying to provoke unrest. The Pentagon declined to confirm reports of more US troops at Guantanamo Bay. Cuba's parliament called for dialogue but said it would respond \"with all our forces\" to an attack.\n\nPresident Trump has repeatedly raised military action against Cuba, and called it a \"failed nation\" at the G20 in Miami. Pressure grew after the US captured Venezuela's Nicolás Maduro in January, which cost Cuba an ally and its oil supply. Cuba is in deep economic crisis, with blackouts and shortages. On Wednesday Cuba's deputy foreign minister said no negotiations are under way but Havana is open to dialogue that respects its independence. Colombia cut ties with Cuba this week, so watch for the next US move.",
+     "source": "Al Jazeera",
+     "date": "2026-12-18",
+     "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=1200%2C675",
+     "credit": "Photo: AFP via Al Jazeera",
+     "art": "flag"
+    },
+    {
+     "title": "Mudslide in the Peruvian Andes kills at least 19",
+     "summary": "A mudslide hit Mount Aparinacu in Peru's Huancavelica region at about 6:40 p.m. on Wednesday 16 December. Deputy Defense Minister Edwin Zegarra said Thursday that 19 people had been recovered dead and 13 were missing. Peru's civil defence institute says about 40 homes were destroyed and 48 damaged. More than 300 police officers are helping the search, and rescue work was slowed by darkness and unstable ground. President Keiko Fujimori offered condolences and said a shelter has been set up.\n\nEuronews links the rain in the region to a powerful El Niño that has also caused floods in Peru and Ecuador. Officials warn another mass of mud could move, so the death toll may rise as the search continues on Friday.",
+     "source": "Euronews",
+     "date": "2026-12-18",
+     "url": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+     "image": "https://images.euronews.com/articles/stories/10/04/02/81/1200x675_cmsv2_622fe13a-620f-5754-b1d1-5e55468d86f3-10040281.jpg",
+     "credit": "Photo: Euronews",
+     "art": "drop"
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "items": [
+    {
+     "title": "Romania says it foiled Russian-linked sabotage plots",
+     "summary": "Romania's defence ministry said on Thursday 17 December, in a joint statement, that it stopped several sabotage attempts coordinated from Russia since late November, according to Al Jazeera and the AP. Targets included the Mihail Kogalniceanu airbase, which hosts NATO troops, drone and explosives factories, and energy sites in Bucharest and three counties. The ministry says Russian-linked handlers mostly recruited foreigners with money problems or addictions through Telegram, paying in cryptocurrency, and that the risk \"remains at a high level\". Russia has repeatedly denied waging a hybrid war against Europe; its spokesman Dmitry Peskov said Thursday that \"this hybrid war against our country has been going on for a long time.\"\n\nRomania shares a 614 km border with Ukraine, and its president, Nicusor Dan, calls the country a target of Russian hybrid war. In September a fire hit a state weapons maker, which Romanian intelligence blamed in October on a Russian-coordinated network. Watch for arrests and more security around the airbase.",
+     "source": "Al Jazeera",
+     "date": "2026-12-18",
+     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24910f-1797558543.jpg?resize=1200%2C675",
+     "credit": "Photo: Andreea Campeanu / Reuters via Al Jazeera",
+     "art": "shield"
+    }
+   ]
+  },
+  {
+   "name": "Asia and the Middle East",
+   "items": [
+    {
+     "title": "Tankers hit near the Strait of Hormuz as Iran announces tighter control",
+     "summary": "At least six tankers were attacked in and around the Strait of Hormuz on Wednesday and Thursday, Euronews reports, citing the UK maritime monitor UKMTO. Iran's Revolutionary Guards say the ships hit naval mines on \"unauthorised routes\" and announced \"a new phase of managing and controlling maritime traffic\". The US rejects the mine claim. One tanker, the Diamond Shine, was set on fire; no casualties were reported on it, and one seafarer was hurt near Fujairah in the UAE. Al Jazeera's live blog describes a record number of tankers hit in one day and quotes Iran's foreign minister, Abbas Araghchi, saying Iran \"will not back down\" but wants a dignified end to the war. Counts differ between outlets and these claims are not independently confirmed.\n\nThe strait carried about a fifth of the world's oil before the war, and the US has had a naval blockade on Iran since July. Qatar says it is still mediating. Watch oil prices, shipping insurance and whether talks restart.",
+     "source": "Euronews",
+     "date": "2026-12-18",
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+     "image": "https://images.euronews.com/articles/stories/10/04/00/53/1200x675_cmsv2_2dd1a7e1-a394-54c6-8f13-6292e886b266-10040053.jpg",
+     "credit": "Photo: Euronews",
+     "art": "ship"
+    },
+    {
+     "title": "India's coal mine blast death toll rises to 42",
+     "summary": "Six more bodies were recovered on Friday 18 December, bringing the death toll to 42 from Sunday's explosion at the Chinakuri No 3 mine near Asansol in West Bengal, Al Jazeera reports. Up to 60 people were trapped underground. Toxic gas and debris are slowing rescuers: carbon monoxide in some sections is more than 40 times the permitted limit, and police say gas control is about 60% done. The cause has not been officially confirmed; AFP reports a build-up of methane. The mine belongs to a Coal India subsidiary and is run with a private partner, and a union secretary says safety warnings were ignored. State authorities have announced compensation, and police have made three arrests, Euronews says.\n\nIt could be India's deadliest coal mining disaster since 1995. Unions argue that handing operations to a private company weakened safety, and the opposition wants an independent inquiry. Watch the investigation and whether more survivors are found.",
+     "source": "Al Jazeera",
+     "date": "2026-12-18",
+     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349162896730-1797319650.jpg?resize=1200%2C675",
+     "credit": "Photo: AP via Al Jazeera",
+     "art": "pin"
+    }
+   ]
+  },
+  {
+   "name": "Africa",
+   "items": [
+    {
+     "title": "Belgian police raid properties linked to Congo's president",
+     "summary": "Belgian police have searched several properties linked to DR Congo President Félix Tshisekedi as part of a money laundering investigation, Al Jazeera reports. La Libre Belgique reported that about 446 million euros ($477 million) in cash, gold and diamonds was seized in searches in October, details not disclosed until now. HLN says Monday's searches covered Brussels and two nearby provinces. It is unclear who owns the properties. The case began after NGOs from Katanga province filed a complaint in Brussels in 2025. Tshisekedi's family, several of whom are Belgian citizens, calls the reports a \"disinformation campaign for political purposes\". On Wednesday the Congolese government accused people it says work with Rwanda of spreading false information, and its media regulator suspended TV5Monde for 78 days over its coverage.\n\nTshisekedi lived in Brussels in exile before taking office in 2019. He faces a rebellion in the east led by his predecessor Joseph Kabila, an Ebola outbreak and criticism over a possible third term. Nobody has been charged in the case so far, so watch for formal charges and any Congolese response to Belgium.",
+     "source": "Al Jazeera",
+     "date": "2026-12-17",
+     "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23c21049-1797505552.jpg?resize=1200%2C675",
+     "credit": "Photo: Tingshu Wang-Pool / Getty Images via Al Jazeera",
+     "art": "court"
+    }
+   ]
+  }
+ ],
+ "feature": {
+  "kicker": "Explain it from the start",
+  "title": "The Iran war and the Strait of Hormuz",
+  "steps": [
+   "How it began: On 28 February 2026, the US and Israel struck Iran, and Iran tightened its grip on the Strait of Hormuz, the narrow sea lane that carried about a fifth of the world's oil before the war.",
+   "Turning points: A Pakistan-mediated ceasefire came in April. After talks failed, the US imposed a naval blockade on 13 April. A memorandum signed in June lifted the blockade on 18 June, but it was reinstated on 14 July after attacks on ships.",
+   "Where it stands: The blockade is still on. Ships are being hit near Hormuz almost weekly; Iran blames mines on routes it calls unauthorised, and the US rejects that. Qatar and Pakistan are still mediating.",
+   "What each side wants: Iran says it wants the war ended on all fronts, frozen assets released, oil sanctions lifted and the blockade ended, and says it will not back down. The US wants Hormuz open to shipping and keeps its pressure; Trump said on 1 December that he did not think a deal was still needed.",
+   "What to watch: Oil prices and shipping insurance, any restart of US-Iran talks through Qatar or Pakistan, and whether attacks on tankers grow into full fighting again."
+  ],
+  "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+  "source": "Wikipedia",
+  "art": "ship"
+ },
+ "recap": [
+  {
+   "label": "Colombia",
+   "line": "Senate passes fiscal rescue law; grenade attack hurts five in Bogotá.",
+   "art": "doc"
+  },
+  {
+   "label": "United States",
+   "line": "Congress overrides Epstein veto; US strikes another Caribbean boat.",
+   "art": "scale"
+  },
+  {
+   "label": "Latin America",
+   "line": "Cuba braces for US strikes; Peru mudslide kills at least 19.",
+   "art": "flag"
+  },
+  {
+   "label": "Europe",
+   "line": "Romania says it foiled Russian-linked sabotage plots.",
+   "art": "shield"
+  },
+  {
+   "label": "Asia and the Middle East",
+   "line": "Tankers hit near Hormuz; India mine blast toll reaches 42.",
+   "art": "ship"
+  },
+  {
+   "label": "Africa",
+   "line": "Belgian police raid properties tied to Congo's president.",
+   "art": "court"
+  }
+ ]
 }
