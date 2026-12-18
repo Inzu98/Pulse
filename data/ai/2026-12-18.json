@@ -1,0 +1,86 @@
+{
+  "section": "ai",
+  "edition": "2026-12-18",
+  "brief": [
+    "Ideogram's *open model* edits one thing at a time, free for businesses under US$1M.",
+    "Claude's *voice mode* now starts tasks, and dictation works on desktop in 60 languages.",
+    "InvokeAI 7 adds *layer groups*, blend modes and PSD export.",
+    "Mistral and Lovable shipped too; Lovable's first mobile app is free until year end."
+  ],
+  "groups": [
+    {
+      "name": "What's new",
+      "items": [
+        {
+          "title": "Ideogram releases 4.6 Dev, an open-weights model that changes one thing in an image at a time",
+          "summary": "Ideogram published the weights of 4.6 Dev on December 9: a 9.3-billion-parameter model that edits images from plain-language instructions and also generates from text, at up to 4096 x 4096 pixels. Ideogram says each instruction changes one thing and leaves the rest intact, and it accepts several reference images. The quantized versions (21 GB and 14 GB) fit on a single 24 GB graphics card, and ComfyUI templates are available. These are the company's own claims.\n\nThe license matters if you take client work: the weights are free for commercial use only for businesses under US$1 million in annual revenue, with a separate agreement above that. For a freelancer that likely covers you, but check whether your client qualifies. Most designers will not have a 24 GB GPU, so treat this as something to watch, or try through a ComfyUI host, rather than install.",
+          "source": "Ideogram",
+          "date": "2026-12-09",
+          "url": "https://ideogram.ai/models/4.6-dev",
+          "image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+          "credit": "Image: Ideogram",
+          "art": "wand",
+          "cover": true
+        },
+        {
+          "title": "Claude's voice mode can now start tasks, and dictation reaches desktop",
+          "summary": "On December 17 Anthropic said Claude's voice mode can start tasks such as building a presentation, writing a document or updating a spreadsheet, and you can keep talking while it works. Dictation now works in the Claude app on Mac, Windows and Linux in 60 languages (voice mode covers 50). A Quick Write feature drafts a reply from a spoken command, and Live Translate, in beta on Android and iOS, handles back-and-forth conversation across languages. Dictation is on all plans including Free; voice-triggered tasks need a paid plan (Pro, Max, Ultra or Team); Live Translate needs Pro, Max or Ultra.\n\nFor a bilingual designer, dictation in Spanish or English is a quick way to draft captions, client emails and presentation notes. Anthropic says it stores no audio and does not train on it; that is the company's claim. Live Translate is still beta, so test it before relying on it in a client call.",
+          "source": "TechCrunch",
+          "date": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+          "credit": "Image: Anthropic via TechCrunch",
+          "art": "mic"
+        },
+        {
+          "title": "Mistral releases two open-weight models, Nano and Flash 5",
+          "summary": "Mistral released Mistral Nano and Mistral Flash 5 on December 17. Flash 5 has 422 billion parameters and Nano runs on a single Nvidia H100 GPU. Mistral says Nano matches Claude Haiku 5.5 and Flash 5 matches DeepSeek's V4.1 Flash; these are the company's benchmark claims, and TechCrunch does not name a license or pricing.\n\nThis is mostly a story about open models in Europe versus China, not about image tools. For you the practical point is that capable text models you can run on private servers are getting smaller, which matters if a client does not want brand documents sent to a cloud service. Nothing to try this week.",
+          "source": "TechCrunch",
+          "date": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "art": "nodes"
+        },
+        {
+          "title": "Lovable now builds native iOS and Android apps from a prompt",
+          "summary": "Lovable, the AI app builder, announced on December 17 that it can create native mobile apps with Expo and React Native, set up accounts and a backend, and guide you through app store submission. It is on every paid plan and uses normal credits; until the end of the year a first mobile app is free, up to 20 credits once per account.\n\nFor a designer, this lowers the cost of turning a portfolio, a client's loyalty card or a small tool into a working prototype on a phone. TechCrunch notes competitors such as Replit and Rork, and warns that a flood of apps could slow app store review. Expect rough results on anything complex, and check what the client owns before publishing.",
+          "source": "TechCrunch",
+          "date": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "art": "phone"
+        }
+      ]
+    },
+    {
+      "name": "Use it in your work",
+      "intro": "Three things to try this week.",
+      "items": [
+        {
+          "title": "Build a carousel base in InvokeAI 7 with layer groups, then finish it in Photoshop",
+          "summary": "InvokeAI 7.0.0 (December 6) rewrote its canvas: layers can be nested in groups, there are 16 blend modes, Noise, Clarity, Texture and Dehaze adjustments work on layers and groups, and the canvas exports to PSD. Work now lives in projects that save as .invk files. InvokeAI's release page does not state a price or license, so check its GitHub page before relying on it for client work.\n\nTry this: generate a background and a texture on separate layers, group them, tune the blend modes until the palette matches the brand, then export PSD and set the type and layout in Photoshop or your usual app. One base file, kept in layers, makes it easy to change every slide of a carousel later.",
+          "source": "InvokeAI",
+          "date": "2026-12-06",
+          "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+          "image": "https://invoke.ai/coverimage.png",
+          "credit": "Image: InvokeAI",
+          "art": "frame"
+        },
+        {
+          "title": "Make colorway variants of a mockup by changing one thing per prompt",
+          "summary": "Ideogram 4.6 Dev is built around one-change edits: you upload a mockup, ask for a single change such as a new packaging color or a different background, and the rest should stay the same. It accepts several reference images, so a brand color chip or a texture can be one of them. It is free for commercial use below US$1 million in annual revenue but needs a GPU with about 24 GB of memory, or a ComfyUI template on a host that provides one.\n\nFor branding work, use it to show a client three colorways of one pack or poster without redrawing. Make one change per prompt and compare the results side by side. Treat the output as a presentation sketch: check the logo and type, which image models can alter.",
+          "source": "Ideogram",
+          "date": "2026-12-09",
+          "url": "https://ideogram.ai/models/4.6-dev",
+          "art": "swatches"
+        },
+        {
+          "title": "Dictate caption drafts and deck notes in Spanish or English with Claude",
+          "summary": "Claude's dictation, now on desktop and in 60 languages, is free on all plans. Quick Write turns a spoken instruction into a draft you can then shorten or change in tone. Voice-triggered tasks, such as asking for a presentation to be built, need a paid plan (Pro or above).\n\nTry this: after finishing a carousel, speak the key message of each slide, ask for three caption options per slide, then edit them in your own voice. Do the same for client email replies and for speaker notes on a deck. Read everything before sending; the drafts are a starting point, and for client-facing text you should keep the final wording yours.",
+          "source": "TechCrunch",
+          "date": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "art": "prompt"
+        }
+      ]
+    }
+  ]
+}
