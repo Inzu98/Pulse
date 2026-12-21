@@ -1,0 +1,160 @@
+{
+ "section": "daily",
+ "edition": "2026-12-21",
+ "brief": [
+  "Colombia's Congress finished the *fiscal rescue law*; it now waits for the president's signature.",
+  "The US Senate rejected Trump's pick for *ambassador to Colombia*, 54 to 44.",
+  "Drones with explosives hit three towns in *Catatumbo* in one night; three people were hurt.",
+  "Iran keeps hitting ships near *Hormuz* while the US blockade of Iranian ports continues.",
+  "Ukraine struck the *Crimea bridge* again, and Putin promised a harsher response."
+ ],
+ "groups": [
+  {
+   "name": "Colombia",
+   "items": [
+    {
+     "title": "Colombia's Congress passes the final text of the fiscal rescue and tax law",
+     "summary": "In the early hours of Monday 21 December, both chambers of Congress approved the reconciled text of the government's fiscal rescue law, according to El Tiempo. For six months in 2027 the president will be able to merge, close or split ministries, agencies and superintendencies. Personnel spending in most state bodies must fall 20% in nominal terms in 2028, and the austerity policy aims to save at least 2% of GDP by 2030. New taxes include a specific tax of 9,500 pesos per pack of cigarettes, a tax on vapes, and general VAT on liquor and wine from 1 May 2027. The wealth tax was dropped, and so were plans to cut SOAT discounts and phase out fuel subsidies. The 4x1000 financial tax stays, with half of it deductible from income tax under conditions. Finance Minister Miguel Gómez called it \"absolutely historic\".\n\nThe government says it needs the money after a year of tight budgets, and the extraordinary powers are the tool it wanted to reorganize the state. The law becomes official once President Abelardo De La Espriella signs it. Watch for the signature, for the first agencies targeted for closure or merger, and for challenges before the Constitutional Court.",
+     "source": "El Tiempo",
+     "date": "2026-12-21",
+     "url": "https://www.eltiempo.com/politica/congreso/camara-aprueba-la-conciliacion-de-la-reforma-tributaria-y-ley-de-ajuste-fiscal-que-quedo-que-cambia-y-que-se-cayo-3610829",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b22ce9a890ee.jpeg",
+     "credit": "Photo: El Tiempo",
+     "art": "doc",
+     "cover": true
+    },
+    {
+     "title": "Explosive drones hit three towns in Catatumbo in one night",
+     "summary": "On the night of Saturday 19 to Sunday 20 December, drones carrying explosives were used in three municipalities of Norte de Santander, El Tiempo reports. In Campo Dos, in Tibú, 14 explosions were counted, with no reported injuries. In El Tarra, drones carried four explosive devices toward a house, three went off and three people were hurt, according to the local Personería (the municipal ombudsman's office). In Santiago, drones were seen near the police station, so the mayor's office was evacuated as a precaution. Nobody has been officially named as responsible for the Campo Dos attack. President De La Espriella called the attackers \"narcoterrorists\" and ordered more security forces to the area.\n\nCatatumbo, on the border with Venezuela, has long been fought over by armed groups. El Tiempo notes recent clashes in Campo Dos between the ELN and the FARC dissident Front 33, and a human rights defender says both have used explosive drones in the last two years. Civilians are caught in the middle. Watch whether the army names those responsible and whether more families leave the area.",
+     "source": "El Tiempo",
+     "date": "2026-12-20",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/alerta-maxima-en-tibu-el-tarra-y-santiago-tras-noche-de-terror-por-14-explosiones-con-drones-en-el-catatumbo-3610745",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/16/6aaac98b443a0.r_d.173-364-0.jpeg",
+     "credit": "Photo: El Tiempo",
+     "art": "shield"
+    }
+   ]
+  },
+  {
+   "name": "United States",
+   "items": [
+    {
+     "title": "US Senate passes bills to tighten AI chip exports to China",
+     "summary": "Early on Sunday 20 December, before leaving for the year, the US Senate passed three chip export bills without objection, so there was no recorded vote, Al Jazeera reports. The Chip Security Act would require exported chips to have location tracking or similar safeguards. The AI Overwatch Act would tighten limits on advanced AI chip sales to China and other countries. The MATCH Act would have agencies work with allies to keep chipmaking equipment away from countries of concern. The House is expected to approve similar legislation on Monday. The article does not say whether President Trump supports them.\n\nThe push follows reports that Nvidia's most advanced chips reached China despite US limits, and a widening congressional investigation into how the Trump administration handled exports. Commerce Secretary Howard Lutnick was questioned by senators and, per Al Jazeera, declined to take responsibility. This is the US-China tech rivalry reaching Congress. Watch the House vote and whether Trump signs.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "chip"
+    },
+    {
+     "title": "US Senate rejects Trump's nominee for ambassador to Colombia",
+     "summary": "Early on Sunday 20 December the US Senate voted 54 to 44 against Nate Morris, a Kentucky businessman nominated by President Trump as ambassador to Colombia, El Tiempo reports. Seven Republicans joined the Democrats: Thom Tillis, Susan Collins, Lisa Murkowski, John Curtis, Joni Ernst, Shelley Moore Capito and Roger Wicker. Tillis questioned Morris's diplomatic experience, his attacks on Senator Mitch McConnell and his remarks about the 6 January 2021 Capitol riot. Morris accepted the result and thanked Trump.\n\nColombia has had no confirmed US ambassador for more than four and a half years, and a chargé d'affaires runs the embassy. The Senate holds only procedural sessions until 3 January, when the new Congress starts with a Democratic majority, so a new nominee will probably need Democratic votes. Watch whether Trump renominates Morris or picks someone else.",
+     "source": "El Tiempo",
+     "date": "2026-12-20",
+     "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/senado-de-estados-unidos-rechaza-nombramiento-de-nate-morris-como-embajador-en-colombia-en-duro-reves-para-donald-trump-3610730",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/05/6a7331d09f212.r_d.684-332-0.png",
+     "credit": "Photo: El Tiempo",
+     "art": "flag"
+    }
+   ]
+  },
+  {
+   "name": "Latin America",
+   "items": [
+    {
+     "title": "Ecuador floods linked to El Niño kill 19 in Manabí province",
+     "summary": "The death toll from floods in Ecuador's coastal Manabí province has risen to 19, with one person missing in San Vicente, Al Jazeera reports on Monday 21 December. Six people died in San Vicente in a downpour on 5 December and three in Manta, which had 14 hours of rain. The armed forces rescued 55 people by helicopter. Authorities declared an emergency in San Vicente and a national state of emergency on Sunday. The European Union pledged about 1.3 million dollars for food, drinking water and sanitation.\n\nEl Niño is a periodic warming of the Pacific that changes rain patterns across the region. Al Jazeera says violent weather tied to this strong El Niño has killed at least 85 people in Ecuador since late August. Colombia's own energy planners are also watching the weather: El Tiempo is running pieces on possible power rationing in 2027. Watch for more rain and the cost of rebuilding.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "drop"
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "items": [
+    {
+     "title": "Ukraine hits the Crimea bridge again as holiday ceasefires near",
+     "summary": "Train traffic was partly restored on the Crimean Bridge on Monday 21 December, more than a day after it was halted by a new Ukrainian attack, Euronews reports. Sergei Aksyonov, the Moscow-installed head of Crimea, said Ukraine fired more than 200 drones and missiles at it. Ukraine's army confirmed a \"mass attack by drones\" and says it hit an arch, a support pillar and railway tracks. Ukraine also hit the bridge on Friday 19 December. Reporters could not verify the damage, and Russia restricts images of strike damage. Vladimir Putin called the targets \"exclusively civilian\" and promised \"much more painful\" attacks in response.\n\nThe 19-km bridge links Russia to Crimea, which it seized in 2014, and is a key supply route. Its road span fell in strikes in November, so only trains cross. The US has mediated three-day ceasefires for 24 to 26 December, New Year, and 6 to 8 January. Watch whether they hold and whether the bridge reopens.",
+     "source": "Euronews",
+     "date": "2026-12-21",
+     "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+     "image": "https://images.euronews.com/articles/stories/10/04/29/64/1200x675_cmsv2_65cbbdf6-968c-5231-b5d4-b43fa90592eb-10042964.jpg",
+     "credit": "Photo: Euronews",
+     "art": "flag"
+    }
+   ]
+  },
+  {
+   "name": "Asia and the Middle East",
+   "items": [
+    {
+     "title": "Two more ships hit near Hormuz as Iran and the US stay locked in a standoff",
+     "summary": "A tanker and a bulk carrier caught fire after being hit by projectiles in the Strait of Hormuz on Sunday 20 December, the UK maritime agency UKMTO said. The tanker's fire was put out and no casualties were reported. Iran's Revolutionary Guard said it struck four vessels on Saturday and at least eight on Thursday, its highest daily number since the war began. US Central Command says it keeps an \"ironclad blockade\" of Iran and has redirected 174 commercial ships. Secretary of State Marco Rubio said the US is no closer to a deal. Iran's foreign minister Abbas Araghchi said \"no one in Iran will kneel\".\n\nThe war began on 28 February with a US-Israeli attack on Iran. Hormuz carries a large share of the world's oil, so each strike pushes up fuel and shipping costs. Iran has announced gas rationing and shorter office hours at home. Separately, the US Senate blocked a 1.15 trillion dollar defense bill on Sunday because most Democrats wanted limits on military action against Iran. Watch for a deal, and for more ship attacks.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+     "credit": "Photo: ISNA via AFP / Al Jazeera",
+     "art": "ship"
+    },
+    {
+     "title": "China reports three MERS cases in Xinjiang, one fatal",
+     "summary": "China told the World Health Organization of three lab-confirmed MERS cases in Urumqi, the capital of Xinjiang, and the WHO published its statement on Sunday 20 December, Al Jazeera reports. A 79-year-old woman died. A 54-year-old man and an 83-year-old woman are in hospital. All three are over 50 with other health conditions, and none are health workers. The WHO says no link between the cases has been found, no further cases have been detected, and the source of infection is unknown. None of the patients had contact with camels or known MERS patients.\n\nMERS is a coronavirus that usually passes from camels to people, mostly in the Middle East, and spreads poorly between people. Since 2012 the WHO has recorded 2,649 cases and 967 deaths worldwide. China's last case was imported in 2015. The WHO rates the global risk as moderate. Watch for new cases or a confirmed source.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b28c8e5b4-1797834981.jpg?resize=1920%2C1440",
+     "credit": "Photo: Getty Images via Al Jazeera",
+     "art": "pulse"
+    }
+   ]
+  }
+ ],
+ "feature": {
+  "kicker": "Explain it from the start",
+  "title": "Climate and energy: why the world still burns fossil fuels",
+  "steps": [
+   "How it began: in 1992 countries signed the UN climate treaty. Burning coal, oil and gas releases gases that warm the planet, and talks have been about who cuts, how fast, and who pays.",
+   "Key turning points: the 2015 Paris Agreement set a goal of holding warming well below 2 degrees C. At COP28 in 2023, countries first agreed on \"transitioning away from fossil fuels\".",
+   "Where it stands: COP31 in Antalya (November 2026) ran a record 50 hours over. The main text, which did not mention fossil fuels, was rejected by at least 32 countries.",
+   "What each side wants: the EU and many vulnerable states want clear fossil fuel language and more money for adaptation. Oil-producing economies resist limits. About 80 nations back a Turkish goal of electricity at 35% of final energy by 2035.",
+   "What to watch: COP32 in Ethiopia in November 2027, talks in Bonn on a just transition fund, and how the Iran war and Hormuz shipping attacks affect energy prices and security."
+  ],
+  "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-",
+  "source": "Carbon Brief",
+  "art": "leaf"
+ },
+ "recap": [
+  {
+   "label": "Colombia",
+   "line": "Congress finishes the fiscal rescue law; drones hit Catatumbo.",
+   "art": "ballot"
+  },
+  {
+   "label": "United States",
+   "line": "Senate tightens chip exports and rejects Colombia ambassador pick.",
+   "art": "chip"
+  },
+  {
+   "label": "Latin America",
+   "line": "El Niño floods in Ecuador kill 19.",
+   "art": "drop"
+  },
+  {
+   "label": "Europe",
+   "line": "Ukraine hits Crimea bridge again; holiday truces loom.",
+   "art": "flag"
+  },
+  {
+   "label": "Asia and the Middle East",
+   "line": "Ships hit near Hormuz; China reports three MERS cases.",
+   "art": "ship"
+  }
+ ]
+}

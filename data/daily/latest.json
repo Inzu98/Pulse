@@ -1,35 +1,35 @@
 {
  "section": "daily",
- "edition": "2026-12-18",
+ "edition": "2026-12-21",
  "brief": [
-  "Colombia's Senate passed the *fiscal rescue law*, which now goes back to the House.",
-  "Congress overrode Trump's veto, forcing the release of more *Epstein files*.",
-  "Tankers keep getting hit near *Hormuz* as Iran tightens control and Qatar mediates.",
-  "Cuba is preparing for possible *US air strikes*, and the US struck another Caribbean boat.",
-  "Romania says it foiled *Russian-linked sabotage* aimed at a NATO airbase."
+  "Colombia's Congress finished the *fiscal rescue law*; it now waits for the president's signature.",
+  "The US Senate rejected Trump's pick for *ambassador to Colombia*, 54 to 44.",
+  "Drones with explosives hit three towns in *Catatumbo* in one night; three people were hurt.",
+  "Iran keeps hitting ships near *Hormuz* while the US blockade of Iranian ports continues.",
+  "Ukraine struck the *Crimea bridge* again, and Putin promised a harsher response."
  ],
  "groups": [
   {
    "name": "Colombia",
    "items": [
     {
-     "title": "Colombia's Senate approves the government's fiscal rescue and tax law",
-     "summary": "Early on Friday 18 December, after a debate of more than 15 hours, the Senate approved the government's \"fiscal rescue\" law by 56 votes to 24. According to El Tiempo, 148 of the 161 articles in the original proposal passed, 13 were dropped and 18 new ones were added. The law gives President Abelardo De La Espriella extraordinary powers for six months to reorganize state agencies, and cuts personnel spending by 20% and service contracts by 50%. It also adds taxes on liquor, beer and energy consumption. The proposed 19% VAT on cultural and sporting events was removed. Finance Minister Miguel Gómez Martínez said there is no firm revenue estimate yet and one will come in the coming days.\n\nThe government needs the money after a year of spending cuts, and the powers are what the president said he lacked to make \"the real big cut\". The House of Representatives still has to finish its vote. If the two chambers' texts differ, a conciliation committee must merge them before the president can sign, and El Tiempo cites 21 December as the deadline. Watch whether the House simply adopts the Senate text, and which agencies are reorganized first.",
+     "title": "Colombia's Congress passes the final text of the fiscal rescue and tax law",
+     "summary": "In the early hours of Monday 21 December, both chambers of Congress approved the reconciled text of the government's fiscal rescue law, according to El Tiempo. For six months in 2027 the president will be able to merge, close or split ministries, agencies and superintendencies. Personnel spending in most state bodies must fall 20% in nominal terms in 2028, and the austerity policy aims to save at least 2% of GDP by 2030. New taxes include a specific tax of 9,500 pesos per pack of cigarettes, a tax on vapes, and general VAT on liquor and wine from 1 May 2027. The wealth tax was dropped, and so were plans to cut SOAT discounts and phase out fuel subsidies. The 4x1000 financial tax stays, with half of it deductible from income tax under conditions. Finance Minister Miguel Gómez called it \"absolutely historic\".\n\nThe government says it needs the money after a year of tight budgets, and the extraordinary powers are the tool it wanted to reorganize the state. The law becomes official once President Abelardo De La Espriella signs it. Watch for the signature, for the first agencies targeted for closure or merger, and for challenges before the Constitutional Court.",
      "source": "El Tiempo",
-     "date": "2026-12-18",
-     "url": "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3610276",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/15/6b21dec3c81b7.jpeg",
+     "date": "2026-12-21",
+     "url": "https://www.eltiempo.com/politica/congreso/camara-aprueba-la-conciliacion-de-la-reforma-tributaria-y-ley-de-ajuste-fiscal-que-quedo-que-cambia-y-que-se-cayo-3610829",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b22ce9a890ee.jpeg",
      "credit": "Photo: El Tiempo",
      "art": "doc",
      "cover": true
     },
     {
-     "title": "Grenade attack in central Bogotá leaves five injured",
-     "summary": "Around 11 p.m. on Thursday 17 December, two men on a motorcycle threw an explosive device at a group of people outside a house in the Las Cruces neighborhood, at Carrera 9 and Calle 2, a few blocks from the Casa de Nariño. Five people were hurt; El Tiempo reports two are in serious condition and went into surgery at Hospital La Samaritana. Metropolitan Police commander Brig. Gen. Giovanni Cristancho called it a \"terrorist attack\". The first hypothesis is a fragmentation grenade, but police are still confirming the type of device. Blu Radio, cited by El Tiempo, says camera footage shows the attackers fled east along Calle 6. No arrests have been reported.\n\nThe motive is unknown. El Tiempo notes that earlier attacks in the area were linked to drug-gang disputes, but authorities have not said whether anyone was targeted. Watch for arrests and for the police's account of who the target was.",
+     "title": "Explosive drones hit three towns in Catatumbo in one night",
+     "summary": "On the night of Saturday 19 to Sunday 20 December, drones carrying explosives were used in three municipalities of Norte de Santander, El Tiempo reports. In Campo Dos, in Tibú, 14 explosions were counted, with no reported injuries. In El Tarra, drones carried four explosive devices toward a house, three went off and three people were hurt, according to the local Personería (the municipal ombudsman's office). In Santiago, drones were seen near the police station, so the mayor's office was evacuated as a precaution. Nobody has been officially named as responsible for the Campo Dos attack. President De La Espriella called the attackers \"narcoterrorists\" and ordered more security forces to the area.\n\nCatatumbo, on the border with Venezuela, has long been fought over by armed groups. El Tiempo notes recent clashes in Campo Dos between the ELN and the FARC dissident Front 33, and a human rights defender says both have used explosive drones in the last two years. Civilians are caught in the middle. Watch whether the army names those responsible and whether more families leave the area.",
      "source": "El Tiempo",
-     "date": "2026-12-18",
-     "url": "https://www.eltiempo.com/bogota/atentado-con-granada-en-el-barrio-las-cruces-en-el-centro-de-bogota-deja-cinco-heridos-dos-hombres-en-moto-lanzaron-el-artefacto-3610277",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b24da04af930.png",
+     "date": "2026-12-20",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/alerta-maxima-en-tibu-el-tarra-y-santiago-tras-noche-de-terror-por-14-explosiones-con-drones-en-el-catatumbo-3610745",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/16/6aaac98b443a0.r_d.173-364-0.jpeg",
      "credit": "Photo: El Tiempo",
      "art": "shield"
     }
@@ -39,24 +39,24 @@
    "name": "United States",
    "items": [
     {
-     "title": "Congress overrides Trump's veto of the Epstein files bill",
-     "summary": "On Thursday 17 December, the US House voted 415 to 5 and the Senate 98 to 1 to override President Donald Trump's veto of a bill forcing the release of more files on the late sex offender Jeffrey Epstein. Euronews reports it is the first time Congress has overridden a Trump veto in his second term. Trump had vetoed the \"Epstein Files Transparency Act II\" minutes before it would have become law, calling it \"unconstitutional\" and saying it risked the privacy of survivors and would overwhelm the Justice Department. After the vote he said he had \"nothing to hide\".\n\nThe vote shows how weak Trump's position is after the Democrats' strong result in November's midterm elections: many Republicans joined the vote rather than be seen blocking the files. Files released earlier have shown Epstein's ties to many prominent people, including Trump, who denies wrongdoing. Watch what the Justice Department releases and how quickly.",
-     "source": "Euronews",
-     "date": "2026-12-18",
-     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
-     "image": "https://images.euronews.com/articles/stories/10/03/99/48/1200x675_cmsv2_3f65e745-22c6-5c26-96da-840d3eef287e-10039948.jpg",
-     "credit": "Photo: Julia Demaree Nikhinson / AP via Euronews",
-     "art": "scale"
+     "title": "US Senate passes bills to tighten AI chip exports to China",
+     "summary": "Early on Sunday 20 December, before leaving for the year, the US Senate passed three chip export bills without objection, so there was no recorded vote, Al Jazeera reports. The Chip Security Act would require exported chips to have location tracking or similar safeguards. The AI Overwatch Act would tighten limits on advanced AI chip sales to China and other countries. The MATCH Act would have agencies work with allies to keep chipmaking equipment away from countries of concern. The House is expected to approve similar legislation on Monday. The article does not say whether President Trump supports them.\n\nThe push follows reports that Nvidia's most advanced chips reached China despite US limits, and a widening congressional investigation into how the Trump administration handled exports. Commerce Secretary Howard Lutnick was questioned by senators and, per Al Jazeera, declined to take responsibility. This is the US-China tech rivalry reaching Congress. Watch the House vote and whether Trump signs.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+     "credit": "Photo: Reuters via Al Jazeera",
+     "art": "chip"
     },
     {
-     "title": "US strike on a boat in the Caribbean kills three",
-     "summary": "The US military announced on Friday 18 December that it struck a vessel in the Caribbean and killed three people. The US Southern Command says \"confirmed intelligence\" showed the boat was involved in drug trafficking and called the dead \"narco-terrorists\", but gave no evidence. Al Jazeera says it is the fourth such strike in three weeks. It counts at least 253 people killed in boat strikes since September 2025, and at least 76 deadly strikes confirmed by the military in the Caribbean and eastern Pacific.\n\nPresident Trump says the US is in an \"armed conflict\" with drug cartels and that the strikes cut drug supply. Several Democratic lawmakers, legal scholars and human rights groups call them extrajudicial killings. Two lawsuits have been filed, one by Ecuadorian fishermen who survived a strike and one by families of two Trinidadian men killed in another. The strikes happen close to Colombia's waters and Venezuela, so watch for more of them and for any court ruling.",
-     "source": "Al Jazeera",
-     "date": "2026-12-18",
-     "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24d00b-1797574667.jpg?resize=1200%2C675",
-     "credit": "Photo: Reuters via Al Jazeera",
-     "art": "ship"
+     "title": "US Senate rejects Trump's nominee for ambassador to Colombia",
+     "summary": "Early on Sunday 20 December the US Senate voted 54 to 44 against Nate Morris, a Kentucky businessman nominated by President Trump as ambassador to Colombia, El Tiempo reports. Seven Republicans joined the Democrats: Thom Tillis, Susan Collins, Lisa Murkowski, John Curtis, Joni Ernst, Shelley Moore Capito and Roger Wicker. Tillis questioned Morris's diplomatic experience, his attacks on Senator Mitch McConnell and his remarks about the 6 January 2021 Capitol riot. Morris accepted the result and thanked Trump.\n\nColombia has had no confirmed US ambassador for more than four and a half years, and a chargé d'affaires runs the embassy. The Senate holds only procedural sessions until 3 January, when the new Congress starts with a Democratic majority, so a new nominee will probably need Democratic votes. Watch whether Trump renominates Morris or picks someone else.",
+     "source": "El Tiempo",
+     "date": "2026-12-20",
+     "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/senado-de-estados-unidos-rechaza-nombramiento-de-nate-morris-como-embajador-en-colombia-en-duro-reves-para-donald-trump-3610730",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/05/6a7331d09f212.r_d.684-332-0.png",
+     "credit": "Photo: El Tiempo",
+     "art": "flag"
     }
    ]
   },
@@ -64,23 +64,13 @@
    "name": "Latin America",
    "items": [
     {
-     "title": "Cuba prepares for possible US air strikes as pressure grows",
-     "summary": "General Roberto Legra Sotolongo, Cuba's first deputy armed forces minister, told the National Assembly on Thursday that emergency plans have been revised in case of US air strikes. He said Cuba has held more than 1,700 local defence exercises, trained more reservists and militia, and reviewed plans to move civilians away from possible targets. Havana says US reconnaissance flights have increased since February and that Washington is trying to provoke unrest. The Pentagon declined to confirm reports of more US troops at Guantanamo Bay. Cuba's parliament called for dialogue but said it would respond \"with all our forces\" to an attack.\n\nPresident Trump has repeatedly raised military action against Cuba, and called it a \"failed nation\" at the G20 in Miami. Pressure grew after the US captured Venezuela's Nicolás Maduro in January, which cost Cuba an ally and its oil supply. Cuba is in deep economic crisis, with blackouts and shortages. On Wednesday Cuba's deputy foreign minister said no negotiations are under way but Havana is open to dialogue that respects its independence. Colombia cut ties with Cuba this week, so watch for the next US move.",
+     "title": "Ecuador floods linked to El Niño kill 19 in Manabí province",
+     "summary": "The death toll from floods in Ecuador's coastal Manabí province has risen to 19, with one person missing in San Vicente, Al Jazeera reports on Monday 21 December. Six people died in San Vicente in a downpour on 5 December and three in Manta, which had 14 hours of rain. The armed forces rescued 55 people by helicopter. Authorities declared an emergency in San Vicente and a national state of emergency on Sunday. The European Union pledged about 1.3 million dollars for food, drinking water and sanitation.\n\nEl Niño is a periodic warming of the Pacific that changes rain patterns across the region. Al Jazeera says violent weather tied to this strong El Niño has killed at least 85 people in Ecuador since late August. Colombia's own energy planners are also watching the weather: El Tiempo is running pieces on possible power rationing in 2027. Watch for more rain and the cost of rebuilding.",
      "source": "Al Jazeera",
-     "date": "2026-12-18",
-     "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=1200%2C675",
-     "credit": "Photo: AFP via Al Jazeera",
-     "art": "flag"
-    },
-    {
-     "title": "Mudslide in the Peruvian Andes kills at least 19",
-     "summary": "A mudslide hit Mount Aparinacu in Peru's Huancavelica region at about 6:40 p.m. on Wednesday 16 December. Deputy Defense Minister Edwin Zegarra said Thursday that 19 people had been recovered dead and 13 were missing. Peru's civil defence institute says about 40 homes were destroyed and 48 damaged. More than 300 police officers are helping the search, and rescue work was slowed by darkness and unstable ground. President Keiko Fujimori offered condolences and said a shelter has been set up.\n\nEuronews links the rain in the region to a powerful El Niño that has also caused floods in Peru and Ecuador. Officials warn another mass of mud could move, so the death toll may rise as the search continues on Friday.",
-     "source": "Euronews",
-     "date": "2026-12-18",
-     "url": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
-     "image": "https://images.euronews.com/articles/stories/10/04/02/81/1200x675_cmsv2_622fe13a-620f-5754-b1d1-5e55468d86f3-10040281.jpg",
-     "credit": "Photo: Euronews",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
+     "credit": "Photo: Reuters via Al Jazeera",
      "art": "drop"
     }
    ]
@@ -89,14 +79,14 @@
    "name": "Europe",
    "items": [
     {
-     "title": "Romania says it foiled Russian-linked sabotage plots",
-     "summary": "Romania's defence ministry said on Thursday 17 December, in a joint statement, that it stopped several sabotage attempts coordinated from Russia since late November, according to Al Jazeera and the AP. Targets included the Mihail Kogalniceanu airbase, which hosts NATO troops, drone and explosives factories, and energy sites in Bucharest and three counties. The ministry says Russian-linked handlers mostly recruited foreigners with money problems or addictions through Telegram, paying in cryptocurrency, and that the risk \"remains at a high level\". Russia has repeatedly denied waging a hybrid war against Europe; its spokesman Dmitry Peskov said Thursday that \"this hybrid war against our country has been going on for a long time.\"\n\nRomania shares a 614 km border with Ukraine, and its president, Nicusor Dan, calls the country a target of Russian hybrid war. In September a fire hit a state weapons maker, which Romanian intelligence blamed in October on a Russian-coordinated network. Watch for arrests and more security around the airbase.",
-     "source": "Al Jazeera",
-     "date": "2026-12-18",
-     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24910f-1797558543.jpg?resize=1200%2C675",
-     "credit": "Photo: Andreea Campeanu / Reuters via Al Jazeera",
-     "art": "shield"
+     "title": "Ukraine hits the Crimea bridge again as holiday ceasefires near",
+     "summary": "Train traffic was partly restored on the Crimean Bridge on Monday 21 December, more than a day after it was halted by a new Ukrainian attack, Euronews reports. Sergei Aksyonov, the Moscow-installed head of Crimea, said Ukraine fired more than 200 drones and missiles at it. Ukraine's army confirmed a \"mass attack by drones\" and says it hit an arch, a support pillar and railway tracks. Ukraine also hit the bridge on Friday 19 December. Reporters could not verify the damage, and Russia restricts images of strike damage. Vladimir Putin called the targets \"exclusively civilian\" and promised \"much more painful\" attacks in response.\n\nThe 19-km bridge links Russia to Crimea, which it seized in 2014, and is a key supply route. Its road span fell in strikes in November, so only trains cross. The US has mediated three-day ceasefires for 24 to 26 December, New Year, and 6 to 8 January. Watch whether they hold and whether the bridge reopens.",
+     "source": "Euronews",
+     "date": "2026-12-21",
+     "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+     "image": "https://images.euronews.com/articles/stories/10/04/29/64/1200x675_cmsv2_65cbbdf6-968c-5231-b5d4-b43fa90592eb-10042964.jpg",
+     "credit": "Photo: Euronews",
+     "art": "flag"
     }
    ]
   },
@@ -104,87 +94,67 @@
    "name": "Asia and the Middle East",
    "items": [
     {
-     "title": "Tankers hit near the Strait of Hormuz as Iran announces tighter control",
-     "summary": "At least six tankers were attacked in and around the Strait of Hormuz on Wednesday and Thursday, Euronews reports, citing the UK maritime monitor UKMTO. Iran's Revolutionary Guards say the ships hit naval mines on \"unauthorised routes\" and announced \"a new phase of managing and controlling maritime traffic\". The US rejects the mine claim. One tanker, the Diamond Shine, was set on fire; no casualties were reported on it, and one seafarer was hurt near Fujairah in the UAE. Al Jazeera's live blog describes a record number of tankers hit in one day and quotes Iran's foreign minister, Abbas Araghchi, saying Iran \"will not back down\" but wants a dignified end to the war. Counts differ between outlets and these claims are not independently confirmed.\n\nThe strait carried about a fifth of the world's oil before the war, and the US has had a naval blockade on Iran since July. Qatar says it is still mediating. Watch oil prices, shipping insurance and whether talks restart.",
-     "source": "Euronews",
-     "date": "2026-12-18",
-     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-     "image": "https://images.euronews.com/articles/stories/10/04/00/53/1200x675_cmsv2_2dd1a7e1-a394-54c6-8f13-6292e886b266-10040053.jpg",
-     "credit": "Photo: Euronews",
+     "title": "Two more ships hit near Hormuz as Iran and the US stay locked in a standoff",
+     "summary": "A tanker and a bulk carrier caught fire after being hit by projectiles in the Strait of Hormuz on Sunday 20 December, the UK maritime agency UKMTO said. The tanker's fire was put out and no casualties were reported. Iran's Revolutionary Guard said it struck four vessels on Saturday and at least eight on Thursday, its highest daily number since the war began. US Central Command says it keeps an \"ironclad blockade\" of Iran and has redirected 174 commercial ships. Secretary of State Marco Rubio said the US is no closer to a deal. Iran's foreign minister Abbas Araghchi said \"no one in Iran will kneel\".\n\nThe war began on 28 February with a US-Israeli attack on Iran. Hormuz carries a large share of the world's oil, so each strike pushes up fuel and shipping costs. Iran has announced gas rationing and shorter office hours at home. Separately, the US Senate blocked a 1.15 trillion dollar defense bill on Sunday because most Democrats wanted limits on military action against Iran. Watch for a deal, and for more ship attacks.",
+     "source": "Al Jazeera",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+     "credit": "Photo: ISNA via AFP / Al Jazeera",
      "art": "ship"
     },
     {
-     "title": "India's coal mine blast death toll rises to 42",
-     "summary": "Six more bodies were recovered on Friday 18 December, bringing the death toll to 42 from Sunday's explosion at the Chinakuri No 3 mine near Asansol in West Bengal, Al Jazeera reports. Up to 60 people were trapped underground. Toxic gas and debris are slowing rescuers: carbon monoxide in some sections is more than 40 times the permitted limit, and police say gas control is about 60% done. The cause has not been officially confirmed; AFP reports a build-up of methane. The mine belongs to a Coal India subsidiary and is run with a private partner, and a union secretary says safety warnings were ignored. State authorities have announced compensation, and police have made three arrests, Euronews says.\n\nIt could be India's deadliest coal mining disaster since 1995. Unions argue that handing operations to a private company weakened safety, and the opposition wants an independent inquiry. Watch the investigation and whether more survivors are found.",
+     "title": "China reports three MERS cases in Xinjiang, one fatal",
+     "summary": "China told the World Health Organization of three lab-confirmed MERS cases in Urumqi, the capital of Xinjiang, and the WHO published its statement on Sunday 20 December, Al Jazeera reports. A 79-year-old woman died. A 54-year-old man and an 83-year-old woman are in hospital. All three are over 50 with other health conditions, and none are health workers. The WHO says no link between the cases has been found, no further cases have been detected, and the source of infection is unknown. None of the patients had contact with camels or known MERS patients.\n\nMERS is a coronavirus that usually passes from camels to people, mostly in the Middle East, and spreads poorly between people. Since 2012 the WHO has recorded 2,649 cases and 967 deaths worldwide. China's last case was imported in 2015. The WHO rates the global risk as moderate. Watch for new cases or a confirmed source.",
      "source": "Al Jazeera",
-     "date": "2026-12-18",
-     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349162896730-1797319650.jpg?resize=1200%2C675",
-     "credit": "Photo: AP via Al Jazeera",
-     "art": "pin"
-    }
-   ]
-  },
-  {
-   "name": "Africa",
-   "items": [
-    {
-     "title": "Belgian police raid properties linked to Congo's president",
-     "summary": "Belgian police have searched several properties linked to DR Congo President Félix Tshisekedi as part of a money laundering investigation, Al Jazeera reports. La Libre Belgique reported that about 446 million euros ($477 million) in cash, gold and diamonds was seized in searches in October, details not disclosed until now. HLN says Monday's searches covered Brussels and two nearby provinces. It is unclear who owns the properties. The case began after NGOs from Katanga province filed a complaint in Brussels in 2025. Tshisekedi's family, several of whom are Belgian citizens, calls the reports a \"disinformation campaign for political purposes\". On Wednesday the Congolese government accused people it says work with Rwanda of spreading false information, and its media regulator suspended TV5Monde for 78 days over its coverage.\n\nTshisekedi lived in Brussels in exile before taking office in 2019. He faces a rebellion in the east led by his predecessor Joseph Kabila, an Ebola outbreak and criticism over a possible third term. Nobody has been charged in the case so far, so watch for formal charges and any Congolese response to Belgium.",
-     "source": "Al Jazeera",
-     "date": "2026-12-17",
-     "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23c21049-1797505552.jpg?resize=1200%2C675",
-     "credit": "Photo: Tingshu Wang-Pool / Getty Images via Al Jazeera",
-     "art": "court"
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b28c8e5b4-1797834981.jpg?resize=1920%2C1440",
+     "credit": "Photo: Getty Images via Al Jazeera",
+     "art": "pulse"
     }
    ]
   }
  ],
  "feature": {
   "kicker": "Explain it from the start",
-  "title": "The Iran war and the Strait of Hormuz",
+  "title": "Climate and energy: why the world still burns fossil fuels",
   "steps": [
-   "How it began: On 28 February 2026, the US and Israel struck Iran, and Iran tightened its grip on the Strait of Hormuz, the narrow sea lane that carried about a fifth of the world's oil before the war.",
-   "Turning points: A Pakistan-mediated ceasefire came in April. After talks failed, the US imposed a naval blockade on 13 April. A memorandum signed in June lifted the blockade on 18 June, but it was reinstated on 14 July after attacks on ships.",
-   "Where it stands: The blockade is still on. Ships are being hit near Hormuz almost weekly; Iran blames mines on routes it calls unauthorised, and the US rejects that. Qatar and Pakistan are still mediating.",
-   "What each side wants: Iran says it wants the war ended on all fronts, frozen assets released, oil sanctions lifted and the blockade ended, and says it will not back down. The US wants Hormuz open to shipping and keeps its pressure; Trump said on 1 December that he did not think a deal was still needed.",
-   "What to watch: Oil prices and shipping insurance, any restart of US-Iran talks through Qatar or Pakistan, and whether attacks on tankers grow into full fighting again."
+   "How it began: in 1992 countries signed the UN climate treaty. Burning coal, oil and gas releases gases that warm the planet, and talks have been about who cuts, how fast, and who pays.",
+   "Key turning points: the 2015 Paris Agreement set a goal of holding warming well below 2 degrees C. At COP28 in 2023, countries first agreed on \"transitioning away from fossil fuels\".",
+   "Where it stands: COP31 in Antalya (November 2026) ran a record 50 hours over. The main text, which did not mention fossil fuels, was rejected by at least 32 countries.",
+   "What each side wants: the EU and many vulnerable states want clear fossil fuel language and more money for adaptation. Oil-producing economies resist limits. About 80 nations back a Turkish goal of electricity at 35% of final energy by 2035.",
+   "What to watch: COP32 in Ethiopia in November 2027, talks in Bonn on a just transition fund, and how the Iran war and Hormuz shipping attacks affect energy prices and security."
   ],
-  "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
-  "source": "Wikipedia",
-  "art": "ship"
+  "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-",
+  "source": "Carbon Brief",
+  "art": "leaf"
  },
  "recap": [
   {
    "label": "Colombia",
-   "line": "Senate passes fiscal rescue law; grenade attack hurts five in Bogotá.",
-   "art": "doc"
+   "line": "Congress finishes the fiscal rescue law; drones hit Catatumbo.",
+   "art": "ballot"
   },
   {
    "label": "United States",
-   "line": "Congress overrides Epstein veto; US strikes another Caribbean boat.",
-   "art": "scale"
+   "line": "Senate tightens chip exports and rejects Colombia ambassador pick.",
+   "art": "chip"
   },
   {
    "label": "Latin America",
-   "line": "Cuba braces for US strikes; Peru mudslide kills at least 19.",
-   "art": "flag"
+   "line": "El Niño floods in Ecuador kill 19.",
+   "art": "drop"
   },
   {
    "label": "Europe",
-   "line": "Romania says it foiled Russian-linked sabotage plots.",
-   "art": "shield"
+   "line": "Ukraine hits Crimea bridge again; holiday truces loom.",
+   "art": "flag"
   },
   {
    "label": "Asia and the Middle East",
-   "line": "Tankers hit near Hormuz; India mine blast toll reaches 42.",
+   "line": "Ships hit near Hormuz; China reports three MERS cases.",
    "art": "ship"
-  },
-  {
-   "label": "Africa",
-   "line": "Belgian police raid properties tied to Congo's president.",
-   "art": "court"
   }
  ]
 }
