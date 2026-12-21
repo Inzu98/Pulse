@@ -1,0 +1,80 @@
+{
+  "section": "reading",
+  "edition": "2026-12-21",
+  "brief": [
+    "This week's world topic is *negotiation*: Getting to Yes in 240 pages.",
+    "Ries and Trout on *positioning*: own one spot in the customer's mind.",
+    "Munari teaches design as a *method*, in Spanish.",
+    "Bierut explains why *logo* redesigns get such angry reactions.",
+    "Lucas Pope shows how a hard *limit* can become a style."
+  ],
+  "groups": [
+    {
+      "name": "Books",
+      "items": [
+        {
+          "title": "Getting to Yes, by Roger Fisher, William Ury and Bruce Patton",
+          "summary": "The Harvard Negotiation Project's classic method for reaching agreements without caving in or bullying. Its four moves: separate the people from the problem, focus on interests rather than positions, invent options that benefit both sides, and insist on fair, objective criteria. About 240 pages, in English.\n\nA freelancer negotiates every week: scope, rates, deadlines, revisions, late payments. This book gives you plain language and a repeatable process for it, so a tense call about money becomes a problem you solve together. It is also this week's world topic, negotiation, and the ideas carry into any hard conversation.",
+          "source": "Penguin Books",
+          "date": "2011-05-03",
+          "url": "https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/",
+          "image": "https://images1.penguinrandomhouse.com/smedia/9780143118756",
+          "credit": "Cover: Penguin Books",
+          "art": "scale",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFFFF'/><text x='80' y='110' font-family='General Sans' font-size='36' font-weight='700' fill='#222222' letter-spacing='4'>THE INTERNATIONAL BESTSELLER</text><text x='80' y='300' font-family='Big Shoulders Display' font-size='190' font-weight='900' fill='#222222'>GETTING TO</text><text x='60' y='700' font-family='Big Shoulders Display' font-size='520' font-weight='900' fill='#C9382A'>YES</text><polygon points='80,350 120,350 100,390' fill='#E8A33D'/><polygon points='240,350 280,350 260,390' fill='#E8A33D'/><polygon points='1020,350 1060,350 1040,390' fill='#E8A33D'/><circle cx='1400' cy='640' r='130' fill='#E8A33D'/><text x='1400' y='625' font-family='General Sans' font-size='40' font-weight='700' fill='#FFFFFF' text-anchor='middle'>UPDATED</text><text x='1400' y='675' font-family='General Sans' font-size='40' font-weight='700' fill='#FFFFFF' text-anchor='middle'>AND REVISED</text><text x='80' y='800' font-family='Big Shoulders Display' font-size='80' font-weight='700' fill='#222222'>NEGOTIATING AGREEMENT WITHOUT GIVING IN</text><line x1='80' y1='835' x2='1520' y2='835' stroke='#D9B25A' stroke-width='4'/><text x='80' y='920' font-family='General Sans' font-size='46' font-weight='700' fill='#222222' letter-spacing='3'>ROGER FISHER AND WILLIAM URY, BRUCE PATTON</text><text x='80' y='970' font-family='General Sans' font-size='30' fill='#222222' letter-spacing='3'>OF THE HARVARD NEGOTIATION PROJECT</text></svg>",
+          "cover": true
+        },
+        {
+          "title": "Positioning: The Battle for Your Mind, by Al Ries and Jack Trout",
+          "summary": "The short marketing classic that popularized the idea of positioning: in an overcrowded world, a brand wins by owning one clear spot in the customer's mind, not by shouting louder. It uses ad-world examples and plain rules for finding that spot. About 224 pages, in English.\n\nBefore you design a logo or a feed, someone has to decide what the brand stands for in a single sentence. This book teaches you to ask that question of a client, which makes your visual work easier to defend and easier to brief.",
+          "source": "McGraw Hill",
+          "date": "2001-01-03",
+          "url": "https://www.amazon.com/Positioning-Battle-Your-Al-Ries/dp/0071002731",
+          "art": "tag",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFFFF'/><text x='80' y='110' font-family='Big Shoulders Display' font-size='90' font-weight='800' fill='#222222'>AL RIES and JACK TROUT</text><text x='80' y='210' font-family='General Sans' font-size='36' font-weight='700' fill='#222222' letter-spacing='3'>THE MARKETING CLASSIC</text><text x='60' y='640' font-family='Big Shoulders Display' font-size='470' font-weight='900' fill='#C12C3B'>POSITIONING</text><text x='1000' y='740' font-family='General Sans' font-size='46' font-weight='600' fill='#222222'>how to be seen and heard</text><text x='1000' y='800' font-family='General Sans' font-size='46' font-weight='600' fill='#222222'>in the overcrowded</text><text x='1000' y='860' font-family='General Sans' font-size='46' font-weight='600' fill='#222222'>marketplace</text><text x='80' y='930' font-family='Big Shoulders Display' font-size='80' font-weight='800' fill='#222222' letter-spacing='4'>THE BATTLE FOR YOUR MIND</text></svg>"
+        },
+        {
+          "title": "Diseño y comunicación visual, by Bruno Munari",
+          "summary": "Spanish edition of the Italian designer's lessons on design as a method, not a matter of taste: how to see form, color, texture, structure and the way a message travels from sender to viewer. It compiles 50 lessons Munari gave in the 1960s at Harvard's Carpenter Center. About 296 pages, in Spanish, from Editorial Gustavo Gili.\n\nIt is a patient, practical way to think about visual communication, written by someone who also made children's books and playful objects. You can read it in your own language and take away a vocabulary for explaining why a layout works.",
+          "source": "Editorial Gustavo Gili",
+          "url": "https://www.amazon.com.mx/Dise%C3%B1o-comunicaci%C3%B3n-visual-Bruno-Munari/dp/8425228662",
+          "art": "grid",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#FFFFFF'/><rect x='0' y='0' width='70' height='1000' fill='#A8198C'/><text x='150' y='110' font-family='General Sans' font-size='50' font-weight='700' fill='#111111'>Bruno Munari</text><polygon points='900,130 1500,130 1380,330 1020,330' fill='#E10F1E'/><polygon points='1500,130 1500,700 1380,560 1380,330' fill='#86CEF2'/><polygon points='900,130 1020,330 1020,560 900,700' fill='#8FAA5A'/><polygon points='1020,560 1380,560 1500,700 900,700' fill='#111111'/><rect x='1020' y='330' width='360' height='230' fill='#FFFFFF'/><text x='150' y='560' font-family='Gambetta' font-size='130' font-weight='500' fill='#111111'>Diseño y</text><text x='150' y='700' font-family='Gambetta' font-size='130' font-weight='500' fill='#111111'>comunicación</text><text x='150' y='840' font-family='Gambetta' font-size='130' font-weight='500' fill='#111111'>visual</text><text x='1500' y='930' font-family='General Sans' font-size='50' font-weight='700' fill='#111111' text-anchor='end'>GG</text></svg>"
+        }
+      ]
+    },
+    {
+      "name": "Free reads",
+      "items": [
+        {
+          "title": "Graphic Design Criticism as a Spectator Sport, by Michael Bierut",
+          "summary": "Bierut looks at the public outcry that follows many logo and packaging redesigns, from Tropicana to the University of California. Using his own work for UPS, he argues that the \"I could do better\" crowd ignores how much politics and persuasion go into getting a design approved. About 15 minutes, in English.\n\nUseful for any branding freelancer: it explains why audiences resist change and why the hardest part of a logo is often the client room. You will come away with better language for managing expectations and for giving critique that actually helps.",
+          "source": "Design Observer",
+          "date": "2013-01-14",
+          "url": "https://designobserver.com/graphic-design-criticism-as-a-spectator-sport/",
+          "art": "bezier"
+        },
+        {
+          "title": "For Lucas Pope, Return of the Obra Dinn was a bunch of appealing design problems, by Bryant Francis",
+          "summary": "An interview with the creator of Papers, Please about how Return of the Obra Dinn began as a visual project built on the 1-bit look of early Macintosh games. Pope explains how he made dithered graphics comfortable to look at for hours, and why he is drawn to limits. About 11 minutes, in English.\n\nA small case study in how constraints can become a style: a strict palette, a rule and a clear problem produced one of the most distinctive-looking games of its decade. A good lesson for any designer facing a tight brief.",
+          "source": "Game Developer",
+          "date": "2018-11-26",
+          "url": "https://www.gamedeveloper.com/design/for-lucas-pope-i-return-of-the-obra-dinn-i-was-a-bunch-of-appealing-design-problems",
+          "image": "https://i.imgur.com/fSfmNNz.gif?disable=upscale&width=1200&height=630&fit=crop",
+          "credit": "Image: Game Developer",
+          "art": "pixel"
+        },
+        {
+          "title": "Craft, from the AI in Design Report 2026, by Designer Fund and Foundation Capital",
+          "summary": "One chapter of a survey-based report on how designers work with AI. It finds that about half of respondents have shipped AI-generated code, working prototypes are becoming a standard deliverable, and roughly 80% say AI assists but does not replace their judgment on quality and direction. Sentiment is mixed: 53% feel more positive about their work, 18% less. About 30 minutes, in English.\n\nA grounded look at what is really changing for creative jobs, with numbers instead of hype. Read it to see which skills clients will expect next and where your taste still carries the weight.",
+          "source": "Designer Fund and Foundation Capital",
+          "date": "2026-12-03",
+          "url": "https://stateofaidesign.com/chapters/craft",
+          "image": "https://framerusercontent.com/images/TdGQjQqaUajf8tKfvSt375G3fo.png?width=1200&height=630",
+          "credit": "Image: State of AI in Design",
+          "art": "spark"
+        }
+      ]
+    }
+  ]
+}
