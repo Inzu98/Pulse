@@ -1,0 +1,84 @@
+{
+  "section": "gaming",
+  "edition": "2026-12-22",
+  "brief": [
+    "EA and Saudi-owned *Savvy* Games Group agree to merge into Savvy Entertainment, led by Andrew Wilson.",
+    "*Squadron 42* gets a date at last: June 30, 2027, on PC.",
+    "Bungie's Marathon goes partly free with a *Starter Edition* in March 2027.",
+    "Mega Man: Dual Override lands April 23 for *$39.99*.",
+    "Larian shows *Divinity* live at PAX East on April 22."
+  ],
+  "groups": [
+    {
+      "name": "Big news",
+      "items": [
+        {
+          "title": "EA and Saudi-owned Savvy Games Group merge into Savvy Entertainment",
+          "summary": "Saudi Arabia's Public Investment Fund announced on December 16 that Electronic Arts will merge with its Savvy Games Group to form a new company, Savvy Entertainment. EA chief executive Andrew Wilson will be its CEO and keep running EA, and CFO Stuart Canfield will also oversee the new group. The deal still needs regulatory approval and no completion date has been given. PIF says each company in the portfolio keeps its own creative identity and operating autonomy.\n\nThe move comes only months after PIF, Silver Lake and Affinity Partners closed their $55 billion purchase of EA in August, followed by layoffs and the closure of BioWare. Silver Lake and Affinity keep their stakes. Watch for regulators' reaction and for how EA's franchises sit next to Savvy's mobile and esports holdings. For designers, a bigger parent often means shared brand systems, so keep an eye on how EA's visual identity changes.",
+          "source": "GGRecon",
+          "date": "2026-12-16",
+          "url": "https://www.ggrecon.com/articles/ea-savvy-games-group-merger-savvy-entertainment/",
+          "image": "https://www.ggrecon.com/media/3z4jv52i/ea-savvy-entertainment-merger.jpg",
+          "credit": "Photo: GGRecon",
+          "art": "rings",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Coming soon",
+      "items": [
+        {
+          "title": "Squadron 42 finally gets a release date: June 30, 2027",
+          "summary": "Cloud Imperium Games announced on December 16 that Squadron 42, the single-player campaign set in the Star Citizen universe, launches on June 30, 2027. It arrives on PC via Steam and the RSI platform, with a new release-date trailer and full VR support planned for day one. The cast includes Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill and Andy Serkis. Price and pre-orders have not been announced.\n\nThe game was first promised for 2014, then pushed to 2020, then 2026, so many players will wait for proof before believing the date. June 30 is the last day of the studio's Q2 2027 window, which leaves no room for slippage. Watch for pricing, pre-order details and any hands-on previews in the spring.",
+          "source": "PlayDay",
+          "date": "2026-12-16",
+          "url": "https://playday.one/2026/12/16/star-citizens-long-awaited-single-player-adventure-squadron-42-has-a-release-date-no-seriously/",
+          "image": "https://playday.one/wp-content/uploads/2026/10/Squadron-42-3.jpg",
+          "credit": "Photo: PlayDay / Cloud Imperium Games",
+          "art": "rocket"
+        },
+        {
+          "title": "Marathon will get a free Starter Edition in March 2027",
+          "summary": "Bungie announced on December 16 that its extraction shooter Marathon will get a free Starter Edition, launching alongside the Evolved update in March 2027. It is meant as an easy way to join friends and try the game, with an upgrade to the full version at any time. Nothing changes for current owners. Marathon launched on March 5, 2026, on PC, PS5 and Xbox Series X|S.\n\nThe move follows an Open Play Week and a year of competition from free shooters. Evolved will also rework progression so upgrades are tied to each Shell. Bungie has not said what the free tier includes, so watch for details in the coming months.",
+          "source": "Beebom",
+          "date": "2026-12-16",
+          "url": "https://beebom.com/marathon-free-to-play-starter-edition-announced-coming-2027/",
+          "image": "https://static.beebom.com/wp-content/uploads/2026/12/Marathon-squad-firefight.jpg",
+          "credit": "Photo: Beebom / Bungie",
+          "art": "controller"
+        },
+        {
+          "title": "Mega Man: Dual Override launches April 23, 2027, from $39.99",
+          "summary": "Capcom confirmed that Mega Man: Dual Override arrives on April 23, 2027, with pre-orders open since December 16. The Standard Edition costs $39.99 and the Deluxe Edition $49.99. It is planned for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch and PC. One listing shows April 22 for consoles, so check the store page for your platform.\n\nThe date came during Capcom's Mega Man anniversary stream, with new bosses and an Override form for Proto Man. Watch for a demo and for how the game's bold, flat-color character design carries over to the new 3D style.",
+          "source": "GGRecon",
+          "date": "2026-12-16",
+          "url": "https://www.ggrecon.com/articles/mega-man-dual-override-april-23-price/",
+          "image": "https://www.ggrecon.com/media/hglmpxbv/mega-man-dual-override-april-23-price.jpg",
+          "credit": "Photo: GGRecon / Capcom",
+          "art": "pixel"
+        },
+        {
+          "title": "IO Interactive confirms a 007 First Light sequel",
+          "summary": "IO Interactive and Amazon MGM Studios confirmed on December 18 that a sequel to 007 First Light is in development, with Patrick Gibson returning as James Bond. IO will develop and publish it together with Amazon. No title, platforms or release window have been given. The first game has passed 5 million copies sold, and its Crown of Aleph DLC, with Doja Cat as NeeNee, is due in February 2027.\n\nIO's CEO Hakan Abrak says the games stay separate from the upcoming Bond films, which lets the studio keep its own take on the character and its look. Watch for the first teaser, probably next year.",
+          "source": "Game Informer",
+          "date": "2026-12-18",
+          "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/17/e5999924/007-first-light-building-night.jpg.webp",
+          "credit": "Photo: Game Informer / IO Interactive",
+          "art": "shield"
+        },
+        {
+          "title": "Larian will show over an hour of Divinity gameplay at PAX East on April 22",
+          "summary": "Larian Studios will present Divinity's first live gameplay at PAX East in Boston on April 22, 2027, streamed live. Larian says there will be no trailers, only unedited play, and audience choices will shape part of the session. Outlets report about 90 minutes, with attendees able to steer decisions. There is still no release date, platform list or price.\n\nDivinity was first shown at The Game Awards 2025. Founder Swen Vincke has said it will likely go to early access first, as Baldur's Gate 3 did, and that it will not use AI-generated art. Mark April 22 if you follow RPGs.",
+          "source": "PlayDay",
+          "date": "2026-12-14",
+          "url": "https://playday.one/2026/12/14/larian-studios-divinity-rpg-gameplay-reveal-set-for-april-2027/",
+          "image": "https://playday.one/wp-content/uploads/2026/12/divinity-larian-studios-game-awards-2025.jpg",
+          "credit": "Photo: PlayDay / Larian Studios",
+          "art": "sword"
+        }
+      ]
+    }
+  ]
+}
