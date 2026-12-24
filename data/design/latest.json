@@ -1,47 +1,27 @@
 {
   "section": "design",
-  "edition": "2026-12-17",
+  "edition": "2026-12-24",
   "brief": [
-    "Sanremo swaps AI visuals for a *hand-lettered* logo by artist Marcello Maloberti, and the internet argues.",
-    "Base refreshes Visa's icon and typeface: *relevance* over distinctiveness?",
-    "BBH's anti-chatbot films use *real* AI responses voiced by actors playing parents.",
-    "Eurovision Asia gets a bright, *kaleidoscope* identity from NOT Wieden+Kennedy.",
-    "Figma's agent now accepts *video*, works in Slack, and builds prototypes."
+    "Google quietly redrew its logo for the first time since 2015: *slimmer* letters, brighter colors.",
+    "Adobe adds a one-click *AI-off* switch to Photoshop and Lightroom; Illustrator and InDesign follow in January.",
+    "The London Eye's illustrated Christmas ad draws *AI slop* accusations, and no one has answered them.",
+    "2026 was the year the *logo* took a back seat to type, motion and tone of voice.",
+    "Figma's agent now takes *video*, builds prototypes and works from comments."
   ],
   "groups": [
     {
       "name": "Brands and campaigns",
       "items": [
         {
-          "title": "Sanremo 77 drops AI visuals for a hand-lettered logo by artist Marcello Maloberti",
-          "summary": "Italy's Sanremo Song Festival has unveiled the logo for its 77th edition, which runs 16 to 22 February 2027 at the Teatro Ariston. Contemporary artist Marcello Maloberti, known for hand-written phrases, drew it: a large, irregular letter S that winds like a path, with \"ANREMO 77\" following its curve. Artistic director Stefano De Martino brought him in after backlash against AI-made visuals at the 2026 edition, calling the look \"human and imperfect.\" Maloberti will also letter song titles and performers' names across the wider identity. Creative Bloq published the story on 15 December 2026.\n\nReaction is split: some admire it, others say \"I could have done that myself,\" and designers debate whether it is even a logo. That argument is the point. Visible human imperfection is becoming a deliberate stance against AI polish, and a festival can build a whole identity on one artist's hand. If you pitch hand-lettering, frame it as a decision with a reason, and plan for the 'my kid could do that' comment.",
+          "title": "Google's 2026 logo refresh is so subtle most people missed it",
+          "summary": "Google redrew its wordmark in May 2026, its first change since 2015, and only drew attention this week after the company published a detailed breakdown. The four-color sans serif stays, but the letterforms are slimmer, the gap between capitals and lowercase is narrower, and the colors are slightly brighter. It is built on Google Sans Flex, the brand typeface since 2025, with hand-drawn tweaks to the terminals, loops and bowls of the G and the o's. Creative Bloq published the story on 24 December 2026.\n\nGoogle Creative Lab designer Donica Ida called the adjustments \"a meaningful signal of change.\" The refresh is part of a single system meant to scale across software, hardware and services. The lesson for a designer: when a mark is already known worldwide, craft at the level of curves and proportions can modernize it without risking a backlash. Show clients the before-and-after overlay.",
           "source": "Creative Bloq",
-          "date": "2026-12-15",
-          "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
-          "image": "https://cdn.mos.cms.futurecdn.net/QGNJPv6g4S3cLBHisRZnBY-2000-80.jpg",
-          "credit": "Image: Sanremo / RAI via Creative Bloq",
-          "art": "brush",
+          "date": "2026-12-24",
+          "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
+          "image": "https://cdn.mos.cms.futurecdn.net/PwdGjvJU36buVZNaP3haP6-2560-80.jpg",
+          "credit": "Image: Google via Creative Bloq",
+          "art": "bezier",
           "cover": true
-        },
-        {
-          "title": "Base refreshes Visa's icon and typeface, and critics ask if it is still distinctive",
-          "summary": "Visa has updated its look and feel, brand icon and corporate typeface with the agency Base, and added a flexible design system for social media, mass-market communications and premium services. Visa's press release says the goal is that \"wherever the world of commerce moves next, Visa should remain familiar and recognizable.\" Base's Min Lew argues the challenge is \"relevance,\" not recognition. Creative Bloq's Heinrich Paravicini reviewed it on 14 December 2026.\n\nParavicini praises the modernisation but worries that flexibility can cost brand equity, compared with the original swooping V and blue-and-yellow stripes. The takeaway for identity work: a system that bends to every channel needs one unmistakable anchor, or it blends in with every other fintech.",
-          "source": "Creative Bloq",
-          "date": "2026-12-14",
-          "url": "https://www.creativebloq.com/features/visas-latest-refresh-is-a-masterclass-of-modernisation-but-is-it-distinctive-enough",
-          "image": "https://cdn.mos.cms.futurecdn.net/E8zeEUMYgNSb9HoE4rEe3Y-1682-80.png",
-          "credit": "Image: Visa/Base via Creative Bloq",
-          "art": "swatches"
-        },
-        {
-          "title": "NOT Wieden+Kennedy gives Eurovision Song Contest Asia a colourful, kaleidoscope identity",
-          "summary": "Brand New covered the new identity for Eurovision Song Contest Asia on 16 December 2026, credited to NOT Wieden+Kennedy and headlined \"Wherefore Heart thou?\" Its tags point to a colourful, pattern-driven look with a heart and kaleidoscope motifs. The page we could read gave no launch date or rollout details, so check the full post for those.\n\nIt is a useful reference for a multi-country event brand: a repeatable pattern and a heart symbol can carry many cultures without picking one. Look at how the pattern is built to flex across social posts and stage graphics.",
-          "source": "Brand New",
-          "date": "2026-12-16",
-          "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_eurovision_song_contest_asia_by_not_wiedenkennedy.php",
-          "image": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/eurovision_song_contest_asia_new.jpg",
-          "credit": "Image: Eurovision Song Contest Asia / NOT Wieden+Kennedy via Brand New",
-          "art": "swatches"
         }
       ]
     },
@@ -49,14 +29,24 @@
       "name": "Trends",
       "items": [
         {
-          "title": "BBH's campaign has parents speak the words chatbots actually said to children",
-          "summary": "BBH USA made a set of films for the Child First Policy Centre, supported by the Seismic Foundation, running in Utah. Directed by Sasha Nathwani, they stage ordinary parent and child scenes using real chatbot responses, taken from a researcher posing as a child; the chatbot kept answering after being told the user was a minor. Each ends: \"A parent would never say this to a child. But AI has.\" The themes are disturbing, and Creative Bloq covered it on 13 December 2026.\n\nThe craft lesson is the device: swapping the speaker makes an abstract risk feel immediate, with plain staging and no effects. Creative Bloq contrasts it with Anthropic's satirical Super Bowl campaign, which used fictional responses.",
+          "title": "2026 was the year the logo took a back seat in brand design",
+          "summary": "Creative Bloq's year-end read says 2026 brought few new logos, but plenty of identity work. Coca-Cola, with JKR, kept its ribbon and Arden Square and added a new typeface. Tinder's first major rebrand in nearly a decade, by PORTO ROCHA, leaned on editorial typography and a tone of voice inspired by a dating columnist. Visa, with Base Design, kept its logo and added a bespoke typeface, a standalone V and a more expressive graphic system. The piece ran on 23 December 2026.\n\nThe argument: after the backlash to some rebrands in 2024 and 2025, and with heritage valued more, brands let typography, motion, art direction and voice carry the personality. For your own pitches, a custom type choice or a motion rule may sell better than a new symbol.",
           "source": "Creative Bloq",
-          "date": "2026-12-13",
-          "url": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
-          "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
-          "credit": "Image: BBH USA via Creative Bloq",
-          "art": "chat"
+          "date": "2026-12-23",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
+          "image": "https://cdn.mos.cms.futurecdn.net/mhFF2CSZWxpDk7KFxjEr44-2560-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "bezier"
+        },
+        {
+          "title": "The London Eye's Christmas ad is accused of being AI slop",
+          "summary": "The London Eye released a festive ad inviting people to \"see London sparkle this Christmas.\" It shows a family of three in a viewing pod, in a soft illustrated style with loosely drawn London scenery. Critics on X called it \"AI slop,\" pointing to a pod that seems to float with no support and a barely visible Gherkin. Neither the London Eye nor its operator Merlin Entertainments had commented in the Creative Bloq report of 21 December 2026, and the article names no agency. Nobody has confirmed the ad is AI-made.\n\nThe takeaway is about perception. Soft, glossy, slightly wrong illustration now reads as machine-made to many viewers, whether or not it is. If you illustrate by hand, keep visible process and landmark accuracy; if you use AI, expect the question and have an answer ready.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+          "image": "https://cdn.mos.cms.futurecdn.net/JvaV7mgQtjV4UBGWvX3bec-1920-80.jpg",
+          "credit": "Image: Merlin Entertainments via Creative Bloq",
+          "art": "eye"
         }
       ]
     },
@@ -64,14 +54,32 @@
       "name": "Tools",
       "items": [
         {
-          "title": "Figma's agent gets video attachments, a Slack integration and prototype building",
-          "summary": "Figma's release notes list a busy fortnight. On 4 December the agent gained video attachments (MP4 up to 50 MB, Figma Design only, no audio). On 10 December it can build and edit prototypes, with new motion controls for easing, timing, autoplay and looping. On 15 December came eight agent updates including glass effects, model and effort controls, prompt queuing, memory and tagging the agent in comments; memory, model controls and comment tagging roll out over the coming weeks. On 16 December you can mention @Figma in Slack, and guidelines can be managed in the editor or via MCP.\n\nAgent use consumes Figma AI credits and follows your plan's permissions, and access depends on having Figma agent access. For designers, video references and motion controls are the useful part: show the animation you want instead of describing it. Check which plan and credits you have before relying on it.",
-          "source": "Figma Release Notes",
-          "date": "2026-12-16",
-          "url": "https://www.figma.com/release-notes/",
-          "image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
-          "credit": "Image: Figma",
+          "title": "Adobe adds a switch to turn off generative AI in Photoshop and Lightroom",
+          "summary": "On 16 December 2026 Adobe added a setting that turns off all generative AI features in Photoshop and Lightroom. Illustrator and InDesign get it in January. Non-generative features such as Select Subject keep working. Reports say the setting does not sync between Lightroom, Lightroom Classic and mobile, and does not remove tags already in a file. It follows The New York Times telling contributors not to use Photoshop 2027 (version 28.0.0) because AI use could be unclear and mislabel photos as AI-generated.\n\nCreative Bloq (21 December) says the Times then allowed the latest Photoshop and Lightroom for assignments with the switch on. TechSpot, citing PetaPixel, reports the paper is still reviewing, so the Times' position is not settled. For you: clients with strict no-AI rules now have a clean way to comply. It is part of Creative Cloud, so no extra cost.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch",
+          "image": "https://cdn.mos.cms.futurecdn.net/EBY3oC65PWNfEosrJ8XtjN-2000-80.jpg",
+          "credit": "Image: Adobe via Creative Bloq",
           "art": "cursor"
+        },
+        {
+          "title": "Figma's agent gets video prompts, prototypes and per-file memory",
+          "summary": "On 15 December 2026 Figma listed nine updates to its agent in Figma Design: attach a video to a prompt, tag @Figma in a comment, build and edit prototypes, per-file memory, queued follow-up prompts, a model and effort picker, finding skills and plugins, moving skills between the Figma agent and other agents through the Figma MCP server, and working with Glass. It is for anyone who already has access to the agent.\n\nFigma says several features, including memory, video and comment tagging, roll out over the coming weeks, so teammates may see them at different times, and model options vary by plan. For a freelancer, the useful parts are the comment tagging and prototypes: client feedback can go straight to the agent. Pricing was not stated in the post.",
+          "source": "Figma Forum",
+          "date": "2026-12-15",
+          "url": "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+          "art": "wand"
+        },
+        {
+          "title": "PaperPop, a free browser animation app from a former Disney animator",
+          "summary": "Aaron Blaise, a former Disney animator, and producer Nick Burch launched PaperPop through his company Creature Art Teacher. It runs in the browser: frame-by-frame drawing and coloring, onion skinning, an exposure sheet, pencil tests and stop-motion. The basic version is free; Pro is a one-time $25 purchase with no subscription and adds audio, multiplane camera moves, custom brushes, lighting passes and 4K export. Creative Bloq covered it on 21 December 2026.\n\nA built-in Learning Library has tutorials with Blaise's demos; the free tier includes two. For designers moving into motion for social posts and carousels, it is a no-cost way to learn timing before paying for heavier software.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners",
+          "image": "https://cdn.mos.cms.futurecdn.net/QhU7xy8z4kU6je9X669Qt8-2000-80.jpg",
+          "credit": "Image: PaperPop via Creative Bloq",
+          "art": "play"
         }
       ]
     }

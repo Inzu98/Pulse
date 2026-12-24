@@ -1,0 +1,87 @@
+{
+  "section": "design",
+  "edition": "2026-12-24",
+  "brief": [
+    "Google quietly redrew its logo for the first time since 2015: *slimmer* letters, brighter colors.",
+    "Adobe adds a one-click *AI-off* switch to Photoshop and Lightroom; Illustrator and InDesign follow in January.",
+    "The London Eye's illustrated Christmas ad draws *AI slop* accusations, and no one has answered them.",
+    "2026 was the year the *logo* took a back seat to type, motion and tone of voice.",
+    "Figma's agent now takes *video*, builds prototypes and works from comments."
+  ],
+  "groups": [
+    {
+      "name": "Brands and campaigns",
+      "items": [
+        {
+          "title": "Google's 2026 logo refresh is so subtle most people missed it",
+          "summary": "Google redrew its wordmark in May 2026, its first change since 2015, and only drew attention this week after the company published a detailed breakdown. The four-color sans serif stays, but the letterforms are slimmer, the gap between capitals and lowercase is narrower, and the colors are slightly brighter. It is built on Google Sans Flex, the brand typeface since 2025, with hand-drawn tweaks to the terminals, loops and bowls of the G and the o's. Creative Bloq published the story on 24 December 2026.\n\nGoogle Creative Lab designer Donica Ida called the adjustments \"a meaningful signal of change.\" The refresh is part of a single system meant to scale across software, hardware and services. The lesson for a designer: when a mark is already known worldwide, craft at the level of curves and proportions can modernize it without risking a backlash. Show clients the before-and-after overlay.",
+          "source": "Creative Bloq",
+          "date": "2026-12-24",
+          "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
+          "image": "https://cdn.mos.cms.futurecdn.net/PwdGjvJU36buVZNaP3haP6-2560-80.jpg",
+          "credit": "Image: Google via Creative Bloq",
+          "art": "bezier",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Trends",
+      "items": [
+        {
+          "title": "2026 was the year the logo took a back seat in brand design",
+          "summary": "Creative Bloq's year-end read says 2026 brought few new logos, but plenty of identity work. Coca-Cola, with JKR, kept its ribbon and Arden Square and added a new typeface. Tinder's first major rebrand in nearly a decade, by PORTO ROCHA, leaned on editorial typography and a tone of voice inspired by a dating columnist. Visa, with Base Design, kept its logo and added a bespoke typeface, a standalone V and a more expressive graphic system. The piece ran on 23 December 2026.\n\nThe argument: after the backlash to some rebrands in 2024 and 2025, and with heritage valued more, brands let typography, motion, art direction and voice carry the personality. For your own pitches, a custom type choice or a motion rule may sell better than a new symbol.",
+          "source": "Creative Bloq",
+          "date": "2026-12-23",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
+          "image": "https://cdn.mos.cms.futurecdn.net/mhFF2CSZWxpDk7KFxjEr44-2560-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "bezier"
+        },
+        {
+          "title": "The London Eye's Christmas ad is accused of being AI slop",
+          "summary": "The London Eye released a festive ad inviting people to \"see London sparkle this Christmas.\" It shows a family of three in a viewing pod, in a soft illustrated style with loosely drawn London scenery. Critics on X called it \"AI slop,\" pointing to a pod that seems to float with no support and a barely visible Gherkin. Neither the London Eye nor its operator Merlin Entertainments had commented in the Creative Bloq report of 21 December 2026, and the article names no agency. Nobody has confirmed the ad is AI-made.\n\nThe takeaway is about perception. Soft, glossy, slightly wrong illustration now reads as machine-made to many viewers, whether or not it is. If you illustrate by hand, keep visible process and landmark accuracy; if you use AI, expect the question and have an answer ready.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+          "image": "https://cdn.mos.cms.futurecdn.net/JvaV7mgQtjV4UBGWvX3bec-1920-80.jpg",
+          "credit": "Image: Merlin Entertainments via Creative Bloq",
+          "art": "eye"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "items": [
+        {
+          "title": "Adobe adds a switch to turn off generative AI in Photoshop and Lightroom",
+          "summary": "On 16 December 2026 Adobe added a setting that turns off all generative AI features in Photoshop and Lightroom. Illustrator and InDesign get it in January. Non-generative features such as Select Subject keep working. Reports say the setting does not sync between Lightroom, Lightroom Classic and mobile, and does not remove tags already in a file. It follows The New York Times telling contributors not to use Photoshop 2027 (version 28.0.0) because AI use could be unclear and mislabel photos as AI-generated.\n\nCreative Bloq (21 December) says the Times then allowed the latest Photoshop and Lightroom for assignments with the switch on. TechSpot, citing PetaPixel, reports the paper is still reviewing, so the Times' position is not settled. For you: clients with strict no-AI rules now have a clean way to comply. It is part of Creative Cloud, so no extra cost.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch",
+          "image": "https://cdn.mos.cms.futurecdn.net/EBY3oC65PWNfEosrJ8XtjN-2000-80.jpg",
+          "credit": "Image: Adobe via Creative Bloq",
+          "art": "cursor"
+        },
+        {
+          "title": "Figma's agent gets video prompts, prototypes and per-file memory",
+          "summary": "On 15 December 2026 Figma listed nine updates to its agent in Figma Design: attach a video to a prompt, tag @Figma in a comment, build and edit prototypes, per-file memory, queued follow-up prompts, a model and effort picker, finding skills and plugins, moving skills between the Figma agent and other agents through the Figma MCP server, and working with Glass. It is for anyone who already has access to the agent.\n\nFigma says several features, including memory, video and comment tagging, roll out over the coming weeks, so teammates may see them at different times, and model options vary by plan. For a freelancer, the useful parts are the comment tagging and prototypes: client feedback can go straight to the agent. Pricing was not stated in the post.",
+          "source": "Figma Forum",
+          "date": "2026-12-15",
+          "url": "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+          "art": "wand"
+        },
+        {
+          "title": "PaperPop, a free browser animation app from a former Disney animator",
+          "summary": "Aaron Blaise, a former Disney animator, and producer Nick Burch launched PaperPop through his company Creature Art Teacher. It runs in the browser: frame-by-frame drawing and coloring, onion skinning, an exposure sheet, pencil tests and stop-motion. The basic version is free; Pro is a one-time $25 purchase with no subscription and adds audio, multiplane camera moves, custom brushes, lighting passes and 4K export. Creative Bloq covered it on 21 December 2026.\n\nA built-in Learning Library has tutorials with Blaise's demos; the free tier includes two. For designers moving into motion for social posts and carousels, it is a no-cost way to learn timing before paying for heavier software.",
+          "source": "Creative Bloq",
+          "date": "2026-12-21",
+          "url": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners",
+          "image": "https://cdn.mos.cms.futurecdn.net/QhU7xy8z4kU6je9X669Qt8-2000-80.jpg",
+          "credit": "Image: PaperPop via Creative Bloq",
+          "art": "play"
+        }
+      ]
+    }
+  ]
+}
