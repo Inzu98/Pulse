@@ -1,84 +1,80 @@
 {
   "section": "ai",
-  "edition": "2026-12-18",
+  "edition": "2026-12-25",
   "brief": [
-    "Ideogram's *open model* edits one thing at a time, free for businesses under US$1M.",
-    "Claude's *voice mode* now starts tasks, and dictation works on desktop in 60 languages.",
-    "InvokeAI 7 adds *layer groups*, blend modes and PSD export.",
-    "Mistral and Lovable shipped too; Lovable's first mobile app is free until year end."
+    "Claude *Sonnet 5.6* is now the free default, with better visual and 3D work.",
+    "Meta's open *Muse Glimmer 1.5* reads images on one consumer GPU.",
+    "ChatGPT voice can now *watch* your camera or screen on paid plans.",
+    "Try *Firefly Quick Actions*, an image-to-3D mockup and an AI carousel check this week."
   ],
   "groups": [
     {
       "name": "What's new",
       "items": [
         {
-          "title": "Ideogram releases 4.6 Dev, an open-weights model that changes one thing in an image at a time",
-          "summary": "Ideogram published the weights of 4.6 Dev on December 9: a 9.3-billion-parameter model that edits images from plain-language instructions and also generates from text, at up to 4096 x 4096 pixels. Ideogram says each instruction changes one thing and leaves the rest intact, and it accepts several reference images. The quantized versions (21 GB and 14 GB) fit on a single 24 GB graphics card, and ComfyUI templates are available. These are the company's own claims.\n\nThe license matters if you take client work: the weights are free for commercial use only for businesses under US$1 million in annual revenue, with a separate agreement above that. For a freelancer that likely covers you, but check whether your client qualifies. Most designers will not have a 24 GB GPU, so treat this as something to watch, or try through a ComfyUI host, rather than install.",
-          "source": "Ideogram",
-          "date": "2026-12-09",
-          "url": "https://ideogram.ai/models/4.6-dev",
-          "image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
-          "credit": "Image: Ideogram",
-          "art": "wand",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 improve at visual and 3D work; Sonnet becomes the free default",
+          "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21. The company says Opus 5.6 is better at vision and spatial tasks: reading dense charts and documents, building visualizations and front-end pages, and producing 3D models. A new artifact type, Claude 3D Builds, lets you describe an object, refine it and export it for 3D printing. Anthropic reports that Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5 in its own tests. Sonnet 5.6 is now the default model on the Free plan; both models are on all paid plans, and API prices are unchanged (Opus US$4/$20 and Sonnet US$2/$10 per million input/output tokens). Those results are the company's claims.\n\nFor a designer, the practical change is that the free tier now runs a newer model, which is good enough to review slides, carousels or layouts you upload and to draft copy. Paid plans have up to 2x usage until January 3. Test it on your own files before trusting it with client deadlines.",
+          "source": "Anthropic",
+          "date": "2026-12-21",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+          "credit": "Image: Anthropic",
+          "art": "spark",
           "cover": true
         },
         {
-          "title": "Claude's voice mode can now start tasks, and dictation reaches desktop",
-          "summary": "On December 17 Anthropic said Claude's voice mode can start tasks such as building a presentation, writing a document or updating a spreadsheet, and you can keep talking while it works. Dictation now works in the Claude app on Mac, Windows and Linux in 60 languages (voice mode covers 50). A Quick Write feature drafts a reply from a spoken command, and Live Translate, in beta on Android and iOS, handles back-and-forth conversation across languages. Dictation is on all plans including Free; voice-triggered tasks need a paid plan (Pro, Max, Ultra or Team); Live Translate needs Pro, Max or Ultra.\n\nFor a bilingual designer, dictation in Spanish or English is a quick way to draft captions, client emails and presentation notes. Anthropic says it stores no audio and does not train on it; that is the company's claim. Live Translate is still beta, so test it before relying on it in a client call.",
-          "source": "TechCrunch",
-          "date": "2026-12-17",
-          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-          "credit": "Image: Anthropic via TechCrunch",
-          "art": "mic"
-        },
-        {
-          "title": "Mistral releases two open-weight models, Nano and Flash 5",
-          "summary": "Mistral released Mistral Nano and Mistral Flash 5 on December 17. Flash 5 has 422 billion parameters and Nano runs on a single Nvidia H100 GPU. Mistral says Nano matches Claude Haiku 5.5 and Flash 5 matches DeepSeek's V4.1 Flash; these are the company's benchmark claims, and TechCrunch does not name a license or pricing.\n\nThis is mostly a story about open models in Europe versus China, not about image tools. For you the practical point is that capable text models you can run on private servers are getting smaller, which matters if a client does not want brand documents sent to a cloud service. Nothing to try this week.",
-          "source": "TechCrunch",
-          "date": "2026-12-17",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "title": "Meta releases Muse Glimmer 1.5, an open 30B model that reads images and runs on one consumer GPU",
+          "summary": "On December 18 Meta published Muse Glimmer 1.5, a 30-billion-parameter multimodal model under the Apache 2.0 license, so commercial use is allowed. It accepts image and video input, and Meta says it runs on a Mac or PC with a single consumer GPU; with quantization, 32 GB of RAM is enough for its long context. The install is a few commands (muse-inference pull, then serve). The benchmark scores come from Meta's own comparisons, and Meta says it does not win every test.\n\nFor most designers this is a watch item, not a download: it needs a strong machine and some terminal comfort. What it signals is that a capable assistant that can look at your images, with no upload and no subscription, is becoming realistic for client work under NDA. Check back when someone packages it into a friendly app.",
+          "source": "Meta AI Research",
+          "date": "2026-12-18",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+          "credit": "Image: Meta",
           "art": "nodes"
         },
         {
-          "title": "Lovable now builds native iOS and Android apps from a prompt",
-          "summary": "Lovable, the AI app builder, announced on December 17 that it can create native mobile apps with Expo and React Native, set up accounts and a backend, and guide you through app store submission. It is on every paid plan and uses normal credits; until the end of the year a first mobile app is free, up to 20 credits once per account.\n\nFor a designer, this lowers the cost of turning a portfolio, a client's loyalty card or a small tool into a working prototype on a phone. TechCrunch notes competitors such as Replit and Rork, and warns that a flood of apps could slow app store review. Expect rough results on anything complex, and check what the client owns before publishing.",
-          "source": "TechCrunch",
-          "date": "2026-12-17",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-          "art": "phone"
+          "title": "OpenAI's GPT-Live-1.2 adds live video and screen sharing to ChatGPT voice",
+          "summary": "OpenAI launched GPT-Live-1.2 on December 18, a voice model that listens, speaks and watches at the same time. On Plus, Pro, Business and Enterprise plans, ChatGPT voice can use your phone camera or share your screen on iOS and Android, for step-by-step help, feedback and translating text it sees. Free and Go users get a lighter model, GPT-Live-1.2 Quip, and the page does not list live video for them. Developers get the model in the API.\n\nPoint it at a printed proof, a packaging mockup or your screen while you work in a layout app and ask what reads badly or what is misaligned. Treat the answers as a second opinion, not a proofing step, and avoid showing unreleased client work you are not allowed to share.",
+          "source": "OpenAI",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+          "credit": "Image: OpenAI",
+          "art": "mic"
         }
       ]
     },
     {
       "name": "Use it in your work",
-      "intro": "Three things to try this week.",
+      "intro": "Three things to try this week with tools available today.",
       "items": [
         {
-          "title": "Build a carousel base in InvokeAI 7 with layer groups, then finish it in Photoshop",
-          "summary": "InvokeAI 7.0.0 (December 6) rewrote its canvas: layers can be nested in groups, there are 16 blend modes, Noise, Clarity, Texture and Dehaze adjustments work on layers and groups, and the canvas exports to PSD. Work now lives in projects that save as .invk files. InvokeAI's release page does not state a price or license, so check its GitHub page before relying on it for client work.\n\nTry this: generate a background and a texture on separate layers, group them, tune the blend modes until the palette matches the brand, then export PSD and set the type and layout in Photoshop or your usual app. One base file, kept in layers, makes it easy to change every slide of a carousel later.",
-          "source": "InvokeAI",
-          "date": "2026-12-06",
-          "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
-          "image": "https://invoke.ai/coverimage.png",
-          "credit": "Image: InvokeAI",
-          "art": "frame"
+          "title": "Use Firefly Quick Actions for product ads and thumbnails",
+          "summary": "Adobe's Quick Actions are ready-made workflows inside Firefly, and Adobe says they are generally available: one-step fixes such as Remove Object and Thumbnail Generator, and guided projects such as Build Product Ad. You can also remix actions with your own style. Adobe's announcement gives no prices; Firefly runs on Adobe plans with generative credits, so check the Firefly pricing page before promising a client volume.\n\nThis week, take one client post and run it through Thumbnail Generator, then build one product ad for a social carousel cover. Keep the output as a first draft and rebuild type and brand colors by hand. Firefly Graph, which chains models into repeatable workflows (for example, applying brand guidelines across campaign assets), is still in beta, so only experiment with it.",
+          "source": "Adobe",
+          "date": "2026-11-10",
+          "url": "https://news.adobe.com/news/2026/11/adobe-firefly-expands",
+          "image": "https://news.adobe.com/news/2026/11/media_1be983d78cf64b14905c05379432c9a51f63f93b1.jpg?width=1200&format=pjpg&optimize=medium",
+          "credit": "Image: Adobe",
+          "art": "wand"
         },
         {
-          "title": "Make colorway variants of a mockup by changing one thing per prompt",
-          "summary": "Ideogram 4.6 Dev is built around one-change edits: you upload a mockup, ask for a single change such as a new packaging color or a different background, and the rest should stay the same. It accepts several reference images, so a brand color chip or a texture can be one of them. It is free for commercial use below US$1 million in annual revenue but needs a GPU with about 24 GB of memory, or a ComfyUI template on a host that provides one.\n\nFor branding work, use it to show a client three colorways of one pack or poster without redrawing. Make one change per prompt and compare the results side by side. Treat the output as a presentation sketch: check the logo and type, which image models can alter.",
-          "source": "Ideogram",
-          "date": "2026-12-09",
-          "url": "https://ideogram.ai/models/4.6-dev",
-          "art": "swatches"
+          "title": "Turn one product image into a 3D model with TRELLIS.2 Turbo",
+          "summary": "TRELLIS.2 Turbo is a faster version of Microsoft's TRELLIS.2 that turns a single picture into a textured 3D model (a GLB file). Its authors claim up to 4.5x faster than the original in ComfyUI. The weights are MIT-licensed and free, but the benchmarks used data-center GPUs with about 18 GB of VRAM. Voyager also hosts it: the model card says one draft costs 1 credit and gives no dollar price. The image encoder carries Meta's separate DINOv3 license.\n\nA workflow to try: take a clean product or logo photo on a plain background, generate the 3D model on the hosted version, then open the GLB in Blender or an online viewer and render angles for a mockup or a rotating post. Expect rough geometry; the hosted route returns about 10,000 triangles. Good for concepts, not for final packaging art.",
+          "source": "Hugging Face",
+          "date": "2026-12-24",
+          "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/voyager-so/TRELLIS.2-Turbo.png",
+          "credit": "Image: Hugging Face",
+          "art": "pixel"
         },
         {
-          "title": "Dictate caption drafts and deck notes in Spanish or English with Claude",
-          "summary": "Claude's dictation, now on desktop and in 60 languages, is free on all plans. Quick Write turns a spoken instruction into a draft you can then shorten or change in tone. Voice-triggered tasks, such as asking for a presentation to be built, need a paid plan (Pro or above).\n\nTry this: after finishing a carousel, speak the key message of each slide, ask for three caption options per slide, then edit them in your own voice. Do the same for client email replies and for speaker notes on a deck. Read everything before sending; the drafts are a starting point, and for client-facing text you should keep the final wording yours.",
-          "source": "TechCrunch",
-          "date": "2026-12-17",
-          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-          "art": "prompt"
+          "title": "Ask Sonnet 5.6 to review a carousel before you send it",
+          "summary": "Now that Sonnet 5.6 is the default model on Claude's Free plan, you can upload your slides or layout exports and ask for a critique. Anthropic says the model is better at reading dense documents and charts and at catching design bugs, though these are its own test results. Paid plans raise your usage limits; the free plan has limits too.\n\nTry this: upload the slides as images and write your brand rules in the prompt (fonts, colors, minimum text size, tone). Ask it to list every slide that breaks a rule, check the reading order, and flag typos in both English and Spanish. Then verify each item yourself. It is a fast second pair of eyes, and it will sometimes be wrong.",
+          "source": "Anthropic",
+          "date": "2026-12-21",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "art": "bulb"
         }
       ]
     }
