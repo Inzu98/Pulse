@@ -1,0 +1,146 @@
+{
+  "section": "daily",
+  "edition": "2026-12-25",
+  "brief": [
+    "The US and China extend their trade *truce* to July 2027, as a US chip-export bill awaits Trump's signature.",
+    "A three-day Christmas *ceasefire* in Ukraine is holding with violations; Kyiv and allies want it extended.",
+    "Iran says four more tankers hit *mines* in the Strait of Hormuz; Washington has not confirmed.",
+    "A *landslide* in southern Peru has killed at least 64 people.",
+    "Floods in *Kinshasa* have killed at least 115 people."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "Drone attack on a rural home in El Tarra injures a young woman and a minor",
+          "summary": "Explosive drones hit a house in La Paz village, in the rural area of El Tarra, Norte de Santander, at about 2:30 a.m. on Thursday 24 December, El Tiempo reports. A young woman and a minor were injured. The local ombudsman's office rejected the attack and called on all armed actors to respect civilians, but the article does not say who was responsible and mentions only confrontations between armed groups in the area.\n\nDrones used as cheap weapons have become a regular feature of violence in Colombia's conflict zones. Earlier this week a police station in Arenal, Bolivar, was hit by drones for the sixth time. Watch for whether the state sends the reinforcements it has promised to these regions and whether attacks continue through the holidays.",
+          "source": "El Tiempo",
+          "date": "2026-12-25",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2e098d12d9d.png",
+          "credit": "Photo: El Tiempo",
+          "art": "shield"
+        },
+        {
+          "title": "Antioquia and Hidroituango fund 200 rural homes lost in the August earthquake",
+          "summary": "Antioquia's governor, Andres Julian Rendon, announced on Thursday 24 December in Pereira that the Antioquia government and the company Hidroituango will put in 20,000 million pesos to rebuild about 200 rural homes damaged by the earthquake of 10 August in Risaralda and Valle del Cauca, El Tiempo reports. Seventy-three of the homes are in Risaralda. The full project costs 60,000 million pesos, so this covers about one third. Risaralda's governor, Juan Diego Patino, joined the announcement.\n\nThe money comes through a tax-credit scheme in which companies pay for public works in place of part of their taxes. Grupo Argos will build the houses. Works are expected to start by the end of February, pending paperwork with the Housing Ministry. Watch for who funds the remaining two thirds.",
+          "source": "El Tiempo",
+          "date": "2026-12-24",
+          "url": "https://www.eltiempo.com/colombia/medellin/gobernacion-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstruccion-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca-3611845",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2da4d56290f.jpeg",
+          "credit": "Photo: El Tiempo",
+          "art": "city"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "US and China extend their trade truce to July 2027 as a chip-export bill awaits Trump",
+          "summary": "The US and China agreed on Thursday 24 December to extend their trade truce by six months, to 10 July 2027; it was due to expire on 10 January. Current US tariffs stay in place and Washington expects China to keep supplying rare earths, the minerals used in magnets and electronics. US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the extension avoids unnecessary disruption to the economy, while Beijing said both sides would keep up constructive communication, Euronews reports.\n\nThe calm is fragile. Congress passed the Export Controls Modernization Act of 2026 (unanimously in the Senate, 331-0 in the House), which keeps a ban on exports of Nvidia's most advanced Blackwell AI chips to China for at least 18 months, and lets Washington press allies such as Japan and the Netherlands to match its limits on chipmaking equipment. Trump told NBC he will not veto it. China's embassy has warned of \"resolute countermeasures\" and the EU, the Netherlands and Japan have voiced concern. Watch for Trump's signature and for any Chinese move on rare earths.",
+          "source": "Euronews",
+          "date": "2026-12-24",
+          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+          "image": "https://images.euronews.com/articles/stories/10/04/71/86/1200x675_cmsv2_1373b365-a494-5dd4-9d0e-1be1e13fb82d-10047186.jpg",
+          "credit": "Photo: Euronews",
+          "art": "chip",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Latin America",
+      "items": [
+        {
+          "title": "Landslide in southern Peru kills at least 64 as the search continues",
+          "summary": "The death toll from a landslide that hit the San Gaban district, in Puno's Carabaya province, on Monday 21 December has risen to at least 64, regional authorities and a local prosecutor told Al Jazeera. About 61 people are being treated for injuries, and 51 victims have been identified, six of them believed to be children. The slide swept away more than 200 metres of the highway linking Peru and Brazil and pushed vehicles into a river. Searches are still under way.\n\nThe rains are being linked to El Nino, a climate pattern that warms the Pacific and brings floods to parts of Latin America. Peru has declared a nationwide state of emergency, and its finance minister warned that El Nino could cost the economy up to 1.5 percent of GDP next year. The World Meteorological Organization expects El Nino to peak in January, so more disasters are possible.",
+          "source": "Al Jazeera",
+          "date": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1200%2C675&quality=80",
+          "credit": "Photo: Reuters via Al Jazeera",
+          "art": "drop"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Ukraine and allies urge Russia to extend the Christmas truce into January",
+          "summary": "Ukraine, the UK, France, Germany, Italy, Poland and the EU institutions asked Russia on Thursday 24 December to turn the short holiday ceasefires into one continuous truce on land, in the air and at sea until about mid-January, Euronews reports. Three short truces were agreed: Christmas, New Year (31 December to 2 January) and Orthodox Christmas (6 to 8 January). The Kremlin's spokesman Dmitry Peskov said there had been no talks on extending them. Putin said the truce appeared to be holding with only minor violations, while both sides accuse each other of hundreds of violations at the front.\n\nThe truce followed a Russian barrage of nearly 24 hours that killed more than a dozen people. Ukraine says Russian attacks fell on the first day. Both sides have said they will answer any breach immediately. Watch whether the Christmas truce ends on schedule, and whether it leads to any wider talks.",
+          "source": "Euronews",
+          "date": "2026-12-24",
+          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+          "image": "https://images.euronews.com/articles/stories/10/04/73/93/1200x675_cmsv2_50c5f044-0042-5cbf-9f6c-15f588b6c4f8-10047393.jpg",
+          "credit": "Photo: Euronews",
+          "art": "calendar"
+        }
+      ]
+    },
+    {
+      "name": "Asia and the Middle East",
+      "items": [
+        {
+          "title": "Iran says four more tankers hit sea mines in the Strait of Hormuz",
+          "summary": "Iran says four more oil tankers caught fire in the eastern Strait of Hormuz after hitting sea mines between Wednesday evening and Thursday morning, bringing its count to 11 vessels in two days. Tehran says the ships entered a prohibited zone and had switched off their tracking systems. Media close to the Revolutionary Guards report at least one person killed. The Guards also say they destroyed a fourth unmanned US vessel. Euronews could not independently verify the images, and the article contains no US statement on the tanker incidents.\n\nSeparately, Iraq says drones attacked three oil tankers in its waters near Basra on Wednesday, with no casualties. The US-based Institute for the Study of War says Iran has threatened to keep attacking ships carrying Iraqi oil while Baghdad curbs Iranian influence. About a fifth of the world's traded oil normally passes through Hormuz, so watch oil prices and any US response.",
+          "source": "Euronews",
+          "date": "2026-12-24",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+          "image": "https://images.euronews.com/articles/stories/10/04/69/72/1200x675_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg",
+          "credit": "Photo: Euronews",
+          "art": "ship"
+        },
+        {
+          "title": "Suicide bomber kills at least 27 at a funeral in northwestern Pakistan",
+          "summary": "A suicide bomber detonated an explosive vest among mourners at a funeral in Khyber Pakhtunkhwa province on Thursday 24 December, killing at least 27 people and wounding 37, according to a provincial government spokeswoman. Mourners were attending prayers for a member of a local peace committee, a body that negotiates with militants, who had been shot dead with his police guard the night before. Police and rescue officials called it one of the deadliest attacks in Pakistan in recent years.\n\nNo group has claimed it. Provincial police blamed the Pakistani Taliban (TTP) and other militants, but the TTP denied involvement and condemned the bombing. Pakistan has seen rising militant violence and accuses Afghanistan's Taliban government of sheltering the TTP, which Kabul denies. Watch for a claim of responsibility and for Pakistan's response toward Afghanistan.",
+          "source": "Euronews",
+          "date": "2026-12-24",
+          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+          "image": "https://images.euronews.com/articles/stories/10/04/75/70/1200x675_cmsv2_2af03269-acb8-537f-b633-e806f4d2fe6e-10047570.jpg",
+          "credit": "Photo: Euronews",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "items": [
+        {
+          "title": "Floods kill at least 115 people in Kinshasa, DR Congo",
+          "summary": "At least 115 people have died in floods in Kinshasa, the capital of the Democratic Republic of Congo, local authorities told Al Jazeera. A Health Ministry report cited by Reuters counts 34 deaths between Monday and Tuesday and 81 on Wednesday and Thursday. At least 5,600 households are affected and 12 people are missing. Days of heavy rain made the Ndjili River and a tributary overflow, and the governor blames collapsing walls, landslides and rivers bursting their banks. At least 10 health facilities were damaged.\n\nKinshasa has nearly 17 million people, and fast growth has pushed many to live along riverbanks with poor drainage. Floods killed at least 120 people in December 2022. The national weather agency expects heavy rain until at least February, and the government says this year's El Nino will affect the city and other areas, so the risk is not over.",
+          "source": "Al Jazeera",
+          "date": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1200%2C675&quality=80",
+          "credit": "Photo: AP via Al Jazeera",
+          "art": "drop"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "The US and China: a trade war that became a tech war",
+    "steps": [
+      "How it began: Donald Trump put tariffs on Chinese goods in his first term, and in early 2025 he imposed new ones. China answered with its own tariffs and curbs on exports of rare earths, minerals used in magnets and electronics.",
+      "Key turning points: by April 2025 the tariffs had climbed to 145% on Chinese goods and 125% on US goods. Talks in Geneva cut them sharply, then a new clash in October 2025 brought threats of 100% tariffs and wider Chinese rare earth controls. A truce was agreed in Busan, South Korea, on 30 October 2025.",
+      "Where it stands: this week the truce was extended to 10 July 2027, with current tariffs in place and rare earths still flowing. At the same time Congress passed a bill keeping the most advanced Nvidia chips out of China for at least 18 months, and China has threatened countermeasures.",
+      "What each side wants: Washington says it wants to keep China from getting the most advanced AI chips and chipmaking tools, and to keep rare earths flowing. Beijing says the US is abusing export controls and trade remedies, and it wants fewer limits on its access to technology.",
+      "What to watch: whether Trump signs the chip bill, how China responds, whether allies such as Japan and the Netherlands accept similar limits on their chip equipment, and whether the truce survives until July 2027."
+    ],
+    "url": "https://aljazeera.com/news/2025/10/13/trumps-100-tariff-threat-history-of-us-trade-measures-against-china",
+    "source": "Al Jazeera",
+    "art": "globe"
+  },
+  "recap": [
+    { "label": "Colombia", "line": "Drone strike hurts two in El Tarra; quake rebuilding gets funds.", "art": "shield" },
+    { "label": "United States", "line": "Trade truce with China extended; chip bill awaits signature.", "art": "chip" },
+    { "label": "Latin America", "line": "Peru landslide toll reaches 64 as El Nino rains continue.", "art": "drop" },
+    { "label": "Europe", "line": "Kyiv and allies ask Moscow to extend the Christmas truce.", "art": "calendar" },
+    { "label": "Asia and the Middle East", "line": "Iran reports more mined tankers; Pakistan funeral bombing kills 27.", "art": "ship" },
+    { "label": "Africa", "line": "Kinshasa floods kill at least 115 people.", "art": "drop" }
+  ]
+}
