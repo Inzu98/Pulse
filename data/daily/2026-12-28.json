@@ -1,0 +1,141 @@
+{
+  "section": "daily",
+  "edition": "2026-12-28",
+  "brief": [
+    "The US says it carried out a *precision strike* on a military site in Havana's port; Cuba calls it illegal.",
+    "Russia's Christmas *truce* with Ukraine ended on Friday night and heavy attacks resumed; two more pauses are planned.",
+    "Israel killed Hezbollah's military chief near Beirut, a sharp *escalation* in Lebanon.",
+    "Drone attacks keep hitting Colombia's *Catatumbo* region; the government raised the reward for an ELN leader.",
+    "A Christmas *stampede* in Calabar, Nigeria, killed at least 19 people."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "Explosive drones wound a soldier in El Zulia, the latest in a string of attacks near Cucuta",
+          "summary": "Explosive drones hit Army troops on a search-and-control operation in Cerro Gonzalez, a rural area of El Zulia, Norte de Santander, on Sunday 27 December. One soldier was wounded in the legs and flown to a hospital in Cucuta, Infobae reports, citing Semana. Authorities have not said who carried out the attack, and the Army had not yet issued a statement. Drones also hit Sardinata, Tibu and El Tarra in the previous 72 hours; in El Tarra a school was destroyed.\n\nNorte de Santander has been in a security crisis since January 2025, when the ELN and the Frente 33 dissidents began fighting over territory and drug routes. The Ombudsman's office counts 30 early warnings about armed groups using drones in 18 departments between 2024 and 11 December 2026, saying drones are used for surveillance and intimidation as well as attacks. Watch for whether the new government's drone defences reach the region and whether the fighting spreads closer to Cucuta.",
+          "source": "Infobae",
+          "date": "2026-12-28",
+          "url": "https://www.infobae.com/colombia/2026/12/28/ataque-con-drones-explosivos-en-el-zulia-norte-de-santander-dejo-un-militar-herido/",
+          "image": "https://www.infobae.com/resizer/v2/2OP7TZZCUVCRJFBWHGT27KCPSM.JPG?auth=d23f7ed964d3ee5003fdd7998ed4d8408fc295b15d8887e7f9d437251fe73ecf&smart=true&width=1200&height=630&quality=85",
+          "credit": "Photo: Infobae",
+          "art": "shield"
+        },
+        {
+          "title": "Government raises the reward for ELN leader alias Silvana to 5,000 million pesos",
+          "summary": "President Abelardo De La Espriella announced on Saturday 26 December that the reward for information leading to the capture of Luz Amanda Pallares, alias Silvana, would rise to up to 5,000 million pesos, Semana reports. Earlier the same day he had offered up to 2,000 million. He calls her a mass leader of the ELN's north-eastern war front, which operates mainly in Catatumbo; she is wanted for terrorism, drug trafficking, homicide and forced displacement.\n\nThe ELN had said Silvana was alive after reports that she died in a bombing by Venezuelan forces in Apure on 30 October. In early December she denied responsibility for that week's drone attacks in Catatumbo and called the government illegitimate. The raised reward signals a harder line on the ELN. Watch whether it produces results or deepens the fighting in the region.",
+          "source": "Semana",
+          "date": "2026-12-27",
+          "url": "https://www.semana.com/nacion/articulo/el-gobierno-de-abelardo-de-la-espriella-aumento-hasta-5000-millones-de-pesos-la-recompensa-por-alias-silvana-del-eln/202651/",
+          "image": "https://www.semana.com/resizer/v2/74O6FBVSSVEBDDCFTUJJAXWFJI.jpg?auth=570327d4f657793a225530d727898a91489ffdaeb25ca00deb3718e8d27f1624&smart=true&quality=75&width=1280&height=720",
+          "credit": "Photo: Semana",
+          "art": "coin"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "intro": "This one also reshapes the Caribbean and Latin America.",
+      "items": [
+        {
+          "title": "US strikes a military site and shipyard in Havana's port, Trump says",
+          "summary": "Early on Monday 28 December, President Donald Trump announced on Truth Social that US forces had carried out a \"precision strike\" on a military facility and naval shipyard in the port of Havana. He said the aim was to eliminate Cuba's offensive drone and missile program. Defense Secretary Pete Hegseth said air and sea attack drones were destroyed, and Secretary of State Marco Rubio called it a targeted strike on a dangerous drone program. Trump warned of a much more powerful attack if Cuba retaliates, but told the Wall Street Journal he is not seeking further attacks. An AFP reporter in Havana heard six explosions. These claims come from the US government: NBC and ABC said they could not independently verify the images of drones that Trump and Hegseth shared, and no casualty figures had been reported.\n\nCuban Foreign Minister Bruno Rodriguez says Cuba has a legitimate right to defend itself and accuses Washington of being the threat; Cuba's ambassador to Spain called the strike a criminal act. Russia called it unprovoked aggression, and Iran condemned it. CARICOM offered to mediate and Mexico reaffirmed Cuba's sovereignty, while Cuban-American lawmakers in the US backed the action. Trump has pressured Havana for months with a fuel blockade, and in January US forces captured Venezuela's Nicolas Maduro. Watch for a Cuban military response, the damage assessment, and whether Washington keeps its word on no further strikes.",
+          "source": "NPR",
+          "date": "2026-12-28",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
+          "credit": "Photo: Getty Images via NPR",
+          "art": "ship",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Russia attacks Ukraine again within an hour of the end of its Christmas truce",
+          "summary": "A 48-hour Christmas ceasefire expired late on Friday 25 December, and Ukrainian President Volodymyr Zelenskyy said a new Russian attack began less than an hour later. Ukraine's air force said Russia launched 73 drones and 23 ballistic missiles on Saturday and that it shot down 56 of the drones. A strike on Kyiv cut water to parts of the city. Ukrainian officials reported at least two civilians killed, one in Kyiv and one in Zaporizhzhia, and more than a dozen injured. Kyiv says Russia broke the truce 7,383 times; Moscow makes similar accusations against Ukraine.\n\nThe pause was brokered by the US, and Zelenskyy had asked for it to be extended. France, Germany and the UK called for a full ceasefire from 24 December to 8 January. Two shorter pauses are planned, for New Year and for Orthodox Christmas on 7 January. Watch whether they hold and whether they lead to talks about a longer ceasefire.",
+          "source": "NBC News",
+          "date": "2026-12-26",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-russian-strike-ch-0800-49b02a.jpg",
+          "credit": "Photo: NBC News",
+          "art": "calendar"
+        }
+      ]
+    },
+    {
+      "name": "Asia and the Middle East",
+      "items": [
+        {
+          "title": "Israel kills Hezbollah's military chief near Beirut and strikes the Bekaa Valley",
+          "summary": "Israel killed Mohammad Ali Sharaf, known as Hajj Abu Issa, in an air strike south of Beirut on Saturday night, 26 December, Al Jazeera reports. Israel calls him Hezbollah's chief of staff; Hezbollah says he had been its military commander since 2025. Lebanon's health ministry says three people died in that strike, and a mother and her child were wounded. Israel then hit several sites in the Bekaa Valley on Sunday, and a building in Nabi Chit was destroyed after an evacuation order. Prime Minister Gadi Eisenkot told his cabinet Israel would keep carrying out assassinations. Lebanese President Joseph Aoun called the attacks a dangerous escalation and a violation of Lebanon's sovereignty.\n\nIt is the first killing of a commander of this rank since 2025. One analyst quoted by Al Jazeera says Israel wants to stop Hezbollah from rebuilding; another says the strike appeared to have Trump's approval, days after he hosted Eisenkot in Florida. Hezbollah paused its airport-road protest so supporters could attend the funeral. Watch whether Hezbollah responds and whether Lebanon's government can contain the escalation.",
+          "source": "Al Jazeera",
+          "date": "2026-12-27",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T205844Z_799056674_RC2WFPAGYBYR_RTRMADP_3_LEBANON-ISRAEL-1798333925.jpg?resize=1920%2C1440",
+          "credit": "Photo: Reuters via Al Jazeera",
+          "art": "plane"
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "items": [
+        {
+          "title": "Stampede at a Christmas charity gathering in Calabar, Nigeria, kills at least 19",
+          "summary": "At least 19 people died and 12 were injured in a stampede in Calabar, capital of Cross River State, on Christmas Day, Al Jazeera reports. Police say the dead include 15 women, four men and a child. Crowds had gathered at the secretariat of the City Boy Movement after rumours that trucks were bringing rice. Residents told police a distribution had been planned, but none was under way. The group says its premises were used but it did not organise the event. Amnesty International says the distributions were linked to Senator Asuquo Ekpenyong; police have opened an investigation.\n\nAmnesty says more than 180 people have died in rice-sharing stampedes in Nigeria since May 2023, and links such crowds to rising food prices and poverty. The City Boy Movement backs President Bola Tinubu's re-election bid in elections due in January. Watch the police findings and whether officials act to prevent similar events.",
+          "source": "Al Jazeera",
+          "date": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+          "credit": "Photo: AP via Al Jazeera",
+          "art": "people"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "Cuba and the United States: 65 years of confrontation",
+    "steps": [
+      "How it began: in 1959 Fidel Castro's revolutionaries overthrew Cuba's US-backed ruler, Fulgencio Batista. Washington first recognised the new government, then began imposing economic penalties, and in 1961 it cut diplomatic ties.",
+      "Key turning points: the failed Bay of Pigs invasion in 1961, a full US embargo in the early 1960s, and the 13-day missile crisis of October 1962, when Soviet nuclear missiles were found on the island. Ties were restored in December 2014 under Barack Obama, then rolled back under Donald Trump from 2017.",
+      "Where it stands: in January 2026 Trump declared Cuba an unusual and extraordinary threat to US security and authorised tariffs on countries that supply it with oil. Mexico suspended its shipments in February. On 28 December the US struck a site in Havana's port, saying it was a drone program.",
+      "What each side wants: Washington says it wants to end Cuba's drone and missile program and to see freedom for Cubans, and it has pushed for a change of government. Havana says it is a defensive state, rejects talks on changing its system, and says it will defend its sovereignty.",
+      "What to watch: whether Cuba retaliates, whether the US keeps to its word on no further strikes, how the fuel shortage affects daily life on the island, and whether CARICOM or Mexico can mediate."
+    ],
+    "url": "https://www.cfr.org/backgrounder/us-cuba-relations",
+    "source": "Council on Foreign Relations",
+    "art": "flag"
+  },
+  "recap": [
+    {
+      "label": "Colombia",
+      "line": "Drones keep hitting Catatumbo; ELN leader's reward rises to 5,000 million pesos.",
+      "art": "shield"
+    },
+    {
+      "label": "United States",
+      "line": "US strikes a Havana port site; Cuba calls it illegal.",
+      "art": "ship"
+    },
+    {
+      "label": "Europe",
+      "line": "Russia hits Ukraine again within an hour of the Christmas truce ending.",
+      "art": "calendar"
+    },
+    {
+      "label": "Asia and the Middle East",
+      "line": "Israel kills Hezbollah's military chief near Beirut.",
+      "art": "plane"
+    },
+    {
+      "label": "Africa",
+      "line": "Charity-event stampede in Calabar, Nigeria, kills at least 19.",
+      "art": "people"
+    }
+  ]
+}
