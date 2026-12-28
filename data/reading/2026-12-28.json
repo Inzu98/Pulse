@@ -1,0 +1,87 @@
+{
+  "section": "reading",
+  "edition": "2026-12-28",
+  "brief": [
+    "Name a brand well with *Hello, My Name Is Awesome*: a 170-page checklist.",
+    "*Super Mario Bros. 3* shows how a game teaches without words.",
+    "Survey of 882 creatives: *burnout* is high and AI trust is low.",
+    "Seneca on the *shortness* of life: a 40-minute classic on time.",
+    "On 1 January, 1931's *Dracula* and *City Lights* join the public domain."
+  ],
+  "groups": [
+    {
+      "name": "Books",
+      "intro": "Two short reads for the holidays.",
+      "items": [
+        {
+          "title": "Hello, My Name Is Awesome, by Alexandra Watkins",
+          "summary": "A short, practical guide to naming a business, product or project. Watkins, founder of a naming agency, boils it down to the SMILE and SCRATCH tests: a good name is Suggestive, Memorable, Imagery-rich, Legs (it extends into a brand world) and Emotional, and a bad one is Spelled wrong, Copycat, Random, Annoying, Tame, Curse-ridden or Hard to pronounce. About 170 pages in the second edition, in English.\n\nNaming sits right at the start of every branding job, and designers are often pulled into it without a method. This book gives you a quick checklist, plenty of real before-and-after examples, and a way to explain to a client why their favourite name will not work. Read it in one sitting before your next identity project.",
+          "source": "Berrett-Koehler Publishers",
+          "date": "2019-10-01",
+          "url": "https://www.penguinrandomhouse.com/books/575133/hello-my-name-is-awesome-by-alexandra-watkins",
+          "image": "https://images4.penguinrandomhouse.com/smedia/9781523099986",
+          "credit": "Cover: Berrett-Koehler / Penguin Random House",
+          "art": "tag",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#F5C518'/><rect x='80' y='90' width='760' height='820' rx='36' fill='#FFFFFF' transform='rotate(-3 460 500)'/><rect x='80' y='90' width='760' height='250' rx='36' fill='#1E4FA8' transform='rotate(-3 460 500)'/><text x='460' y='200' font-family='Big Shoulders Display' font-size='110' font-weight='900' fill='#FFFFFF' text-anchor='middle' transform='rotate(-3 460 500)'>HELLO</text><text x='460' y='300' font-family='General Sans' font-size='46' font-weight='700' fill='#FFFFFF' text-anchor='middle' letter-spacing='4' transform='rotate(-3 460 500)'>MY NAME IS</text><text x='460' y='640' font-family='Gambetta' font-size='190' font-weight='700' font-style='italic' fill='#111111' text-anchor='middle' transform='rotate(-3 460 500)'>Awesome</text><rect x='120' y='700' width='680' height='14' fill='#1E4FA8' transform='rotate(-3 460 500)'/><text x='1000' y='300' font-family='Big Shoulders Display' font-size='120' font-weight='800' fill='#111111'>HOW TO CREATE</text><text x='1000' y='430' font-family='Big Shoulders Display' font-size='120' font-weight='800' fill='#111111'>BRAND NAMES</text><text x='1000' y='560' font-family='Big Shoulders Display' font-size='120' font-weight='800' fill='#111111'>THAT STICK</text><line x1='1000' y1='620' x2='1520' y2='620' stroke='#111111' stroke-width='6'/><text x='1000' y='740' font-family='General Sans' font-size='56' font-weight='700' fill='#111111' letter-spacing='4'>ALEXANDRA</text><text x='1000' y='810' font-family='General Sans' font-size='56' font-weight='700' fill='#111111' letter-spacing='4'>WATKINS</text><text x='1000' y='900' font-family='General Sans' font-size='30' fill='#111111' letter-spacing='3'>COMPLETELY REVISED AND UPDATED</text></svg>",
+          "cover": true
+        },
+        {
+          "title": "Super Mario Bros. 3, by Alyse Knorr",
+          "summary": "A Boss Fight Books volume on the 1988 Nintendo classic, part memoir and part design study. Knorr, a poet and professor, asks why this game has been loved for so long and weaves her own childhood with it through the level design, the power-ups and the way the game teaches you without words. Around 170 pages, in English, also sold as an ebook.\n\nFor a designer it is a lesson in how a good system teaches, surprises and rewards, which applies equally to a brand, a carousel or an app. It is also an easy, personal read, and it shows how to write about something you love with precision.",
+          "source": "Boss Fight Books",
+          "date": "2016-07-18",
+          "url": "https://bossfightbooks.com/products/super-mario-bros-3-by-alyse-knorr",
+          "image": "https://bossfightbooks.com/cdn/shop/files/BFB_Covers_with_Color_Background_11_08144562-1481-47e3-8e0a-910cc854dbb3.png?v=1773270521",
+          "credit": "Cover: Boss Fight Books",
+          "art": "pixel",
+          "bookCover": "<svg viewBox='0 0 1600 1000'><rect width='1600' height='1000' fill='#BCC0F2'/><rect x='120' y='90' width='1360' height='820' fill='#FFFFFF'/><ellipse cx='500' cy='520' rx='250' ry='200' fill='#3340C8' opacity='0.85'/><circle cx='330' cy='400' r='90' fill='#3340C8'/><polygon points='270,330 300,250 350,320' fill='#3340C8'/><polygon points='360,320 410,250 430,340' fill='#3340C8'/><circle cx='300' cy='410' r='22' fill='#FFFFFF'/><path d='M620 640 Q820 700 900 560 Q960 450 880 380' fill='none' stroke='#3340C8' stroke-width='70' stroke-linecap='round'/><path d='M700 660 L720 610 M790 680 L805 625 M860 620 L890 575' stroke='#FFFFFF' stroke-width='22'/><rect x='1000' y='120' width='440' height='4' fill='#3340C8'/><text x='1000' y='400' font-family='General Sans' font-size='96' font-weight='700' fill='#2A35B8'>Super Mario</text><text x='1000' y='510' font-family='General Sans' font-size='96' font-weight='700' fill='#2A35B8'>Bros. 3</text><line x1='1000' y1='580' x2='1440' y2='580' stroke='#3340C8' stroke-width='3'/><text x='1000' y='660' font-family='General Sans' font-size='54' fill='#2A35B8'>Alyse Knorr</text><rect x='120' y='790' width='330' height='120' fill='#2A35B8'/><text x='285' y='862' font-family='General Sans' font-size='36' fill='#FFFFFF' text-anchor='middle'>Boss Fight Books</text></svg>"
+        }
+      ]
+    },
+    {
+      "name": "Free reads",
+      "intro": "Free to read online, no sign-up.",
+      "items": [
+        {
+          "title": "The state of the creative industry 2026: what our survey tells us about pay, burnout and AI, by Tom May",
+          "summary": "Creative Boom's survey of 882 creative professionals in the UK and US. Headlines: 69% reported burnout in the past year, 86% use AI tools yet only 10% think AI's overall effect on the industry is positive, and half feel less financially secure than a year ago. Close to 47% of self-employed creatives earn under 30,000 pounds a year. About a 5-minute read, in English.\n\nUseful as a mirror and a benchmark: how your peers feel about money, workload and AI tools, and what the data says about freelancing. Use it to sanity-check your own rates and habits, and as material for a conversation with clients about pricing and timelines.",
+          "source": "Creative Boom",
+          "date": "2026-06-29",
+          "url": "https://www.creativeboom.com/news/the-state-of-the-creative-industry-2026-what-our-survey-tells-us-about-money-burnout-and-ai/",
+          "image": "https://media.creativeboom.com/219f374a-cc69-4a7f-848c-ca5c93444b6d/conversions/ba02fee66073e29290cda59a17315e57529305e8-medium.webp",
+          "credit": "Image: Creative Boom",
+          "art": "chartDown"
+        },
+        {
+          "title": "On the Shortness of Life, by Seneca",
+          "summary": "A letter-essay written almost 2,000 years ago, free to read on Standard Ebooks in Aubrey Stewart's translation. Seneca's argument: life is long enough if you use it well, but most people squander it on busyness, vanity and postponing. The remedy is to guard your time as the scarce thing it is. Roughly 8,000 words, about 40 minutes, in English.\n\nThis week's world topic is philosophy. For a freelancer who sells hours, it is a bracing read on saying no, on which work deserves your time, and on not living for some future quiet season. It is old, short, and surprisingly practical.",
+          "source": "Standard Ebooks",
+          "url": "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-the-shortness-of-life",
+          "art": "calendar"
+        },
+        {
+          "title": "The History Of Logos And Logo Design, by Smashing Magazine",
+          "summary": "A long illustrated history of the logo, from ancient marks and makers' stamps through the rise of twentieth-century corporate identity. It is free to read in the browser, in English, and takes about 20 minutes.\n\nThe article is from 2010, so treat it as background rather than the latest word. It is a good way to see where today's branding conventions came from, and it gives you a visual vocabulary and a few stories to use when explaining a mark's purpose to clients.",
+          "source": "Smashing Magazine",
+          "date": "2010-07-01",
+          "url": "https://smashingmagazine.com/2010/07/the-evolution-of-the-logo",
+          "art": "bezier"
+        }
+      ]
+    },
+    {
+      "name": "One thing to know",
+      "items": [
+        {
+          "title": "Public Domain Day 2027: 1931 works become free to use in the US",
+          "summary": "On 1 January 2027, works first published in 1931 enter the US public domain, as their 95-year copyright term ends, along with sound recordings from 1926. The list includes the original films Dracula, Frankenstein, City Lights and M, plus books such as The Glass Key and Histoire de Babar. Only the original 1931 versions are free; later adaptations may still be protected. Outside the US, rules differ.\n\nFor a designer, this is raw material: posters, stills, typography and stories you can remix legally in the US, and a reminder to check where a work stands before reusing anything. It is also a neat lens on how copyright works. The Public Domain Review's countdown is a pleasant way to browse.",
+          "source": "The Public Domain Review",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+          "credit": "Image: The Public Domain Review",
+          "art": "calendar"
+        }
+      ]
+    }
+  ]
+}
