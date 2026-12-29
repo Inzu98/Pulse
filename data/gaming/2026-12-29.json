@@ -1,0 +1,54 @@
+{
+  "section": "gaming",
+  "edition": "2026-12-29",
+  "brief": [
+    "Silksong's second free expansion, *Steelslayer*, is coming in 2027.",
+    "NetEase pulls the plug on *Destiny: Rising* on February 21.",
+    "Portal designer Kim Swift opens *Larkspur Interactive*, with a debut game due in 2027.",
+    "A quiet holiday week: the news is small, but it points to a *busy* new year."
+  ],
+  "groups": [
+    {
+      "name": "Coming soon",
+      "intro": "A holiday-week surprise from Team Cherry.",
+      "items": [
+        {
+          "title": "Hollow Knight: Silksong gets a second free expansion, Steelslayer, in 2027",
+          "summary": "Team Cherry announced Steelslayer on December 22, 2026, the second free expansion for Hollow Knight: Silksong. It promises new lethal boss fights, new tools, and new music from composer Christopher Larkin. The story centers on a trio of assassins led by Steel Assassin Sharpe, a character originally conceived by a Kickstarter backer. There is no exact release date yet, only 2027, and a teaser trailer is out.\n\nSteelslayer follows Sea of Sorrow, the first free expansion, which launched on December 11. Team Cherry has not said whether this will be the last big free update. Watch for a date and platform list in the new year. Designer note: the teaser leans on stark silhouettes and a tight color palette, a good example of how a strong limited palette can carry a whole identity.",
+          "source": "Game Informer",
+          "date": "2026-12-23",
+          "url": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/23/e113f05c/Hollow%20Knight_%20Silksong%20-%20Steelslayer%20Teaser%20screenshot.jpg.webp",
+          "credit": "Image: Team Cherry via Game Informer",
+          "art": "sword",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Big news",
+      "items": [
+        {
+          "title": "NetEase will shut down Destiny: Rising on February 21, 2027",
+          "summary": "NetEase told players through an in-game notice that Destiny: Rising, its free-to-play mobile spin-off of Bungie's shooter, will go offline on February 21, 2027, at 11 p.m. Pacific. In-game purchases and new sign-ups were already switched off on December 20, and the game has left app stores. It launched in August 2025, so it will have run for under 18 months. No reason was given.\n\nThe closure lands months after Destiny 2's final content update, which leaves the franchise's future unclear. It is a reminder that live-service mobile games can vanish fast. Watch for any refund or progress-transfer details before the shutdown.",
+          "source": "GOSU Gamers",
+          "date": "2026-12-22",
+          "url": "https://www.gosugamers.net/entertainment/news/79629-netease-announces-end-of-service-for-destiny-rising-in-february-2027",
+          "image": "https://static.gosugamers.net/93/ad/0d/45c121a6ef7b41a11e2437f02e6c6f1f9469d487426683627584ed3e8c.webp",
+          "credit": "Image: NetEase / Bungie via GOSU Gamers",
+          "art": "server"
+        },
+        {
+          "title": "Portal designer Kim Swift launches Larkspur Interactive",
+          "summary": "Kim Swift, a designer on Portal, announced Larkspur Interactive on December 21, 2026. The independent studio was founded in March 2026, after Swift was laid off by Xbox in 2024. It focuses on original multiplayer games, and its debut title will be announced in 2027. Platforms and funding details were not given.\n\nIt is one more studio born from the layoff waves of recent years. Watch for the first reveal next year, and for the new studio's logo and visual identity, which will say a lot about its tone.",
+          "source": "PC Gamer",
+          "date": "2026-12-21",
+          "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+          "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-2560-80.jpg",
+          "credit": "Photo: PC Gamer",
+          "art": "city"
+        }
+      ]
+    }
+  ]
+}
