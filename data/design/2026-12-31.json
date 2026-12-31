@@ -1,0 +1,102 @@
+{
+  "section": "design",
+  "edition": "2026-12-31",
+  "brief": [
+    "IKEA's best-print-ad winner *hides the price* and lets materials do the selling.",
+    "Brazil's Caixa answered its logo critics with a film about *believing*, not a defense.",
+    "2026 was the year *AI ads* turned into a PR problem: Samsung, Colgate, Skechers, Gucci.",
+    "Designers expect *wonky*, human-made work in 2027, with type as the main signal.",
+    "Config 2027 runs *May 25 to 27*, with a free virtual pass."
+  ],
+  "groups": [
+    {
+      "name": "Brands and campaigns",
+      "items": [
+        {
+          "title": "IKEA's best print ad of 2026 hides the price tag",
+          "summary": "Creative Bloq named IKEA's print and outdoor campaign by Mother London the best print advert of 2026, in a piece published on 30 December. Photographer Marloes Haarman shot products such as a cast-iron pan and a velvet sofa against single-color backgrounds. The ads drop IKEA's usual large price tags and carry lines like \"If you saw the price, you wouldn't believe...\" followed by a material fact: it's solid wood, it's 100% wool. They ran in mid-January, next to rivals' red-sticker sale promotions.\n\nIt works because price is a mental shortcut for quality. Take it away and the viewer judges material and form first, while the quiet, premium look still hints at affordability. A designer can borrow the move: remove the element everyone in the category shouts, and let the product photo and one precise line carry the message.",
+          "source": "Creative Bloq",
+          "date": "2026-12-30",
+          "url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
+          "image": "https://cdn.mos.cms.futurecdn.net/eqnRkW62Jybu6NPGpfWGbC-1920-80.jpg",
+          "credit": "Image: IKEA / Mother London via Creative Bloq",
+          "art": "frame",
+          "cover": true
+        },
+        {
+          "title": "Brazil's Caixa answers logo critics with a film about doubters",
+          "summary": "Caixa, the Brazilian state bank, refreshed its logo with the agency Tátil to feel more modern and human while staying instantly recognizable. Some people mocked it online and posted their own over-the-top \"hyperbaroque\" versions. Instead of replying to the comments, Caixa and the agency Propeg released an ad on which people face criticism of their own changes, such as a new haircut, going to college later in life or switching careers, and keep going. The voiceover ends: \"There will always be those who doubt and those who believe in you.\" Creative Bloq covered it on 30 December 2026.\n\nPropeg's chief creative officer, Emerson Braga, said the film includes both supportive and critical opinions rather than answering each comment. The takeaway for a designer: when a rebrand gets roasted, a calm story that moves the conversation to the audience's own life can work better than defending the logo. It is also a verified Latin American pick.",
+          "source": "Creative Bloq",
+          "date": "2026-12-30",
+          "url": "https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design",
+          "image": "https://cdn.mos.cms.futurecdn.net/ejRfKMMFUvDPsGTU8QoTud-1000-80.jpg",
+          "credit": "Image: Caixa via Creative Bloq",
+          "art": "megaphone"
+        }
+      ]
+    },
+    {
+      "name": "Trends",
+      "items": [
+        {
+          "title": "2026 was the year AI-made ads became a PR problem",
+          "summary": "Creative Bloq's 27 December year-end piece lists the AI-made work that drew the most heat in 2026. Samsung's February phone ads, made with AI and carrying a prominent disclaimer, were mocked in comments, with several calling them the \"best iPhone ad ever.\" Colgate, Skechers and Gucci were criticized for blatant AI use, and Just Eat apologized after a menu image showed a \"kids' margherita\" as a margarita cocktail. Coca-Cola made AI Christmas ads two years running, then went low-key and human in 2026. Oxford University Press chose \"slopaganda\" as its 2026 word of the year; Cambridge picked \"human.\" The article gives no sales or view numbers.\n\nFor a freelancer the lesson is practical: clients now worry about looking machine-made. Showing real process, sketches and hand-made choices is becoming part of what you sell.",
+          "source": "Creative Bloq",
+          "date": "2026-12-27",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+          "image": "https://cdn.mos.cms.futurecdn.net/iSgoZHTXNgCHYc35SdKi2X-800-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "megaphone"
+        },
+        {
+          "title": "2027 forecast: wonky, warm and visibly human",
+          "summary": "In a 22 December feature, Creative Bloq's Tom May gathers 2027 graphic design predictions. Studio Blackburn's Mark Jones says \"AI makes perfection easy,\" so rough edges, grit and texture read as real; he points to All Purpose's identity for London brewery Two Tribes. Serious sectors are expected to move away from corporate polish, and brands will need to prove people were actually involved, since AI can imitate a handmade look. Hand-drawn type and visible texture carry over from 2026.\n\nA companion piece on 29 December says typography matters more: Landor's Gianluca Ciancaglini expects brands to treat type as one of their most valuable assets, because character \"still comes from human craft.\" Landor's examples include a typeface for Imperia drawn from pasta sheets. For your portfolio: show the sketchbook, and make the lettering the idea.",
+          "source": "Creative Bloq",
+          "date": "2026-12-22",
+          "url": "https://creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027",
+          "image": "https://cdn.mos.cms.futurecdn.net/AnaUJbGBPhEe96MWeBHbXe-1024-80.jpg",
+          "credit": "Image: Apple, via Creative Bloq",
+          "art": "bezier"
+        },
+        {
+          "title": "Instagram's AI post summaries misread artists' work",
+          "summary": "Instagram has added AI summaries labeled \"About this Post\" and \"About this Reel,\" reachable from the menu beside a post. Creative Bloq reported on 31 December that artists say the summaries get work wrong: one tattoo artist said the AI misread their symbolism and mistook an ant photo for a tattoo, and another said a painting was described as a fictional animal despite the real species being named in the caption. Some summaries link to outside sites, including ads for rival businesses and AI image generators. Artists cannot opt out, edit the text or remove the links; they can only report bad sources to Meta.\n\nIf you post carousels and portfolio pieces there, write explicit captions and alt text. They are the one input you control, and the summaries seem to lean on them.",
+          "source": "Creative Bloq",
+          "date": "2026-12-31",
+          "url": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists",
+          "image": "https://cdn.mos.cms.futurecdn.net/pX3BkaFhfz9CSFczS2KdWe-1920-80.png",
+          "credit": "Image: Instagram via Creative Bloq",
+          "art": "eye"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "items": [
+        {
+          "title": "Framer adds branch cherry-picking, a ChatGPT plugin and carousels",
+          "summary": "Framer's changelog lists four December releases. On 17 December a plugin lets you build and publish Framer sites from ChatGPT and Codex, then open the canvas to adjust layout and type. On 14 December, branching lets you discard selected changes from a branch or move them to a new one, which helps when the Framer Agent makes many edits at once. On 8 December, workspace-wide Skills can be shared across projects, and on 3 December a Carousel effect adds paging, snapping and swipe to any Stack.\n\nThe carousel effect is the one for social-first designers: you can prototype swipeable content for a client site without code. The changelog does not state pricing or plan limits, so check your plan before promising features.",
+          "source": "Framer",
+          "date": "2026-12-17",
+          "url": "https://www.framer.com/updates",
+          "art": "cursor"
+        }
+      ]
+    },
+    {
+      "name": "Events",
+      "items": [
+        {
+          "title": "Figma Config 2027: May 25 to 27, with a free virtual pass",
+          "summary": "Config 2027 takes place 25 to 27 May 2027 at Pier 80 in San Francisco, in person and online. In-person tickets are $600 early bird (regular $1,200) while supplies last; the virtual pass is free. Register at figma.com/san-francisco/register. Speaker notices go out by 12 March, and Figma has said it will share the agenda in April.\n\nFor a designer in Latin America the free virtual pass is the way in. No Colombia-based graphic design event with a confirmed 2027 date turned up this week: La Feria del Diseño in Medellin is listed for 16 to 18 September 2027, but it is broad (furniture, interiors) and outside the 6-month window. Colombian event dates: no confirmed date found.",
+          "source": "Figma",
+          "date": "2026-12-31",
+          "url": "https://config.figma.com/",
+          "image": "https://cdn.sanity.io/images/zzn8a256/config2027-staging/e5069961385126be82b1b2e1c40b647a024c0f60-1200x630.png?w=1200&q=70&fit=max&auto=format",
+          "credit": "Image: Figma",
+          "art": "calendar"
+        }
+      ]
+    }
+  ]
+}
