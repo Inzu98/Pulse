@@ -1,80 +1,72 @@
 {
   "section": "ai",
-  "edition": "2026-12-25",
+  "edition": "2027-01-01",
   "brief": [
-    "Claude *Sonnet 5.6* is now the free default, with better visual and 3D work.",
-    "Meta's open *Muse Glimmer 1.5* reads images on one consumer GPU.",
-    "ChatGPT voice can now *watch* your camera or screen on paid plans.",
-    "Try *Firefly Quick Actions*, an image-to-3D mockup and an AI carousel check this week."
+    "A quiet holiday week, but *AI copycats* hit a best-selling author's book cover and a yogurt startup's whole brand.",
+    "Instagram now adds *AI summaries* to art posts, with no opt-out, and artists say they misread the work.",
+    "Before you show a client an AI-made identity, run a *reverse image search* on it.",
+    "Figma's built-in image tools (*edit, expand, remove background*) can clean up assets without leaving the file.",
+    "Claude can build a *first-draft deck* as a real PPTX you then polish in your own design."
   ],
   "groups": [
     {
       "name": "What's new",
       "items": [
         {
-          "title": "Claude Opus 5.6 and Sonnet 5.6 improve at visual and 3D work; Sonnet becomes the free default",
-          "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21. The company says Opus 5.6 is better at vision and spatial tasks: reading dense charts and documents, building visualizations and front-end pages, and producing 3D models. A new artifact type, Claude 3D Builds, lets you describe an object, refine it and export it for 3D printing. Anthropic reports that Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5 in its own tests. Sonnet 5.6 is now the default model on the Free plan; both models are on all paid plans, and API prices are unchanged (Opus US$4/$20 and Sonnet US$2/$10 per million input/output tokens). Those results are the company's claims.\n\nFor a designer, the practical change is that the free tier now runs a newer model, which is good enough to review slides, carousels or layouts you upload and to draft copy. Paid plans have up to 2x usage until January 3. Test it on your own files before trusting it with client deadlines.",
-          "source": "Anthropic",
-          "date": "2026-12-21",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
-          "credit": "Image: Anthropic",
-          "art": "spark",
+          "title": "Instagram adds AI summaries to posts and Reels, and artists say they get the art wrong",
+          "summary": "Meta has added AI-generated \"About this Post\" and \"About this Reel\" summaries on Instagram, reachable from the menu beside a post. Some describe what is in the image, which can help people with visual impairments. Others go further: they claim to explain what a work means, pull in outside web sources and guess the artist's intent. Creative Bloq, reporting on December 31, 2026, says a tattoo artist saw a photo of an ant read as a tattoo, and another artist's painting was described as a fictional animal even though the caption gave the real species' scientific name. Some summaries reportedly linked to rival businesses or AI image generators. There is currently no way to opt out, and users cannot edit the linked sources, only report them to Meta.\n\nFor a designer who posts portfolio work or carousels, this means a machine may now caption your work in public. Write clear captions, alt text and project credits so the AI has accurate text to draw on, and check how a few of your posts are summarized. Keep an eye on whether Meta adds an opt-out.",
+          "source": "Creative Bloq",
+          "date": "2026-12-31",
+          "url": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists",
+          "image": "https://cdn.mos.cms.futurecdn.net/NNypiosr9YQhUjifcjyJfn-1000-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "eye"
+        }
+      ]
+    },
+    {
+      "name": "How people use it",
+      "items": [
+        {
+          "title": "AI copycats: a best-selling author's cover and a yogurt startup's whole brand were cloned",
+          "summary": "Creative Bloq's 2026 wrap-up on AI plagiarism, published December 31, names several cases. Fans flagged a self-published novel on Amazon and Barnes & Noble whose cover closely resembled Kailey Whitman's illustration for Stephanie Garber's A Curse of True Love. In November, startup Cupful launched with packaging, photography, illustrations and a website almost identical to the yogurt brand Sourmilk. Founder Shreya Goyal told Inc she had used AI to generate her whole brand system and had not known about Sourmilk; the AI cloned the closest comparable brand, she said, and she cancelled the launch. Vaseline was also accused of copying an artist in an AI-made ad. Platforms are reacting unevenly: Amazon caps uploads at two per format per week, Etsy wants product images to match the product, and Snap keeps fully AI-generated content out of Spotlight recommendations.\n\nThe Cupful case is the lesson for branding work: an AI can hand you a system that is someone else's, and you will not see it until the public does. Treat AI output as a reference, run a reverse image search before presenting, and keep a record of your own process as proof of originality.",
+          "source": "Creative Bloq",
+          "date": "2026-12-31",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+          "image": "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1000-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "scale",
           "cover": true
-        },
-        {
-          "title": "Meta releases Muse Glimmer 1.5, an open 30B model that reads images and runs on one consumer GPU",
-          "summary": "On December 18 Meta published Muse Glimmer 1.5, a 30-billion-parameter multimodal model under the Apache 2.0 license, so commercial use is allowed. It accepts image and video input, and Meta says it runs on a Mac or PC with a single consumer GPU; with quantization, 32 GB of RAM is enough for its long context. The install is a few commands (muse-inference pull, then serve). The benchmark scores come from Meta's own comparisons, and Meta says it does not win every test.\n\nFor most designers this is a watch item, not a download: it needs a strong machine and some terminal comfort. What it signals is that a capable assistant that can look at your images, with no upload and no subscription, is becoming realistic for client work under NDA. Check back when someone packages it into a friendly app.",
-          "source": "Meta AI Research",
-          "date": "2026-12-18",
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-          "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
-          "credit": "Image: Meta",
-          "art": "nodes"
-        },
-        {
-          "title": "OpenAI's GPT-Live-1.2 adds live video and screen sharing to ChatGPT voice",
-          "summary": "OpenAI launched GPT-Live-1.2 on December 18, a voice model that listens, speaks and watches at the same time. On Plus, Pro, Business and Enterprise plans, ChatGPT voice can use your phone camera or share your screen on iOS and Android, for step-by-step help, feedback and translating text it sees. Free and Go users get a lighter model, GPT-Live-1.2 Quip, and the page does not list live video for them. Developers get the model in the API.\n\nPoint it at a printed proof, a packaging mockup or your screen while you work in a layout app and ask what reads badly or what is misaligned. Treat the answers as a second opinion, not a proofing step, and avoid showing unreleased client work you are not allowed to share.",
-          "source": "OpenAI",
-          "date": "2026-12-18",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-          "credit": "Image: OpenAI",
-          "art": "mic"
         }
       ]
     },
     {
       "name": "Use it in your work",
-      "intro": "Three things to try this week with tools available today.",
+      "intro": "Three things to try this week with tools you can open today.",
       "items": [
         {
-          "title": "Use Firefly Quick Actions for product ads and thumbnails",
-          "summary": "Adobe's Quick Actions are ready-made workflows inside Firefly, and Adobe says they are generally available: one-step fixes such as Remove Object and Thumbnail Generator, and guided projects such as Build Product Ad. You can also remix actions with your own style. Adobe's announcement gives no prices; Firefly runs on Adobe plans with generative credits, so check the Firefly pricing page before promising a client volume.\n\nThis week, take one client post and run it through Thumbnail Generator, then build one product ad for a social carousel cover. Keep the output as a first draft and rebuild type and brand colors by hand. Firefly Graph, which chains models into repeatable workflows (for example, applying brand guidelines across campaign assets), is still in beta, so only experiment with it.",
-          "source": "Adobe",
-          "date": "2026-11-10",
-          "url": "https://news.adobe.com/news/2026/11/adobe-firefly-expands",
-          "image": "https://news.adobe.com/news/2026/11/media_1be983d78cf64b14905c05379432c9a51f63f93b1.jpg?width=1200&format=pjpg&optimize=medium",
-          "credit": "Image: Adobe",
+          "title": "Check AI-made brand work for look-alikes with Google Lens",
+          "summary": "Export the logo, packaging mockup or key visual you are about to present, then search it by image: upload it on google.com, drag it into the search box, or in Chrome right-click an image and choose Search with Google Lens. Scan the results for near-matches in the same category, and repeat with a crop of the most distinctive element (a mark, a pattern, an illustration style). Google's help page explains the steps; it does not state a price, though the image search is available without an account.\n\nDo this before every client presentation where AI helped with the visuals. It takes five minutes and is the cheap version of what went wrong for Cupful this month. Save screenshots of the results next to your sketches as part of your process file.",
+          "source": "Google Search Help",
+          "date": "2027-01-01",
+          "url": "https://support.google.com/websearch/answer/1325808",
+          "art": "eye"
+        },
+        {
+          "title": "Fix and extend images inside Figma: edit with a prompt, expand, remove background",
+          "summary": "Figma's AI image tools work on any image in your file. Select the image, then in Figma Design choose Edit with prompt in the toolbar, write a detailed prompt, and optionally add a reference image. Expand lets you drag the blue handles to extend a photo into a wider crop, useful for turning a square photo into a cover or banner. Remove background is one click. Figma says the tools are on all plans, but the Starter plan only gets them in Figma Design, and every use draws from a shared AI credit pool, so paid plans give more room.\n\nTry it on a carousel: extend one hero photo across three slides, remove the background for a cut-out, and keep everything in the same file as your type and grid. Check results at full size before exporting, since generated edges can be soft.",
+          "source": "Figma Help Center",
+          "date": "2027-01-01",
+          "url": "https://help.figma.com/hc/en-us/articles/24004542669463",
           "art": "wand"
         },
         {
-          "title": "Turn one product image into a 3D model with TRELLIS.2 Turbo",
-          "summary": "TRELLIS.2 Turbo is a faster version of Microsoft's TRELLIS.2 that turns a single picture into a textured 3D model (a GLB file). Its authors claim up to 4.5x faster than the original in ComfyUI. The weights are MIT-licensed and free, but the benchmarks used data-center GPUs with about 18 GB of VRAM. Voyager also hosts it: the model card says one draft costs 1 credit and gives no dollar price. The image encoder carries Meta's separate DINOv3 license.\n\nA workflow to try: take a clean product or logo photo on a plain background, generate the 3D model on the hosted version, then open the GLB in Blender or an online viewer and render angles for a mockup or a rotating post. Expect rough geometry; the hosted route returns about 10,000 triangles. Good for concepts, not for final packaging art.",
-          "source": "Hugging Face",
-          "date": "2026-12-24",
-          "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/voyager-so/TRELLIS.2-Turbo.png",
-          "credit": "Image: Hugging Face",
-          "art": "pixel"
-        },
-        {
-          "title": "Ask Sonnet 5.6 to review a carousel before you send it",
-          "summary": "Now that Sonnet 5.6 is the default model on Claude's Free plan, you can upload your slides or layout exports and ask for a critique. Anthropic says the model is better at reading dense documents and charts and at catching design bugs, though these are its own test results. Paid plans raise your usage limits; the free plan has limits too.\n\nTry this: upload the slides as images and write your brand rules in the prompt (fonts, colors, minimum text size, tone). Ask it to list every slide that breaks a rule, check the reading order, and flag typos in both English and Spanish. Then verify each item yourself. It is a fast second pair of eyes, and it will sometimes be wrong.",
-          "source": "Anthropic",
-          "date": "2026-12-21",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "art": "bulb"
+          "title": "Have Claude draft a real PowerPoint or Word file from your brief",
+          "summary": "Claude can create and edit actual files: PPTX, DOCX, XLSX and PDF, up to 30MB each. On web and desktop, make sure Settings > Capabilities has file creation switched on (it is on by default for Free, Pro, Max and Ultra plans). Paste a client brief and your rough outline, ask for a 10-slide pitch structure with headlines and speaker notes, and download the PPTX. File creation uses more of your plan's usage than a normal chat, and free accounts have tighter limits.\n\nUse it for the boring first draft only: structure, copy and a content table. Then bring it into Keynote, Figma Slides or PowerPoint and apply your own type, grid and brand system, because generated layouts tend to look generic. Anything it writes is a claim to verify, not a finished pitch.",
+          "source": "Claude Help Center",
+          "date": "2027-01-01",
+          "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+          "art": "prompt"
         }
       ]
     }

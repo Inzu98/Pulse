@@ -1,0 +1,74 @@
+{
+  "section": "ai",
+  "edition": "2027-01-01",
+  "brief": [
+    "A quiet holiday week, but *AI copycats* hit a best-selling author's book cover and a yogurt startup's whole brand.",
+    "Instagram now adds *AI summaries* to art posts, with no opt-out, and artists say they misread the work.",
+    "Before you show a client an AI-made identity, run a *reverse image search* on it.",
+    "Figma's built-in image tools (*edit, expand, remove background*) can clean up assets without leaving the file.",
+    "Claude can build a *first-draft deck* as a real PPTX you then polish in your own design."
+  ],
+  "groups": [
+    {
+      "name": "What's new",
+      "items": [
+        {
+          "title": "Instagram adds AI summaries to posts and Reels, and artists say they get the art wrong",
+          "summary": "Meta has added AI-generated \"About this Post\" and \"About this Reel\" summaries on Instagram, reachable from the menu beside a post. Some describe what is in the image, which can help people with visual impairments. Others go further: they claim to explain what a work means, pull in outside web sources and guess the artist's intent. Creative Bloq, reporting on December 31, 2026, says a tattoo artist saw a photo of an ant read as a tattoo, and another artist's painting was described as a fictional animal even though the caption gave the real species' scientific name. Some summaries reportedly linked to rival businesses or AI image generators. There is currently no way to opt out, and users cannot edit the linked sources, only report them to Meta.\n\nFor a designer who posts portfolio work or carousels, this means a machine may now caption your work in public. Write clear captions, alt text and project credits so the AI has accurate text to draw on, and check how a few of your posts are summarized. Keep an eye on whether Meta adds an opt-out.",
+          "source": "Creative Bloq",
+          "date": "2026-12-31",
+          "url": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists",
+          "image": "https://cdn.mos.cms.futurecdn.net/NNypiosr9YQhUjifcjyJfn-1000-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "eye"
+        }
+      ]
+    },
+    {
+      "name": "How people use it",
+      "items": [
+        {
+          "title": "AI copycats: a best-selling author's cover and a yogurt startup's whole brand were cloned",
+          "summary": "Creative Bloq's 2026 wrap-up on AI plagiarism, published December 31, names several cases. Fans flagged a self-published novel on Amazon and Barnes & Noble whose cover closely resembled Kailey Whitman's illustration for Stephanie Garber's A Curse of True Love. In November, startup Cupful launched with packaging, photography, illustrations and a website almost identical to the yogurt brand Sourmilk. Founder Shreya Goyal told Inc she had used AI to generate her whole brand system and had not known about Sourmilk; the AI cloned the closest comparable brand, she said, and she cancelled the launch. Vaseline was also accused of copying an artist in an AI-made ad. Platforms are reacting unevenly: Amazon caps uploads at two per format per week, Etsy wants product images to match the product, and Snap keeps fully AI-generated content out of Spotlight recommendations.\n\nThe Cupful case is the lesson for branding work: an AI can hand you a system that is someone else's, and you will not see it until the public does. Treat AI output as a reference, run a reverse image search before presenting, and keep a record of your own process as proof of originality.",
+          "source": "Creative Bloq",
+          "date": "2026-12-31",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+          "image": "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1000-80.jpg",
+          "credit": "Image: Creative Bloq",
+          "art": "scale",
+          "cover": true
+        }
+      ]
+    },
+    {
+      "name": "Use it in your work",
+      "intro": "Three things to try this week with tools you can open today.",
+      "items": [
+        {
+          "title": "Check AI-made brand work for look-alikes with Google Lens",
+          "summary": "Export the logo, packaging mockup or key visual you are about to present, then search it by image: upload it on google.com, drag it into the search box, or in Chrome right-click an image and choose Search with Google Lens. Scan the results for near-matches in the same category, and repeat with a crop of the most distinctive element (a mark, a pattern, an illustration style). Google's help page explains the steps; it does not state a price, though the image search is available without an account.\n\nDo this before every client presentation where AI helped with the visuals. It takes five minutes and is the cheap version of what went wrong for Cupful this month. Save screenshots of the results next to your sketches as part of your process file.",
+          "source": "Google Search Help",
+          "date": "2027-01-01",
+          "url": "https://support.google.com/websearch/answer/1325808",
+          "art": "eye"
+        },
+        {
+          "title": "Fix and extend images inside Figma: edit with a prompt, expand, remove background",
+          "summary": "Figma's AI image tools work on any image in your file. Select the image, then in Figma Design choose Edit with prompt in the toolbar, write a detailed prompt, and optionally add a reference image. Expand lets you drag the blue handles to extend a photo into a wider crop, useful for turning a square photo into a cover or banner. Remove background is one click. Figma says the tools are on all plans, but the Starter plan only gets them in Figma Design, and every use draws from a shared AI credit pool, so paid plans give more room.\n\nTry it on a carousel: extend one hero photo across three slides, remove the background for a cut-out, and keep everything in the same file as your type and grid. Check results at full size before exporting, since generated edges can be soft.",
+          "source": "Figma Help Center",
+          "date": "2027-01-01",
+          "url": "https://help.figma.com/hc/en-us/articles/24004542669463",
+          "art": "wand"
+        },
+        {
+          "title": "Have Claude draft a real PowerPoint or Word file from your brief",
+          "summary": "Claude can create and edit actual files: PPTX, DOCX, XLSX and PDF, up to 30MB each. On web and desktop, make sure Settings > Capabilities has file creation switched on (it is on by default for Free, Pro, Max and Ultra plans). Paste a client brief and your rough outline, ask for a 10-slide pitch structure with headlines and speaker notes, and download the PPTX. File creation uses more of your plan's usage than a normal chat, and free accounts have tighter limits.\n\nUse it for the boring first draft only: structure, copy and a content table. Then bring it into Keynote, Figma Slides or PowerPoint and apply your own type, grid and brand system, because generated layouts tend to look generic. Anything it writes is a claim to verify, not a finished pitch.",
+          "source": "Claude Help Center",
+          "date": "2027-01-01",
+          "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+          "art": "prompt"
+        }
+      ]
+    }
+  ]
+}
