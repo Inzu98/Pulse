@@ -1,0 +1,97 @@
+{
+  "section": "daily",
+  "edition": "2027-01-01",
+  "brief": [
+    "Colombia's president says the air force bombed *La Guajira* targets on New Year's morning; results are not yet confirmed.",
+    "Two drone attacks in *Antioquia* killed three soldiers, as the drone threat keeps spreading.",
+    "The UN Security Council met on the US strike on *Cuba* and ended with no vote; the US veto makes action unlikely.",
+    "Ukraine and Russia are in a 48-hour *truce*, after Russia said a Ukrainian strike killed 18 in Lgov."
+  ],
+  "groups": [
+    {
+      "name": "Colombia",
+      "items": [
+        {
+          "title": "De La Espriella says the air force bombed 'narcoterrorist' targets in La Guajira",
+          "summary": "President Abelardo De La Espriella announced on X that he authorised the Colombian Air Force to bomb what he called narcoterrorist targets of high strategic value in La Guajira, carried out at 1:30 a.m. on 1 January, El Tiempo reports. He said he would share results once the operational information is consolidated and verified. So far the government has not said which armed group was targeted, or whether anyone was killed, captured or wounded.\n\nThis is the latest of a series of bombings the government has ordered. On 27 December the president announced a strike on a 24-kilometre illegal road in Cauca that authorities say was used by the 'Jaime Martinez' armed group, and the Ombudsperson, Iris Marin, questioned whether a road is a legitimate military target. El Tiempo counts 15 bombings against armed groups in nine departments. Watch for the official results and for how the public and the Ombudsperson's office react.",
+          "source": "El Tiempo",
+          "date": "2027-01-01",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/31/6b367731334b3.jpeg",
+          "credit": "Photo: Presidencia / El Tiempo",
+          "art": "plane",
+          "cover": true
+        },
+        {
+          "title": "Three soldiers killed in two drone attacks in northeastern Antioquia",
+          "summary": "Two drone attacks within 48 hours killed three Colombian Army soldiers and wounded four in Antioquia's Nordeste region, El Tiempo reports. On 31 December in Segovia, Sergeant First Class Jehimer Quintero Osorio and soldier Edgar Sebastian Garcia Martinez died and two others were wounded; on 29 December in Amalfi, soldier Jonatan Pascal Patino died and two more were wounded. Officials initially blamed the Segovia attack on Estructura 4 of the FARC dissidents led by alias Calarca, and the Amalfi attack on the ELN. These are early attributions, not confirmed findings.\n\nPresident De La Espriella said the response would be 'on the ground' and ordered a stronger offensive against Estructura 4. Antioquia's governor, Andres Julian Rendon, asked for anti-drone systems for soldiers in municipalities outside the 7th Army Division's area, saying an earlier national decision left them out. Armed groups' cheap drones have become a daily danger for troops and civilians in several regions. Watch for whether the anti-drone request is granted.",
+          "source": "El Tiempo",
+          "date": "2026-12-31",
+          "url": "https://www.eltiempo.com/colombia/medellin/violento-cierre-de-ano-en-el-nordeste-de-antioquia-tres-militares-muertos-y-cuatro-heridos-en-dos-ataques-con-drones-en-menos-de-48-horas-3613040",
+          "art": "shield"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "items": [
+        {
+          "title": "UN Security Council debates the US strike on Cuba and ends without a vote",
+          "summary": "The UN Security Council met for about three hours on Tuesday 29 December at Cuba's request, backed by Russia and China, and ended without a vote, The Rio Times reports. US ambassador Mike Waltz defended the 28 December strike on Havana as a response to a threat 'just 90 miles' from US soil, and accused Cuba of building drones linked to Iran; the report says he offered no evidence. Cuba's ambassador, Ernesto Soberon, said his country poses no threat to the US. UN chief Antonio Guterres called the attack a violation of international law. The UK's ambassador said Britain had seen no evidence that would justify military action under international law. Colombia and Argentina were the only countries reported backing the strike.\n\nAny Council resolution critical of Washington would face a US veto, so action there is unlikely. Cuba now plans to seek a condemnation in the General Assembly, where no country has a veto but votes are not binding; no date is set. In Washington, House Democratic leader Hakeem Jeffries said the House would advance a war powers resolution, which would require congressional approval for further attacks; such resolutions have so far failed. The US also raised its Cuba travel advisory to Level 3.",
+          "source": "The Rio Times",
+          "date": "2026-12-30",
+          "url": "https://www.riotimesonline.com/un-ends-cuba-strike-debate-with-no-vote/",
+          "image": "https://www.riotimesonline.com/wp-content/uploads/2026/12/united-nations-security-council-meeting-on-the-comprehensive-w-67110fb792-scaled.jpg",
+          "credit": "Photo: The Rio Times",
+          "art": "globe"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "items": [
+        {
+          "title": "Russia says a Ukrainian strike killed 18 in Lgov, hours before the New Year truce",
+          "summary": "Russian officials say a Ukrainian attack on the town of Lgov, in Russia's Kursk region near the border, killed 18 people and injured 40 on 30 December, the Kyiv Independent reports. Governor Alexander Khinshtein said a grocery store, a bus station and two police buildings were hit, and that a 4-year-old girl and her mother were among the dead. Russia's foreign ministry spokesperson, Maria Zakharova, said Kyiv was trying to undermine the truce. The Kyiv Independent could not verify the claims, and Ukraine had not commented publicly.\n\nThe attack came hours before a 48-hour New Year ceasefire began, per Meduza at 11:01 p.m. Kyiv time on 30 December, lasting until 11:01 p.m. on 1 January. It is the second of three US-brokered holiday truces; the third is planned for 6 to 7 January. During the Christmas truce both sides reported violations, though long-range strikes nearly stopped. Just before this one, Russia hit Ukraine's energy grid, cutting power in Kharkiv, Dnipro, Zaporizhzhia, Sumy and Chernihiv. Watch whether the truce holds, and whether it leads to any wider talks.",
+          "source": "Kyiv Independent",
+          "date": "2026-12-31",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-30_09-08-48_20261230-220028_20261230-220100-16x9.jpg",
+          "credit": "Photo: Kyiv Independent",
+          "art": "flag"
+        }
+      ]
+    }
+  ],
+  "feature": {
+    "kicker": "Explain it from the start",
+    "title": "China and Taiwan: one island, two claims",
+    "steps": [
+      "How it began: Taiwan was ruled by China's Qing dynasty, then by Japan from 1895. After World War II it came under the Republic of China. When the Communists won China's civil war in 1949, that government fled to Taiwan, while Mao Zedong founded the People's Republic on the mainland. Beijing has never ruled Taiwan but says it is part of China.",
+      "Key turning points: In 1979 the US switched its formal recognition from Taipei to Beijing, but a US law still commits Washington to help Taiwan defend itself. Taiwan became a full democracy in the 1990s. China fired missiles near the island in 1996 and has held large drills since 2022, including blockade-style exercises in December 2025 after a record US arms sale.",
+      "Where it stands: Taiwan governs itself, with its own elected president, Lai Ching-te, military and currency. Only a handful of countries recognise it. Beijing says it wants unification and has not ruled out force. In December 2026 China ran a second 'maritime law enforcement' operation east of Taiwan, checking ships with civilian agencies; Taipei and Washington objected.",
+      "What each side wants: Beijing wants unification and opposes anything it sees as independence. Taiwan's government says the island is already sovereign and will not accept Beijing's rule, while saying it is open to talks on equal terms. Washington says it opposes changing the status quo by force and sells Taiwan weapons; it does not formally back independence.",
+      "What to watch: More Chinese coast guard and civilian checks, which pressure Taiwan without firing shots. New US arms sales and how Beijing reacts. Any further large drills. And Taiwan's own politics, which shape how Beijing reads the island's intentions."
+    ],
+    "url": "https://www.cfr.org/backgrounders/china-taiwan-relations-tension-us-policy-trump",
+    "source": "Council on Foreign Relations",
+    "art": "flag"
+  },
+  "recap": [
+    {
+      "label": "Colombia",
+      "line": "Government reports a New Year bombing in La Guajira; drone attacks kill three soldiers.",
+      "art": "plane"
+    },
+    {
+      "label": "United States",
+      "line": "UN Security Council debates the Cuba strike and takes no action.",
+      "art": "globe"
+    },
+    {
+      "label": "Europe",
+      "line": "A 48-hour Ukraine-Russia truce runs to tonight after a deadly Lgov claim.",
+      "art": "flag"
+    }
+  ]
+}

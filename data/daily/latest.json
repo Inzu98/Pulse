@@ -1,24 +1,33 @@
 {
   "section": "daily",
-  "edition": "2026-12-30",
+  "edition": "2027-01-01",
   "brief": [
-    "The US strike on *Havana* drew wide condemnation, and Colombia's president backed it and ordered a drone probe.",
-    "Russia hit Ukraine's *power grid* just before a 48-hour New Year truce due to start tonight.",
-    "China ended a four-day *maritime operation* east of Taiwan; Taipei and Washington object.",
-    "Congo's *Ebola* outbreak passed 14,000 confirmed cases, with more than 7,000 deaths."
+    "Colombia's president says the air force bombed *La Guajira* targets on New Year's morning; results are not yet confirmed.",
+    "Two drone attacks in *Antioquia* killed three soldiers, as the drone threat keeps spreading.",
+    "The UN Security Council met on the US strike on *Cuba* and ended with no vote; the US veto makes action unlikely.",
+    "Ukraine and Russia are in a 48-hour *truce*, after Russia said a Ukrainian strike killed 18 in Lgov."
   ],
   "groups": [
     {
       "name": "Colombia",
       "items": [
         {
-          "title": "De La Espriella orders an inquiry into whether armed groups' drones come from Cuba",
-          "summary": "President Abelardo De La Espriella ordered Colombian authorities on Monday 28 December to investigate whether the drones used by illegal armed groups against civilians, soldiers and police have a Cuban origin, El Espectador reports. He argued that Havana has long been a haven for violent groups, citing the ELN's founding in Cuba in 1964 and Cuba's refusal to extradite ELN leaders after the 2019 bombing of a Bogota police academy. He sent the order after the US strike on Havana and repeated his support for Donald Trump and Marco Rubio. El Espectador notes there is no concrete evidence that Cuba makes these drones, and the inquiry has no results yet. Cuba rejects the US claims about its own drone programme.\n\nDrone attacks have become a daily threat in Cauca and Catatumbo; the paper counts at least ten attacks on military structures, with more than twenty police and soldiers wounded. The move also shows Colombia lining up with Washington on Cuba: the opposition, led by former president Gustavo Petro, called a protest outside the US embassy, and former president Juan Manuel Santos called the strike an illegal incursion. Watch for what the inquiry actually finds, and for Cuba's response.",
-          "source": "El Espectador",
-          "date": "2026-12-28",
-          "url": "https://www.elespectador.com/politica/de-la-espriella-ordeno-investigar-si-drones-de-grupos-criminales-llegaron-desde-cuba/",
-          "image": "https://www.elespectador.com/wp-content/uploads/2026/12/55708089937_2595053fe5_c.jpg?resize=1200,630",
-          "credit": "Photo: El Espectador",
+          "title": "De La Espriella says the air force bombed 'narcoterrorist' targets in La Guajira",
+          "summary": "President Abelardo De La Espriella announced on X that he authorised the Colombian Air Force to bomb what he called narcoterrorist targets of high strategic value in La Guajira, carried out at 1:30 a.m. on 1 January, El Tiempo reports. He said he would share results once the operational information is consolidated and verified. So far the government has not said which armed group was targeted, or whether anyone was killed, captured or wounded.\n\nThis is the latest of a series of bombings the government has ordered. On 27 December the president announced a strike on a 24-kilometre illegal road in Cauca that authorities say was used by the 'Jaime Martinez' armed group, and the Ombudsperson, Iris Marin, questioned whether a road is a legitimate military target. El Tiempo counts 15 bombings against armed groups in nine departments. Watch for the official results and for how the public and the Ombudsperson's office react.",
+          "source": "El Tiempo",
+          "date": "2027-01-01",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+          "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/31/6b367731334b3.jpeg",
+          "credit": "Photo: Presidencia / El Tiempo",
+          "art": "plane",
+          "cover": true
+        },
+        {
+          "title": "Three soldiers killed in two drone attacks in northeastern Antioquia",
+          "summary": "Two drone attacks within 48 hours killed three Colombian Army soldiers and wounded four in Antioquia's Nordeste region, El Tiempo reports. On 31 December in Segovia, Sergeant First Class Jehimer Quintero Osorio and soldier Edgar Sebastian Garcia Martinez died and two others were wounded; on 29 December in Amalfi, soldier Jonatan Pascal Patino died and two more were wounded. Officials initially blamed the Segovia attack on Estructura 4 of the FARC dissidents led by alias Calarca, and the Amalfi attack on the ELN. These are early attributions, not confirmed findings.\n\nPresident De La Espriella said the response would be 'on the ground' and ordered a stronger offensive against Estructura 4. Antioquia's governor, Andres Julian Rendon, asked for anti-drone systems for soldiers in municipalities outside the 7th Army Division's area, saying an earlier national decision left them out. Armed groups' cheap drones have become a daily danger for troops and civilians in several regions. Watch for whether the anti-drone request is granted.",
+          "source": "El Tiempo",
+          "date": "2026-12-31",
+          "url": "https://www.eltiempo.com/colombia/medellin/violento-cierre-de-ano-en-el-nordeste-de-antioquia-tres-militares-muertos-y-cuatro-heridos-en-dos-ataques-con-drones-en-menos-de-48-horas-3613040",
           "art": "shield"
         }
       ]
@@ -27,15 +36,14 @@
       "name": "United States",
       "items": [
         {
-          "title": "World condemns the US strike on Havana as Cuba asks the UN Security Council to meet",
-          "summary": "The US struck what President Trump called a military facility and naval shipyard in Havana's port on Monday 28 December, saying the aim was to destroy Cuban drone and missile sites that threaten the United States. Cuba's president, Miguel Diaz-Canel, rejected that justification and said Cuba would avoid escalating but keeps the right to defend itself. Cuba's UN ambassador denied the country has offensive weapons able to reach the US and called for emergency meetings of the Security Council and General Assembly; diplomats told Reuters a Security Council session was likely on Tuesday, pending confirmation. UN chief Antonio Guterres called for restraint and dialogue. Brazil, China, Russia, Mexico, South Africa and Turkiye criticised the strike; France's Macron said it breaks international law, and Germany said it had not seen enough evidence. Argentina's Javier Milei and Colombia's De La Espriella welcomed it.\n\nThe strike follows months of US pressure on Cuba, including a fuel blockade. Critics note US officials have offered little public evidence of the drone threat. Trump has warned of a far stronger attack if Cuba retaliates. Watch whether the Security Council meets, whether Cuba responds militarily, and whether Caribbean leaders' offer to mediate gets anywhere.",
-          "source": "Al Jazeera",
-          "date": "2026-12-28",
-          "url": "https://aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b326408a349-1798464520.jpg?resize=1920%2C1440",
-          "credit": "Photo: AFP via Al Jazeera",
-          "art": "flag",
-          "cover": true
+          "title": "UN Security Council debates the US strike on Cuba and ends without a vote",
+          "summary": "The UN Security Council met for about three hours on Tuesday 29 December at Cuba's request, backed by Russia and China, and ended without a vote, The Rio Times reports. US ambassador Mike Waltz defended the 28 December strike on Havana as a response to a threat 'just 90 miles' from US soil, and accused Cuba of building drones linked to Iran; the report says he offered no evidence. Cuba's ambassador, Ernesto Soberon, said his country poses no threat to the US. UN chief Antonio Guterres called the attack a violation of international law. The UK's ambassador said Britain had seen no evidence that would justify military action under international law. Colombia and Argentina were the only countries reported backing the strike.\n\nAny Council resolution critical of Washington would face a US veto, so action there is unlikely. Cuba now plans to seek a condemnation in the General Assembly, where no country has a veto but votes are not binding; no date is set. In Washington, House Democratic leader Hakeem Jeffries said the House would advance a war powers resolution, which would require congressional approval for further attacks; such resolutions have so far failed. The US also raised its Cuba travel advisory to Level 3.",
+          "source": "The Rio Times",
+          "date": "2026-12-30",
+          "url": "https://www.riotimesonline.com/un-ends-cuba-strike-debate-with-no-vote/",
+          "image": "https://www.riotimesonline.com/wp-content/uploads/2026/12/united-nations-security-council-meeting-on-the-comprehensive-w-67110fb792-scaled.jpg",
+          "credit": "Photo: The Rio Times",
+          "art": "globe"
         }
       ]
     },
@@ -43,87 +51,47 @@
       "name": "Europe",
       "items": [
         {
-          "title": "Russia strikes Ukraine's power grid hours before a New Year truce",
-          "summary": "Russia launched a large strike on Ukraine's energy system early on Wednesday 30 December, ahead of a 48-hour truce due to start at 11:01 p.m. Kyiv time tonight. Kyiv, Odesa, Kryvyi Rih and Kharkiv lost power, heat or water, according to local officials, and most electric public transport in Kyiv was suspended, leaving six routes between the city's two banks. CNN reports one person killed in the Kyiv region and five in Zaporizhzhia. Moscow says it hit military-industrial and energy sites. Ukraine's Energy Ministry counted more than 100 targeted attacks on energy sites in the past week, and Zelensky had warned of a strike of around 70 missiles. The EU called Russia's pattern of striking between truces 'utterly cynical'.\n\nThe truces came out of talks between Trump and Putin: 48 hours at Christmas, one now for New Year, and a third on 6 and 7 January. Trump says the last 1,400 prisoners of war will be swapped on 30 and 31 December, which would be the largest exchange of the war. Both sides accused each other of breaking the Christmas pause. Watch whether the New Year truce holds, the prisoner exchange, and how Ukraine copes with winter blackouts.",
-          "source": "The Kyiv Independent",
-          "date": "2026-12-29",
-          "url": "https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/",
-          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2307422427_20261208-140742_20261229-131150-16x9.jpg",
-          "credit": "Photo: Getty Images via The Kyiv Independent",
-          "art": "bolt"
-        }
-      ]
-    },
-    {
-      "name": "Asia and the Middle East",
-      "items": [
-        {
-          "title": "China ends a four-day maritime operation east of Taiwan; Taipei and Washington object",
-          "summary": "China's Transport Ministry said on 26 December it had finished its second 'maritime traffic law enforcement' operation in waters east of Taiwan, which ran from 23 to 26 December. According to Chinese state media, it covered about 1,075 nautical miles and checked 205 passing vessels. Beijing says it is exercising its maritime jurisdiction and ties the move to planned talks between Japan and the Philippines on their sea boundary, which it says harm its sovereignty. Taiwan's foreign ministry called the operation harassment of ships exercising freedom of navigation, and Taiwan's coast guard said it monitored the vessels throughout. A US State Department spokesperson called it coercive and destabilizing.\n\nChina claims Taiwan as its territory; Taiwan's government rejects that. The first such operation was in June. Checks by Chinese civilian agencies, rather than warships, are a way of asserting control without firing a shot. Watch for a third operation and for how Japan and the Philippines proceed with their boundary talks.",
-          "source": "Focus Taiwan",
-          "date": "2026-12-28",
-          "url": "https://focustaiwan.tw/politics/202612280006",
-          "image": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/1024/2026/20261228/1200x800_790737339536.jpg",
-          "credit": "Photo: Focus Taiwan (CNA)",
-          "art": "ship"
-        }
-      ]
-    },
-    {
-      "name": "Africa",
-      "items": [
-        {
-          "title": "Ebola in Congo passes 14,000 confirmed cases and 7,000 deaths",
-          "summary": "Congo's Health Ministry said on Sunday 27 December that confirmed Ebola cases have passed 14,000: 14,001 since the outbreak was declared in May, including 7,066 deaths, a fatality rate of about 50 percent. Eight of the country's 26 provinces are affected. Ituri is the epicentre with more than 8,800 cases, and North Kivu has almost 4,400. The outbreak is caused by the rare Bundibugyo virus, for which no vaccine or treatment is approved, although trials are under way.\n\nThe World Health Organization says fighting between government forces and rebel groups in the east, and more than 130 attacks on health facilities since May, are slowing the response; mistrust among communities adds to it. Seven young people were arrested for trying to burn a health centre in Beni. It is the second-deadliest Ebola outbreak on record, behind West Africa's in 2014 to 2016, which killed more than 11,000 people. Watch the results of the vaccine and treatment trials and whether the fighting in the east eases.",
-          "source": "NPR (AP)",
-          "date": "2026-12-27",
-          "url": "https://www.kuow.org/npr-news/2026-12-27/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says",
-          "image": "https://npr.brightspotcdn.com/dims4/default/dda25f9/2147483647/strip/true/crop/6000x3150+0+113/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F6000x3375%200%20269%2Fresize%2F6000x3375%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
-          "credit": "Photo: AP via NPR",
-          "art": "pulse"
+          "title": "Russia says a Ukrainian strike killed 18 in Lgov, hours before the New Year truce",
+          "summary": "Russian officials say a Ukrainian attack on the town of Lgov, in Russia's Kursk region near the border, killed 18 people and injured 40 on 30 December, the Kyiv Independent reports. Governor Alexander Khinshtein said a grocery store, a bus station and two police buildings were hit, and that a 4-year-old girl and her mother were among the dead. Russia's foreign ministry spokesperson, Maria Zakharova, said Kyiv was trying to undermine the truce. The Kyiv Independent could not verify the claims, and Ukraine had not commented publicly.\n\nThe attack came hours before a 48-hour New Year ceasefire began, per Meduza at 11:01 p.m. Kyiv time on 30 December, lasting until 11:01 p.m. on 1 January. It is the second of three US-brokered holiday truces; the third is planned for 6 to 7 January. During the Christmas truce both sides reported violations, though long-range strikes nearly stopped. Just before this one, Russia hit Ukraine's energy grid, cutting power in Kharkiv, Dnipro, Zaporizhzhia, Sumy and Chernihiv. Watch whether the truce holds, and whether it leads to any wider talks.",
+          "source": "Kyiv Independent",
+          "date": "2026-12-31",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-30_09-08-48_20261230-220028_20261230-220100-16x9.jpg",
+          "credit": "Photo: Kyiv Independent",
+          "art": "flag"
         }
       ]
     }
   ],
   "feature": {
     "kicker": "Explain it from the start",
-    "title": "Russia and Ukraine: the war in five steps",
+    "title": "China and Taiwan: one island, two claims",
     "steps": [
-      "How it began: Russia took Crimea in 2014 and backed separatists in the Donbas. On 24 February 2022 it launched a full-scale invasion, which Moscow called a special operation and Kyiv and most Western governments call unprovoked aggression.",
-      "Turning points: Ukraine held off the attack on Kyiv in 2022 and retook ground around Kharkiv and Kherson. Since 2023 the war has been a grinding contest of trenches, drones and long-range strikes, with Russia making slow gains and hitting Ukraine's power grid each winter.",
-      "Where it stands: Russia holds a large part of eastern and southern Ukraine. Trump and Putin have agreed three 48-hour truces over the holidays and a large prisoner swap, but no lasting ceasefire. Both sides accuse each other of violations. Casualty estimates are uncertain and disputed.",
-      "What each side wants: Moscow wants Ukrainian land, a ban on NATO membership and limits on Ukraine's army. Kyiv wants its territory back or security guarantees that stop another invasion. Washington is mediating, and the EU is backing Kyiv with a joint-debt support package.",
-      "What to watch: whether the New Year truce and the 6 to 7 January pause hold, whether they lead to real peace talks, the winter strikes on power and heating, and the spring fighting around Donetsk."
+      "How it began: Taiwan was ruled by China's Qing dynasty, then by Japan from 1895. After World War II it came under the Republic of China. When the Communists won China's civil war in 1949, that government fled to Taiwan, while Mao Zedong founded the People's Republic on the mainland. Beijing has never ruled Taiwan but says it is part of China.",
+      "Key turning points: In 1979 the US switched its formal recognition from Taipei to Beijing, but a US law still commits Washington to help Taiwan defend itself. Taiwan became a full democracy in the 1990s. China fired missiles near the island in 1996 and has held large drills since 2022, including blockade-style exercises in December 2025 after a record US arms sale.",
+      "Where it stands: Taiwan governs itself, with its own elected president, Lai Ching-te, military and currency. Only a handful of countries recognise it. Beijing says it wants unification and has not ruled out force. In December 2026 China ran a second 'maritime law enforcement' operation east of Taiwan, checking ships with civilian agencies; Taipei and Washington objected.",
+      "What each side wants: Beijing wants unification and opposes anything it sees as independence. Taiwan's government says the island is already sovereign and will not accept Beijing's rule, while saying it is open to talks on equal terms. Washington says it opposes changing the status quo by force and sells Taiwan weapons; it does not formally back independence.",
+      "What to watch: More Chinese coast guard and civilian checks, which pressure Taiwan without firing shots. New US arms sales and how Beijing reacts. Any further large drills. And Taiwan's own politics, which shape how Beijing reads the island's intentions."
     ],
-    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+    "url": "https://www.cfr.org/backgrounders/china-taiwan-relations-tension-us-policy-trump",
     "source": "Council on Foreign Relations",
-    "art": "globe"
+    "art": "flag"
   },
   "recap": [
     {
       "label": "Colombia",
-      "line": "De La Espriella orders a probe into Cuban drones.",
-      "art": "shield"
+      "line": "Government reports a New Year bombing in La Guajira; drone attacks kill three soldiers.",
+      "art": "plane"
     },
     {
       "label": "United States",
-      "line": "World condemns US strike on Havana; UN meeting sought.",
-      "art": "flag"
+      "line": "UN Security Council debates the Cuba strike and takes no action.",
+      "art": "globe"
     },
     {
       "label": "Europe",
-      "line": "Russia hits Ukraine's grid before a New Year truce.",
-      "art": "bolt"
-    },
-    {
-      "label": "Asia and the Middle East",
-      "line": "China ends sea checks east of Taiwan; Taipei objects.",
-      "art": "ship"
-    },
-    {
-      "label": "Africa",
-      "line": "Congo's Ebola outbreak tops 14,000 confirmed cases.",
-      "art": "pulse"
+      "line": "A 48-hour Ukraine-Russia truce runs to tonight after a deadly Lgov claim.",
+      "art": "flag"
     }
   ]
 }
